@@ -20,3 +20,7 @@ python3 sprite_pipeline/pipeline.py --data-dir ../OneLifeData7-2 compare --overr
 ```
 
 更多子命令与波次调度说明见 [`sprite_pipeline/README.md`](sprite_pipeline/README.md)。
+
+## Object Comparison Sheets
+
+See [`comparisons/`](./comparisons/README.md) for side-by-side `ORIG vs NEW` object assembly comparison sheets.

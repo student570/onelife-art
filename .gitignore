@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+sprite_pipeline/raw_candidates/
+sprite_pipeline/output/
+OneLifeData7-2/

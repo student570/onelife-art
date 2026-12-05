@@ -1,6 +1,6 @@
 {
   "total_active_sprites": 2379,
-  "exported_hd_sprites": 136,
-  "coverage_pct": 5.72,
+  "exported_hd_sprites": 2379,
+  "coverage_pct": 100.0,
   "release_dir": "sprite_pipeline/output/release_overlay"
 }

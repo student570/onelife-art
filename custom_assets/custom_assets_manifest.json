@@ -1,0 +1,916 @@
+{
+  "synced_onelife_next_commit": "84e98efd79b6202f2af249f4baccb7f5cbcd506f",
+  "total_assets": 109,
+  "assets": [
+    {
+      "key": "core_ext:clan_stele_base",
+      "sprite_ref": "core_ext:clan_stele_base",
+      "id": 100001,
+      "name": "族碑基座",
+      "category": "items",
+      "path": "clan_stele/clan_stele_stage1_base.png",
+      "file_2x": "clan_stele/clan_stele_stage1_base.png",
+      "file_1x": "clan_stele/1x/clan_stele_stage1_base.png"
+    },
+    {
+      "key": "core_ext:clan_stele_unmarked",
+      "sprite_ref": "core_ext:clan_stele_unmarked",
+      "id": 100002,
+      "name": "未刻族碑",
+      "category": "items",
+      "path": "clan_stele/clan_stele_stage2_uncarved.png",
+      "file_2x": "clan_stele/clan_stele_stage2_uncarved.png",
+      "file_1x": "clan_stele/1x/clan_stele_stage2_uncarved.png"
+    },
+    {
+      "key": "core_ext:clan_stele_inscribed",
+      "sprite_ref": "core_ext:clan_stele_inscribed",
+      "id": 100003,
+      "name": "已铭刻族碑",
+      "category": "items",
+      "path": "clan_stele/clan_stele_stage3_inscribed.png",
+      "file_2x": "clan_stele/clan_stele_stage3_inscribed.png",
+      "file_1x": "clan_stele/1x/clan_stele_stage3_inscribed.png"
+    },
+    {
+      "key": "core_ext:wilderness_shop",
+      "sprite_ref": "core_ext:wilderness_shop",
+      "id": 100010,
+      "name": "荒野商栈",
+      "category": "items",
+      "path": "core_ext/wilderness_shop/wilderness_shop.png",
+      "file_2x": "core_ext/wilderness_shop/wilderness_shop.png",
+      "file_1x": "core_ext/wilderness_shop/1x/wilderness_shop.png"
+    },
+    {
+      "key": "core_ext:sabertooth_fang",
+      "sprite_ref": "core_ext:sabertooth_fang",
+      "id": 100020,
+      "name": "剑齿虎獠牙",
+      "category": "items",
+      "path": "core_ext/sabertooth_loot/sabertooth_fang.png",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_fang.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_fang.png"
+    },
+    {
+      "key": "core_ext:sabertooth_pelt",
+      "sprite_ref": "core_ext:sabertooth_pelt",
+      "id": 100021,
+      "name": "剑齿虎毛皮",
+      "category": "items",
+      "path": "core_ext/sabertooth_loot/sabertooth_pelt.png",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_pelt.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_pelt.png"
+    },
+    {
+      "key": "core_ext:large_raw_meat",
+      "sprite_ref": "core_ext:large_raw_meat",
+      "id": 100022,
+      "name": "生剑齿虎肉",
+      "category": "items",
+      "path": "core_ext/sabertooth_loot/large_raw_meat.png",
+      "file_2x": "core_ext/sabertooth_loot/large_raw_meat.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/large_raw_meat.png"
+    },
+    {
+      "key": "core_ext:sabertooth_memorial",
+      "sprite_ref": "core_ext:sabertooth_memorial",
+      "id": 100023,
+      "name": "织带纪念项圈",
+      "category": "items",
+      "path": "core_ext/sabertooth_loot/sabertooth_memorial.png",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_memorial.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_memorial.png"
+    },
+    {
+      "key": "core_ext:cooked_sabertooth_meat",
+      "sprite_ref": "core_ext:cooked_sabertooth_meat",
+      "id": 100024,
+      "name": "烤剑齿虎肉",
+      "category": "items",
+      "path": "core_ext/sabertooth_loot/cooked_sabertooth_meat.png",
+      "file_2x": "core_ext/sabertooth_loot/cooked_sabertooth_meat.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/cooked_sabertooth_meat.png"
+    },
+    {
+      "key": "core_ext:great_stag_antler",
+      "sprite_ref": "core_ext:great_stag_antler",
+      "id": 100030,
+      "name": "大角鹿茸",
+      "category": "items",
+      "path": "core_ext/great_stag_loot/great_stag_antler.png",
+      "file_2x": "core_ext/great_stag_loot/great_stag_antler.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_antler.png"
+    },
+    {
+      "key": "core_ext:raw_venison",
+      "sprite_ref": "core_ext:raw_venison",
+      "id": 100031,
+      "name": "生大角鹿肉",
+      "category": "items",
+      "path": "core_ext/great_stag_loot/raw_venison.png",
+      "file_2x": "core_ext/great_stag_loot/raw_venison.png",
+      "file_1x": "core_ext/great_stag_loot/1x/raw_venison.png"
+    },
+    {
+      "key": "core_ext:great_stag_hide",
+      "sprite_ref": "core_ext:great_stag_hide",
+      "id": 100032,
+      "name": "大角鹿皮",
+      "category": "items",
+      "path": "core_ext/great_stag_loot/great_stag_hide.png",
+      "file_2x": "core_ext/great_stag_loot/great_stag_hide.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_hide.png"
+    },
+    {
+      "key": "core_ext:roasted_venison",
+      "sprite_ref": "core_ext:roasted_venison",
+      "id": 100033,
+      "name": "烤大角鹿肉",
+      "category": "items",
+      "path": "core_ext/great_stag_loot/roasted_venison.png",
+      "file_2x": "core_ext/great_stag_loot/roasted_venison.png",
+      "file_1x": "core_ext/great_stag_loot/1x/roasted_venison.png"
+    },
+    {
+      "key": "core_ext:soul_return_fruit",
+      "sprite_ref": "core_ext:soul_return_fruit",
+      "id": 100034,
+      "name": "归魂果",
+      "category": "items",
+      "path": "core_ext/soul_return_fruit/soul_return_fruit.png",
+      "file_2x": "core_ext/soul_return_fruit/soul_return_fruit.png",
+      "file_1x": "core_ext/soul_return_fruit/1x/soul_return_fruit.png"
+    },
+    {
+      "key": "core_ext:steppe_deer",
+      "sprite_ref": "core_ext:steppe_deer",
+      "id": 200001,
+      "name": "荒原鹿",
+      "category": "creatures",
+      "path": "core_ext/creatures/steppe_deer.png",
+      "file_2x": "core_ext/creatures/steppe_deer.png",
+      "file_1x": "core_ext/creatures/1x/steppe_deer.png"
+    },
+    {
+      "key": "core_ext:sabertooth",
+      "sprite_ref": "core_ext:sabertooth",
+      "id": 200010,
+      "name": "剑齿虎",
+      "category": "creatures",
+      "path": "core_ext/creatures/sabertooth.png",
+      "file_2x": "core_ext/creatures/sabertooth.png",
+      "file_1x": "core_ext/creatures/1x/sabertooth.png"
+    },
+    {
+      "key": "core_ext:sabertooth_cub",
+      "sprite_ref": "core_ext:sabertooth_cub",
+      "id": 200011,
+      "name": "剑齿虎幼崽",
+      "category": "creatures",
+      "path": "core_ext/creatures/sabertooth_cub.png",
+      "file_2x": "core_ext/creatures/sabertooth_cub.png",
+      "file_1x": "core_ext/creatures/1x/sabertooth_cub.png"
+    },
+    {
+      "key": "core_ext:sabertooth_tamed",
+      "sprite_ref": "core_ext:sabertooth_tamed",
+      "id": 200012,
+      "name": "驯化剑齿虎",
+      "category": "creatures",
+      "path": "core_ext/creatures/sabertooth_tamed.png",
+      "file_2x": "core_ext/creatures/sabertooth_tamed.png",
+      "file_1x": "core_ext/creatures/1x/sabertooth_tamed.png"
+    },
+    {
+      "key": "core_ext:great_stag",
+      "sprite_ref": "core_ext:great_stag",
+      "id": 200020,
+      "name": "大角鹿",
+      "category": "creatures",
+      "path": "core_ext/creatures/great_stag.png",
+      "file_2x": "core_ext/creatures/great_stag.png",
+      "file_1x": "core_ext/creatures/1x/great_stag.png"
+    },
+    {
+      "key": "pet_guard_badge",
+      "name": "pet_guard_badge",
+      "category": "day_night_ui",
+      "path": "core_ext/day_night_ui/pet_guard_badge.png",
+      "file_2x": "core_ext/day_night_ui/pet_guard_badge.png",
+      "file_1x": "core_ext/day_night_ui/1x/pet_guard_badge.png"
+    },
+    {
+      "key": "phase_dawn",
+      "name": "phase_dawn",
+      "category": "day_night_ui",
+      "path": "core_ext/day_night_ui/phase_dawn.png",
+      "file_2x": "core_ext/day_night_ui/phase_dawn.png",
+      "file_1x": "core_ext/day_night_ui/1x/phase_dawn.png"
+    },
+    {
+      "key": "phase_day",
+      "name": "phase_day",
+      "category": "day_night_ui",
+      "path": "core_ext/day_night_ui/phase_day.png",
+      "file_2x": "core_ext/day_night_ui/phase_day.png",
+      "file_1x": "core_ext/day_night_ui/1x/phase_day.png"
+    },
+    {
+      "key": "phase_dusk",
+      "name": "phase_dusk",
+      "category": "day_night_ui",
+      "path": "core_ext/day_night_ui/phase_dusk.png",
+      "file_2x": "core_ext/day_night_ui/phase_dusk.png",
+      "file_1x": "core_ext/day_night_ui/1x/phase_dusk.png"
+    },
+    {
+      "key": "phase_night",
+      "name": "phase_night",
+      "category": "day_night_ui",
+      "path": "core_ext/day_night_ui/phase_night.png",
+      "file_2x": "core_ext/day_night_ui/phase_night.png",
+      "file_1x": "core_ext/day_night_ui/1x/phase_night.png"
+    },
+    {
+      "key": "raid_warning_eyes",
+      "name": "raid_warning_eyes",
+      "category": "day_night_ui",
+      "path": "core_ext/day_night_ui/raid_warning_eyes.png",
+      "file_2x": "core_ext/day_night_ui/raid_warning_eyes.png",
+      "file_1x": "core_ext/day_night_ui/1x/raid_warning_eyes.png"
+    },
+    {
+      "key": "btn_primary_gold",
+      "name": "btn_primary_gold",
+      "category": "wilderness_shop_ui",
+      "path": "core_ext/wilderness_shop_ui/btn_primary_gold.png",
+      "file_2x": "core_ext/wilderness_shop_ui/btn_primary_gold.png",
+      "file_1x": "core_ext/wilderness_shop_ui/1x/btn_primary_gold.png"
+    },
+    {
+      "key": "btn_secondary_wood",
+      "name": "btn_secondary_wood",
+      "category": "wilderness_shop_ui",
+      "path": "core_ext/wilderness_shop_ui/btn_secondary_wood.png",
+      "file_2x": "core_ext/wilderness_shop_ui/btn_secondary_wood.png",
+      "file_1x": "core_ext/wilderness_shop_ui/1x/btn_secondary_wood.png"
+    },
+    {
+      "key": "frame_shop_card",
+      "name": "frame_shop_card",
+      "category": "wilderness_shop_ui",
+      "path": "core_ext/wilderness_shop_ui/frame_shop_card.png",
+      "file_2x": "core_ext/wilderness_shop_ui/frame_shop_card.png",
+      "file_1x": "core_ext/wilderness_shop_ui/1x/frame_shop_card.png"
+    },
+    {
+      "key": "frame_shop_modal",
+      "name": "frame_shop_modal",
+      "category": "wilderness_shop_ui",
+      "path": "core_ext/wilderness_shop_ui/frame_shop_modal.png",
+      "file_2x": "core_ext/wilderness_shop_ui/frame_shop_modal.png",
+      "file_1x": "core_ext/wilderness_shop_ui/1x/frame_shop_modal.png"
+    },
+    {
+      "key": "icon_deposit",
+      "name": "icon_deposit",
+      "category": "wilderness_shop_ui",
+      "path": "core_ext/wilderness_shop_ui/icon_deposit.png",
+      "file_2x": "core_ext/wilderness_shop_ui/icon_deposit.png",
+      "file_1x": "core_ext/wilderness_shop_ui/1x/icon_deposit.png"
+    },
+    {
+      "key": "icon_refresh",
+      "name": "icon_refresh",
+      "category": "wilderness_shop_ui",
+      "path": "core_ext/wilderness_shop_ui/icon_refresh.png",
+      "file_2x": "core_ext/wilderness_shop_ui/icon_refresh.png",
+      "file_1x": "core_ext/wilderness_shop_ui/1x/icon_refresh.png"
+    },
+    {
+      "key": "icon_search",
+      "name": "icon_search",
+      "category": "wilderness_shop_ui",
+      "path": "core_ext/wilderness_shop_ui/icon_search.png",
+      "file_2x": "core_ext/wilderness_shop_ui/icon_search.png",
+      "file_1x": "core_ext/wilderness_shop_ui/1x/icon_search.png"
+    },
+    {
+      "key": "icon_stock_crate",
+      "name": "icon_stock_crate",
+      "category": "wilderness_shop_ui",
+      "path": "core_ext/wilderness_shop_ui/icon_stock_crate.png",
+      "file_2x": "core_ext/wilderness_shop_ui/icon_stock_crate.png",
+      "file_1x": "core_ext/wilderness_shop_ui/1x/icon_stock_crate.png"
+    },
+    {
+      "key": "icon_trade_points",
+      "name": "icon_trade_points",
+      "category": "wilderness_shop_ui",
+      "path": "core_ext/wilderness_shop_ui/icon_trade_points.png",
+      "file_2x": "core_ext/wilderness_shop_ui/icon_trade_points.png",
+      "file_1x": "core_ext/wilderness_shop_ui/1x/icon_trade_points.png"
+    },
+    {
+      "key": "icon_withdraw",
+      "name": "icon_withdraw",
+      "category": "wilderness_shop_ui",
+      "path": "core_ext/wilderness_shop_ui/icon_withdraw.png",
+      "file_2x": "core_ext/wilderness_shop_ui/icon_withdraw.png",
+      "file_1x": "core_ext/wilderness_shop_ui/1x/icon_withdraw.png"
+    },
+    {
+      "key": "frame_clan_panel",
+      "name": "frame_clan_panel",
+      "category": "clan_pet_ui",
+      "path": "core_ext/clan_pet_ui/frame_clan_panel.png",
+      "file_2x": "core_ext/clan_pet_ui/frame_clan_panel.png",
+      "file_1x": "core_ext/clan_pet_ui/1x/frame_clan_panel.png"
+    },
+    {
+      "key": "frame_pet_card",
+      "name": "frame_pet_card",
+      "category": "clan_pet_ui",
+      "path": "core_ext/clan_pet_ui/frame_pet_card.png",
+      "file_2x": "core_ext/clan_pet_ui/frame_pet_card.png",
+      "file_1x": "core_ext/clan_pet_ui/1x/frame_pet_card.png"
+    },
+    {
+      "key": "frame_raid_alert_banner",
+      "name": "frame_raid_alert_banner",
+      "category": "clan_pet_ui",
+      "path": "core_ext/clan_pet_ui/frame_raid_alert_banner.png",
+      "file_2x": "core_ext/clan_pet_ui/frame_raid_alert_banner.png",
+      "file_1x": "core_ext/clan_pet_ui/1x/frame_raid_alert_banner.png"
+    },
+    {
+      "key": "icon_clan_crest",
+      "name": "icon_clan_crest",
+      "category": "clan_pet_ui",
+      "path": "core_ext/clan_pet_ui/icon_clan_crest.png",
+      "file_2x": "core_ext/clan_pet_ui/icon_clan_crest.png",
+      "file_1x": "core_ext/clan_pet_ui/1x/icon_clan_crest.png"
+    },
+    {
+      "key": "icon_clan_hof",
+      "name": "icon_clan_hof",
+      "category": "clan_pet_ui",
+      "path": "core_ext/clan_pet_ui/icon_clan_hof.png",
+      "file_2x": "core_ext/clan_pet_ui/icon_clan_hof.png",
+      "file_1x": "core_ext/clan_pet_ui/1x/icon_clan_hof.png"
+    },
+    {
+      "key": "icon_milestone_bell",
+      "name": "icon_milestone_bell",
+      "category": "clan_pet_ui",
+      "path": "core_ext/clan_pet_ui/icon_milestone_bell.png",
+      "file_2x": "core_ext/clan_pet_ui/icon_milestone_bell.png",
+      "file_1x": "core_ext/clan_pet_ui/1x/icon_milestone_bell.png"
+    },
+    {
+      "key": "icon_milestone_monument",
+      "name": "icon_milestone_monument",
+      "category": "clan_pet_ui",
+      "path": "core_ext/clan_pet_ui/icon_milestone_monument.png",
+      "file_2x": "core_ext/clan_pet_ui/icon_milestone_monument.png",
+      "file_1x": "core_ext/clan_pet_ui/1x/icon_milestone_monument.png"
+    },
+    {
+      "key": "icon_pet_feed",
+      "name": "icon_pet_feed",
+      "category": "clan_pet_ui",
+      "path": "core_ext/clan_pet_ui/icon_pet_feed.png",
+      "file_2x": "core_ext/clan_pet_ui/icon_pet_feed.png",
+      "file_1x": "core_ext/clan_pet_ui/1x/icon_pet_feed.png"
+    },
+    {
+      "key": "icon_pet_follow",
+      "name": "icon_pet_follow",
+      "category": "clan_pet_ui",
+      "path": "core_ext/clan_pet_ui/icon_pet_follow.png",
+      "file_2x": "core_ext/clan_pet_ui/icon_pet_follow.png",
+      "file_1x": "core_ext/clan_pet_ui/1x/icon_pet_follow.png"
+    },
+    {
+      "key": "icon_pet_guard",
+      "name": "icon_pet_guard",
+      "category": "clan_pet_ui",
+      "path": "core_ext/clan_pet_ui/icon_pet_guard.png",
+      "file_2x": "core_ext/clan_pet_ui/icon_pet_guard.png",
+      "file_1x": "core_ext/clan_pet_ui/1x/icon_pet_guard.png"
+    },
+    {
+      "key": "icon_pet_stroke",
+      "name": "icon_pet_stroke",
+      "category": "clan_pet_ui",
+      "path": "core_ext/clan_pet_ui/icon_pet_stroke.png",
+      "file_2x": "core_ext/clan_pet_ui/icon_pet_stroke.png",
+      "file_1x": "core_ext/clan_pet_ui/1x/icon_pet_stroke.png"
+    },
+    {
+      "key": "cause_animal",
+      "name": "cause_animal",
+      "category": "death_cinematic",
+      "path": "core_ext/death_cinematic/cause_animal.png",
+      "file_2x": "core_ext/death_cinematic/cause_animal.png",
+      "file_1x": "core_ext/death_cinematic/1x/cause_animal.png"
+    },
+    {
+      "key": "cause_bleeding",
+      "name": "cause_bleeding",
+      "category": "death_cinematic",
+      "path": "core_ext/death_cinematic/cause_bleeding.png",
+      "file_2x": "core_ext/death_cinematic/cause_bleeding.png",
+      "file_1x": "core_ext/death_cinematic/1x/cause_bleeding.png"
+    },
+    {
+      "key": "cause_cold",
+      "name": "cause_cold",
+      "category": "death_cinematic",
+      "path": "core_ext/death_cinematic/cause_cold.png",
+      "file_2x": "core_ext/death_cinematic/cause_cold.png",
+      "file_1x": "core_ext/death_cinematic/1x/cause_cold.png"
+    },
+    {
+      "key": "cause_fever",
+      "name": "cause_fever",
+      "category": "death_cinematic",
+      "path": "core_ext/death_cinematic/cause_fever.png",
+      "file_2x": "core_ext/death_cinematic/cause_fever.png",
+      "file_1x": "core_ext/death_cinematic/1x/cause_fever.png"
+    },
+    {
+      "key": "cause_heat",
+      "name": "cause_heat",
+      "category": "death_cinematic",
+      "path": "core_ext/death_cinematic/cause_heat.png",
+      "file_2x": "core_ext/death_cinematic/cause_heat.png",
+      "file_1x": "core_ext/death_cinematic/1x/cause_heat.png"
+    },
+    {
+      "key": "cause_murder",
+      "name": "cause_murder",
+      "category": "death_cinematic",
+      "path": "core_ext/death_cinematic/cause_murder.png",
+      "file_2x": "core_ext/death_cinematic/cause_murder.png",
+      "file_1x": "core_ext/death_cinematic/1x/cause_murder.png"
+    },
+    {
+      "key": "cause_old_age",
+      "name": "cause_old_age",
+      "category": "death_cinematic",
+      "path": "core_ext/death_cinematic/cause_old_age.png",
+      "file_2x": "core_ext/death_cinematic/cause_old_age.png",
+      "file_1x": "core_ext/death_cinematic/1x/cause_old_age.png"
+    },
+    {
+      "key": "cause_starvation",
+      "name": "cause_starvation",
+      "category": "death_cinematic",
+      "path": "core_ext/death_cinematic/cause_starvation.png",
+      "file_2x": "core_ext/death_cinematic/cause_starvation.png",
+      "file_1x": "core_ext/death_cinematic/1x/cause_starvation.png"
+    },
+    {
+      "key": "cause_suicide",
+      "name": "cause_suicide",
+      "category": "death_cinematic",
+      "path": "core_ext/death_cinematic/cause_suicide.png",
+      "file_2x": "core_ext/death_cinematic/cause_suicide.png",
+      "file_1x": "core_ext/death_cinematic/1x/cause_suicide.png"
+    },
+    {
+      "key": "frame_death_memorial_card",
+      "name": "frame_death_memorial_card",
+      "category": "death_cinematic",
+      "path": "core_ext/death_cinematic/frame_death_memorial_card.png",
+      "file_2x": "core_ext/death_cinematic/frame_death_memorial_card.png",
+      "file_1x": "core_ext/death_cinematic/1x/frame_death_memorial_card.png"
+    },
+    {
+      "key": "emote_blush",
+      "name": "emote_blush",
+      "category": "badges_emotes",
+      "path": "badges_emotes/emotes/emote_blush.png",
+      "file_2x": "badges_emotes/emotes/emote_blush.png",
+      "file_1x": "badges_emotes/emotes/1x/emote_blush.png"
+    },
+    {
+      "key": "emote_happy",
+      "name": "emote_happy",
+      "category": "badges_emotes",
+      "path": "badges_emotes/emotes/emote_happy.png",
+      "file_2x": "badges_emotes/emotes/emote_happy.png",
+      "file_1x": "badges_emotes/emotes/1x/emote_happy.png"
+    },
+    {
+      "key": "emote_ill",
+      "name": "emote_ill",
+      "category": "badges_emotes",
+      "path": "badges_emotes/emotes/emote_ill.png",
+      "file_2x": "badges_emotes/emotes/emote_ill.png",
+      "file_1x": "badges_emotes/emotes/1x/emote_ill.png"
+    },
+    {
+      "key": "emote_joy",
+      "name": "emote_joy",
+      "category": "badges_emotes",
+      "path": "badges_emotes/emotes/emote_joy.png",
+      "file_2x": "badges_emotes/emotes/emote_joy.png",
+      "file_1x": "badges_emotes/emotes/1x/emote_joy.png"
+    },
+    {
+      "key": "emote_love",
+      "name": "emote_love",
+      "category": "badges_emotes",
+      "path": "badges_emotes/emotes/emote_love.png",
+      "file_2x": "badges_emotes/emotes/emote_love.png",
+      "file_1x": "badges_emotes/emotes/1x/emote_love.png"
+    },
+    {
+      "key": "emote_mad",
+      "name": "emote_mad",
+      "category": "badges_emotes",
+      "path": "badges_emotes/emotes/emote_mad.png",
+      "file_2x": "badges_emotes/emotes/emote_mad.png",
+      "file_1x": "badges_emotes/emotes/1x/emote_mad.png"
+    },
+    {
+      "key": "emote_sad",
+      "name": "emote_sad",
+      "category": "badges_emotes",
+      "path": "badges_emotes/emotes/emote_sad.png",
+      "file_2x": "badges_emotes/emotes/emote_sad.png",
+      "file_1x": "badges_emotes/emotes/1x/emote_sad.png"
+    },
+    {
+      "key": "emote_shock",
+      "name": "emote_shock",
+      "category": "badges_emotes",
+      "path": "badges_emotes/emotes/emote_shock.png",
+      "file_2x": "badges_emotes/emotes/emote_shock.png",
+      "file_1x": "badges_emotes/emotes/1x/emote_shock.png"
+    },
+    {
+      "key": "emote_wink",
+      "name": "emote_wink",
+      "category": "badges_emotes",
+      "path": "badges_emotes/emotes/emote_wink.png",
+      "file_2x": "badges_emotes/emotes/emote_wink.png",
+      "file_1x": "badges_emotes/emotes/1x/emote_wink.png"
+    },
+    {
+      "key": "frame_emote_bubble",
+      "name": "frame_emote_bubble",
+      "category": "badges_emotes",
+      "path": "badges_emotes/frames/frame_emote_bubble.png",
+      "file_2x": "badges_emotes/frames/frame_emote_bubble.png",
+      "file_1x": "badges_emotes/frames/1x/frame_emote_bubble.png"
+    },
+    {
+      "key": "frame_role_follower",
+      "name": "frame_role_follower",
+      "category": "badges_emotes",
+      "path": "badges_emotes/frames/frame_role_follower.png",
+      "file_2x": "badges_emotes/frames/frame_role_follower.png",
+      "file_1x": "badges_emotes/frames/1x/frame_role_follower.png"
+    },
+    {
+      "key": "frame_role_leader",
+      "name": "frame_role_leader",
+      "category": "badges_emotes",
+      "path": "badges_emotes/frames/frame_role_leader.png",
+      "file_2x": "badges_emotes/frames/frame_role_leader.png",
+      "file_1x": "badges_emotes/frames/1x/frame_role_leader.png"
+    },
+    {
+      "key": "frame_soul_hall_panel",
+      "name": "frame_soul_hall_panel",
+      "category": "badges_emotes",
+      "path": "badges_emotes/frames/frame_soul_hall_panel.png",
+      "file_2x": "badges_emotes/frames/frame_soul_hall_panel.png",
+      "file_1x": "badges_emotes/frames/1x/frame_soul_hall_panel.png"
+    },
+    {
+      "key": "frame_soul_title_gold",
+      "name": "frame_soul_title_gold",
+      "category": "badges_emotes",
+      "path": "badges_emotes/frames/frame_soul_title_gold.png",
+      "file_2x": "badges_emotes/frames/frame_soul_title_gold.png",
+      "file_1x": "badges_emotes/frames/1x/frame_soul_title_gold.png"
+    },
+    {
+      "key": "frame_speech_bubble",
+      "name": "frame_speech_bubble",
+      "category": "badges_emotes",
+      "path": "badges_emotes/frames/frame_speech_bubble.png",
+      "file_2x": "badges_emotes/frames/frame_speech_bubble.png",
+      "file_1x": "badges_emotes/frames/1x/frame_speech_bubble.png"
+    },
+    {
+      "key": "frame_toast_banner",
+      "name": "frame_toast_banner",
+      "category": "badges_emotes",
+      "path": "badges_emotes/frames/frame_toast_banner.png",
+      "file_2x": "badges_emotes/frames/frame_toast_banner.png",
+      "file_1x": "badges_emotes/frames/1x/frame_toast_banner.png"
+    },
+    {
+      "key": "role_follower",
+      "name": "role_follower",
+      "category": "badges_emotes",
+      "path": "badges_emotes/roles/role_follower.png",
+      "file_2x": "badges_emotes/roles/role_follower.png",
+      "file_1x": "badges_emotes/roles/1x/role_follower.png"
+    },
+    {
+      "key": "role_leader",
+      "name": "role_leader",
+      "category": "badges_emotes",
+      "path": "badges_emotes/roles/role_leader.png",
+      "file_2x": "badges_emotes/roles/role_leader.png",
+      "file_1x": "badges_emotes/roles/1x/role_leader.png"
+    },
+    {
+      "key": "title_1_loving_mother",
+      "name": "title_1_loving_mother",
+      "category": "badges_emotes",
+      "path": "badges_emotes/soul_titles/title_1_loving_mother.png",
+      "file_2x": "badges_emotes/soul_titles/title_1_loving_mother.png",
+      "file_1x": "badges_emotes/soul_titles/1x/title_1_loving_mother.png"
+    },
+    {
+      "key": "title_2_watcher",
+      "name": "title_2_watcher",
+      "category": "badges_emotes",
+      "path": "badges_emotes/soul_titles/title_2_watcher.png",
+      "file_2x": "badges_emotes/soul_titles/title_2_watcher.png",
+      "file_1x": "badges_emotes/soul_titles/1x/title_2_watcher.png"
+    },
+    {
+      "key": "title_3_guide",
+      "name": "title_3_guide",
+      "category": "badges_emotes",
+      "path": "badges_emotes/soul_titles/title_3_guide.png",
+      "file_2x": "badges_emotes/soul_titles/title_3_guide.png",
+      "file_1x": "badges_emotes/soul_titles/1x/title_3_guide.png"
+    },
+    {
+      "key": "title_4_artisan",
+      "name": "title_4_artisan",
+      "category": "badges_emotes",
+      "path": "badges_emotes/soul_titles/title_4_artisan.png",
+      "file_2x": "badges_emotes/soul_titles/title_4_artisan.png",
+      "file_1x": "badges_emotes/soul_titles/1x/title_4_artisan.png"
+    },
+    {
+      "key": "title_5_longevity",
+      "name": "title_5_longevity",
+      "category": "badges_emotes",
+      "path": "badges_emotes/soul_titles/title_5_longevity.png",
+      "file_2x": "badges_emotes/soul_titles/title_5_longevity.png",
+      "file_1x": "badges_emotes/soul_titles/1x/title_5_longevity.png"
+    },
+    {
+      "key": "title_6_golden_wedding",
+      "name": "title_6_golden_wedding",
+      "category": "badges_emotes",
+      "path": "badges_emotes/soul_titles/title_6_golden_wedding.png",
+      "file_2x": "badges_emotes/soul_titles/title_6_golden_wedding.png",
+      "file_1x": "badges_emotes/soul_titles/1x/title_6_golden_wedding.png"
+    },
+    {
+      "key": "title_7_confidante",
+      "name": "title_7_confidante",
+      "category": "badges_emotes",
+      "path": "badges_emotes/soul_titles/title_7_confidante.png",
+      "file_2x": "badges_emotes/soul_titles/title_7_confidante.png",
+      "file_1x": "badges_emotes/soul_titles/1x/title_7_confidante.png"
+    },
+    {
+      "key": "title_8_comrades",
+      "name": "title_8_comrades",
+      "category": "badges_emotes",
+      "path": "badges_emotes/soul_titles/title_8_comrades.png",
+      "file_2x": "badges_emotes/soul_titles/title_8_comrades.png",
+      "file_1x": "badges_emotes/soul_titles/1x/title_8_comrades.png"
+    },
+    {
+      "key": "title_9_reunion",
+      "name": "title_9_reunion",
+      "category": "badges_emotes",
+      "path": "badges_emotes/soul_titles/title_9_reunion.png",
+      "file_2x": "badges_emotes/soul_titles/title_9_reunion.png",
+      "file_1x": "badges_emotes/soul_titles/1x/title_9_reunion.png"
+    },
+    {
+      "key": "compass_center_pin",
+      "name": "compass_center_pin",
+      "category": "hud_vfx",
+      "path": "hud_vfx/compass/compass_center_pin.png",
+      "file_2x": "hud_vfx/compass/compass_center_pin.png",
+      "file_1x": "hud_vfx/compass/1x/compass_center_pin.png"
+    },
+    {
+      "key": "compass_dial",
+      "name": "compass_dial",
+      "category": "hud_vfx",
+      "path": "hud_vfx/compass/compass_dial.png",
+      "file_2x": "hud_vfx/compass/compass_dial.png",
+      "file_1x": "hud_vfx/compass/1x/compass_dial.png"
+    },
+    {
+      "key": "compass_needle_home",
+      "name": "compass_needle_home",
+      "category": "hud_vfx",
+      "path": "hud_vfx/compass/compass_needle_home.png",
+      "file_2x": "hud_vfx/compass/compass_needle_home.png",
+      "file_1x": "hud_vfx/compass/1x/compass_needle_home.png"
+    },
+    {
+      "key": "compass_needle_social",
+      "name": "compass_needle_social",
+      "category": "hud_vfx",
+      "path": "hud_vfx/compass/compass_needle_social.png",
+      "file_2x": "hud_vfx/compass/compass_needle_social.png",
+      "file_1x": "hud_vfx/compass/1x/compass_needle_social.png"
+    },
+    {
+      "key": "frame_slot_active",
+      "name": "frame_slot_active",
+      "category": "hud_vfx",
+      "path": "hud_vfx/equipment_slots/frame_slot_active.png",
+      "file_2x": "hud_vfx/equipment_slots/frame_slot_active.png",
+      "file_1x": "hud_vfx/equipment_slots/1x/frame_slot_active.png"
+    },
+    {
+      "key": "frame_slot_inactive",
+      "name": "frame_slot_inactive",
+      "category": "hud_vfx",
+      "path": "hud_vfx/equipment_slots/frame_slot_inactive.png",
+      "file_2x": "hud_vfx/equipment_slots/frame_slot_inactive.png",
+      "file_1x": "hud_vfx/equipment_slots/1x/frame_slot_inactive.png"
+    },
+    {
+      "key": "slot_back",
+      "name": "slot_back",
+      "category": "hud_vfx",
+      "path": "hud_vfx/equipment_slots/slot_back.png",
+      "file_2x": "hud_vfx/equipment_slots/slot_back.png",
+      "file_1x": "hud_vfx/equipment_slots/1x/slot_back.png"
+    },
+    {
+      "key": "slot_body",
+      "name": "slot_body",
+      "category": "hud_vfx",
+      "path": "hud_vfx/equipment_slots/slot_body.png",
+      "file_2x": "hud_vfx/equipment_slots/slot_body.png",
+      "file_1x": "hud_vfx/equipment_slots/1x/slot_body.png"
+    },
+    {
+      "key": "slot_head",
+      "name": "slot_head",
+      "category": "hud_vfx",
+      "path": "hud_vfx/equipment_slots/slot_head.png",
+      "file_2x": "hud_vfx/equipment_slots/slot_head.png",
+      "file_1x": "hud_vfx/equipment_slots/1x/slot_head.png"
+    },
+    {
+      "key": "slot_held",
+      "name": "slot_held",
+      "category": "hud_vfx",
+      "path": "hud_vfx/equipment_slots/slot_held.png",
+      "file_2x": "hud_vfx/equipment_slots/slot_held.png",
+      "file_1x": "hud_vfx/equipment_slots/1x/slot_held.png"
+    },
+    {
+      "key": "slot_legs",
+      "name": "slot_legs",
+      "category": "hud_vfx",
+      "path": "hud_vfx/equipment_slots/slot_legs.png",
+      "file_2x": "hud_vfx/equipment_slots/slot_legs.png",
+      "file_1x": "hud_vfx/equipment_slots/1x/slot_legs.png"
+    },
+    {
+      "key": "slot_mount",
+      "name": "slot_mount",
+      "category": "hud_vfx",
+      "path": "hud_vfx/equipment_slots/slot_mount.png",
+      "file_2x": "hud_vfx/equipment_slots/slot_mount.png",
+      "file_1x": "hud_vfx/equipment_slots/1x/slot_mount.png"
+    },
+    {
+      "key": "slot_shoe_left",
+      "name": "slot_shoe_left",
+      "category": "hud_vfx",
+      "path": "hud_vfx/equipment_slots/slot_shoe_left.png",
+      "file_2x": "hud_vfx/equipment_slots/slot_shoe_left.png",
+      "file_1x": "hud_vfx/equipment_slots/1x/slot_shoe_left.png"
+    },
+    {
+      "key": "slot_shoe_right",
+      "name": "slot_shoe_right",
+      "category": "hud_vfx",
+      "path": "hud_vfx/equipment_slots/slot_shoe_right.png",
+      "file_2x": "hud_vfx/equipment_slots/slot_shoe_right.png",
+      "file_1x": "hud_vfx/equipment_slots/1x/slot_shoe_right.png"
+    },
+    {
+      "key": "vfx_awaken_aura",
+      "name": "vfx_awaken_aura",
+      "category": "hud_vfx",
+      "path": "hud_vfx/social_vfx/vfx_awaken_aura.png",
+      "file_2x": "hud_vfx/social_vfx/vfx_awaken_aura.png",
+      "file_1x": "hud_vfx/social_vfx/1x/vfx_awaken_aura.png"
+    },
+    {
+      "key": "vfx_bro_badge",
+      "name": "vfx_bro_badge",
+      "category": "hud_vfx",
+      "path": "hud_vfx/social_vfx/vfx_bro_badge.png",
+      "file_2x": "hud_vfx/social_vfx/vfx_bro_badge.png",
+      "file_1x": "hud_vfx/social_vfx/1x/vfx_bro_badge.png"
+    },
+    {
+      "key": "vfx_family_leaf",
+      "name": "vfx_family_leaf",
+      "category": "hud_vfx",
+      "path": "hud_vfx/social_vfx/vfx_family_leaf.png",
+      "file_2x": "hud_vfx/social_vfx/vfx_family_leaf.png",
+      "file_1x": "hud_vfx/social_vfx/1x/vfx_family_leaf.png"
+    },
+    {
+      "key": "vfx_guimi_star",
+      "name": "vfx_guimi_star",
+      "category": "hud_vfx",
+      "path": "hud_vfx/social_vfx/vfx_guimi_star.png",
+      "file_2x": "hud_vfx/social_vfx/vfx_guimi_star.png",
+      "file_1x": "hud_vfx/social_vfx/1x/vfx_guimi_star.png"
+    },
+    {
+      "key": "vfx_guimi_tea",
+      "name": "vfx_guimi_tea",
+      "category": "hud_vfx",
+      "path": "hud_vfx/social_vfx/vfx_guimi_tea.png",
+      "file_2x": "hud_vfx/social_vfx/vfx_guimi_tea.png",
+      "file_1x": "hud_vfx/social_vfx/1x/vfx_guimi_tea.png"
+    },
+    {
+      "key": "vfx_lover_heart",
+      "name": "vfx_lover_heart",
+      "category": "hud_vfx",
+      "path": "hud_vfx/social_vfx/vfx_lover_heart.png",
+      "file_2x": "hud_vfx/social_vfx/vfx_lover_heart.png",
+      "file_1x": "hud_vfx/social_vfx/1x/vfx_lover_heart.png"
+    },
+    {
+      "key": "status_age",
+      "name": "status_age",
+      "category": "hud_vfx",
+      "path": "hud_vfx/survival_hud/status_age.png",
+      "file_2x": "hud_vfx/survival_hud/status_age.png",
+      "file_1x": "hud_vfx/survival_hud/1x/status_age.png"
+    },
+    {
+      "key": "status_bleeding",
+      "name": "status_bleeding",
+      "category": "hud_vfx",
+      "path": "hud_vfx/survival_hud/status_bleeding.png",
+      "file_2x": "hud_vfx/survival_hud/status_bleeding.png",
+      "file_1x": "hud_vfx/survival_hud/1x/status_bleeding.png"
+    },
+    {
+      "key": "status_cold",
+      "name": "status_cold",
+      "category": "hud_vfx",
+      "path": "hud_vfx/survival_hud/status_cold.png",
+      "file_2x": "hud_vfx/survival_hud/status_cold.png",
+      "file_1x": "hud_vfx/survival_hud/1x/status_cold.png"
+    },
+    {
+      "key": "status_food",
+      "name": "status_food",
+      "category": "hud_vfx",
+      "path": "hud_vfx/survival_hud/status_food.png",
+      "file_2x": "hud_vfx/survival_hud/status_food.png",
+      "file_1x": "hud_vfx/survival_hud/1x/status_food.png"
+    },
+    {
+      "key": "status_hot",
+      "name": "status_hot",
+      "category": "hud_vfx",
+      "path": "hud_vfx/survival_hud/status_hot.png",
+      "file_2x": "hud_vfx/survival_hud/status_hot.png",
+      "file_1x": "hud_vfx/survival_hud/1x/status_hot.png"
+    },
+    {
+      "key": "status_hungry",
+      "name": "status_hungry",
+      "category": "hud_vfx",
+      "path": "hud_vfx/survival_hud/status_hungry.png",
+      "file_2x": "hud_vfx/survival_hud/status_hungry.png",
+      "file_1x": "hud_vfx/survival_hud/1x/status_hungry.png"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "synced_onelife_next_commit": "474f196a8fcedf67878a7cf0e889a638446e645b",
+  "synced_onelife_next_commit": "84e98efd79b6202f2af249f4baccb7f5cbcd506f",
   "content_pack": "core_ext",
   "coverage": "19/19 (100.0%) + 6 day_night_ui HUD icons",
   "items": [
@@ -198,73 +198,73 @@
   ],
   "ui_and_cinematic_packs": {
     "wilderness_shop_ui": {
-      "dir": "custom_assets/core_ext/wilderness_shop_ui",
-      "metadata": "custom_assets/core_ext/wilderness_shop_ui/metadata.json",
-      "preview": "custom_assets/core_ext/wilderness_shop_ui/wilderness_shop_ui_preview.png",
+      "dir": "core_ext/wilderness_shop_ui",
+      "metadata": "core_ext/wilderness_shop_ui/metadata.json",
+      "preview": "core_ext/wilderness_shop_ui/wilderness_shop_ui_preview.png",
       "target_scripts": [
         "onelife-next/client/scripts/ui/wilderness_shop_panel.gd",
         "onelife-next/client/scripts/ui/stele_shop_modal.gd"
       ],
       "assets": [
-        "frame_shop_modal.png",
-        "frame_shop_card.png",
-        "btn_primary_gold.png",
-        "btn_secondary_wood.png",
-        "icon_trade_points.png",
-        "icon_deposit.png",
-        "icon_withdraw.png",
-        "icon_stock_crate.png",
-        "icon_refresh.png",
-        "icon_search.png"
+        "core_ext/wilderness_shop_ui/frame_shop_modal.png",
+        "core_ext/wilderness_shop_ui/frame_shop_card.png",
+        "core_ext/wilderness_shop_ui/btn_primary_gold.png",
+        "core_ext/wilderness_shop_ui/btn_secondary_wood.png",
+        "core_ext/wilderness_shop_ui/icon_trade_points.png",
+        "core_ext/wilderness_shop_ui/icon_deposit.png",
+        "core_ext/wilderness_shop_ui/icon_withdraw.png",
+        "core_ext/wilderness_shop_ui/icon_stock_crate.png",
+        "core_ext/wilderness_shop_ui/icon_refresh.png",
+        "core_ext/wilderness_shop_ui/icon_search.png"
       ],
       "count": 10,
       "status": "ready"
     },
     "clan_pet_ui": {
-      "dir": "custom_assets/core_ext/clan_pet_ui",
-      "metadata": "custom_assets/core_ext/clan_pet_ui/metadata.json",
-      "preview": "custom_assets/core_ext/clan_pet_ui/clan_pet_ui_preview.png",
+      "dir": "core_ext/clan_pet_ui",
+      "metadata": "core_ext/clan_pet_ui/metadata.json",
+      "preview": "core_ext/clan_pet_ui/clan_pet_ui_preview.png",
       "target_scripts": [
         "onelife-next/client/scripts/ui/tamed_pet_panel.gd",
         "onelife-next/client/scripts/ui/clan_panel.gd",
         "onelife-next/client/scripts/world/sabertooth_visual_fx.gd"
       ],
       "assets": [
-        "frame_pet_card.png",
-        "frame_clan_panel.png",
-        "frame_raid_alert_banner.png",
-        "icon_pet_stroke.png",
-        "icon_pet_feed.png",
-        "icon_pet_guard.png",
-        "icon_pet_follow.png",
-        "icon_clan_crest.png",
-        "icon_clan_hof.png",
-        "icon_milestone_bell.png",
-        "icon_milestone_monument.png"
+        "core_ext/clan_pet_ui/frame_pet_card.png",
+        "core_ext/clan_pet_ui/frame_clan_panel.png",
+        "core_ext/clan_pet_ui/frame_raid_alert_banner.png",
+        "core_ext/clan_pet_ui/icon_pet_stroke.png",
+        "core_ext/clan_pet_ui/icon_pet_feed.png",
+        "core_ext/clan_pet_ui/icon_pet_guard.png",
+        "core_ext/clan_pet_ui/icon_pet_follow.png",
+        "core_ext/clan_pet_ui/icon_clan_crest.png",
+        "core_ext/clan_pet_ui/icon_clan_hof.png",
+        "core_ext/clan_pet_ui/icon_milestone_bell.png",
+        "core_ext/clan_pet_ui/icon_milestone_monument.png"
       ],
       "count": 11,
       "status": "ready"
     },
     "death_cinematic": {
-      "dir": "custom_assets/core_ext/death_cinematic",
-      "metadata": "custom_assets/core_ext/death_cinematic/metadata.json",
-      "preview": "custom_assets/core_ext/death_cinematic/death_cinematic_preview.png",
+      "dir": "core_ext/death_cinematic",
+      "metadata": "core_ext/death_cinematic/metadata.json",
+      "preview": "core_ext/death_cinematic/death_cinematic_preview.png",
       "target_scripts": [
         "onelife-next/client/scripts/ui/death_modal.gd",
         "onelife-next/client/scripts/ui/death_themes.gd",
         "onelife-next/client/scripts/ui/death_silhouette_view.gd"
       ],
       "assets": [
-        "frame_death_memorial_card.png",
-        "cause_old_age.png",
-        "cause_starvation.png",
-        "cause_cold.png",
-        "cause_heat.png",
-        "cause_bleeding.png",
-        "cause_animal.png",
-        "cause_murder.png",
-        "cause_fever.png",
-        "cause_suicide.png"
+        "core_ext/death_cinematic/frame_death_memorial_card.png",
+        "core_ext/death_cinematic/cause_old_age.png",
+        "core_ext/death_cinematic/cause_starvation.png",
+        "core_ext/death_cinematic/cause_cold.png",
+        "core_ext/death_cinematic/cause_heat.png",
+        "core_ext/death_cinematic/cause_bleeding.png",
+        "core_ext/death_cinematic/cause_animal.png",
+        "core_ext/death_cinematic/cause_murder.png",
+        "core_ext/death_cinematic/cause_fever.png",
+        "core_ext/death_cinematic/cause_suicide.png"
       ],
       "count": 10,
       "status": "ready"

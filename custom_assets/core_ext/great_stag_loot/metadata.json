@@ -1,0 +1,67 @@
+{
+  "pack": "core_ext/great_stag_loot",
+  "source_toml": "onelife-next/content_packs/core_ext/items/great_stag_loot.toml",
+  "style_bible": "onelife-art modern hand-drawn 2D indie game style (#422010 outline, RGBA transparent)",
+  "items": [
+    {
+      "id": 100030,
+      "sprite_ref": "core_ext:great_stag_antler",
+      "zh_name": "大角鹿茸",
+      "file_2x": "great_stag_antler.png",
+      "file_1x": "1x/great_stag_antler.png",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": 100031,
+      "sprite_ref": "core_ext:raw_venison",
+      "zh_name": "生大角鹿肉",
+      "file_2x": "raw_venison.png",
+      "file_1x": "1x/raw_venison.png",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": 100032,
+      "sprite_ref": "core_ext:great_stag_hide",
+      "zh_name": "大角鹿皮",
+      "file_2x": "great_stag_hide.png",
+      "file_1x": "1x/great_stag_hide.png",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": 100033,
+      "sprite_ref": "core_ext:roasted_venison",
+      "zh_name": "烤大角鹿肉",
+      "file_2x": "roasted_venison.png",
+      "file_1x": "1x/roasted_venison.png",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "pack": "core_ext/soul_return_fruit",
+  "source_toml": "onelife-next/content_packs/core_ext/items/soul_return_fruit.toml",
+  "style_bible": "onelife-art modern hand-drawn 2D indie game style (#422010 outline, RGBA transparent)",
+  "items": [
+    {
+      "id": 100034,
+      "sprite_ref": "core_ext:soul_return_fruit",
+      "zh_name": "归魂果",
+      "file_2x": "soul_return_fruit.png",
+      "file_1x": "1x/soul_return_fruit.png",
+      "size_2x": [
+        256,
+        256
+      ],
+      "size_1x": [
+        128,
+        128
+      ]
+    }
+  ]
+}

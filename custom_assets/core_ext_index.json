@@ -1,0 +1,225 @@
+{
+  "synced_onelife_next_commit": "d25019bb3f3e8c0484876015c0ea08e32cc54ce6",
+  "content_pack": "core_ext",
+  "coverage": "13/13 (100.0%) + 6 day_night_ui HUD icons",
+  "items": [
+    {
+      "id": 100001,
+      "zh_name": "族碑基座",
+      "sprite_ref": "core_ext:clan_stele_base",
+      "status": "ready",
+      "file_2x": "clan_stele/clan_stele_stage1_base.png",
+      "file_1x": "clan_stele/1x/clan_stele_stage1_base.png"
+    },
+    {
+      "id": 100002,
+      "zh_name": "未刻族碑",
+      "sprite_ref": "core_ext:clan_stele_unmarked",
+      "status": "ready",
+      "file_2x": "clan_stele/clan_stele_stage2_uncarved.png",
+      "file_1x": "clan_stele/1x/clan_stele_stage2_uncarved.png"
+    },
+    {
+      "id": 100003,
+      "zh_name": "已铭刻族碑",
+      "sprite_ref": "core_ext:clan_stele_inscribed",
+      "status": "ready",
+      "file_2x": "clan_stele/clan_stele_stage3_inscribed.png",
+      "file_1x": "clan_stele/1x/clan_stele_stage3_inscribed.png"
+    },
+    {
+      "id": 100010,
+      "zh_name": "荒野商栈",
+      "sprite_ref": "core_ext:wilderness_shop",
+      "status": "ready",
+      "file_2x": "core_ext/wilderness_shop/wilderness_shop.png",
+      "file_1x": "core_ext/wilderness_shop/1x/wilderness_shop.png"
+    },
+    {
+      "id": 100020,
+      "zh_name": "剑齿虎獠牙",
+      "sprite_ref": "core_ext:sabertooth_fang",
+      "status": "ready",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_fang.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_fang.png"
+    },
+    {
+      "id": 100021,
+      "zh_name": "剑齿虎毛皮",
+      "sprite_ref": "core_ext:sabertooth_pelt",
+      "status": "ready",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_pelt.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_pelt.png"
+    },
+    {
+      "id": 100022,
+      "zh_name": "生剑齿虎肉",
+      "sprite_ref": "core_ext:large_raw_meat",
+      "status": "ready",
+      "file_2x": "core_ext/sabertooth_loot/large_raw_meat.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/large_raw_meat.png"
+    },
+    {
+      "id": 100023,
+      "zh_name": "织带纪念项圈",
+      "sprite_ref": "core_ext:sabertooth_memorial",
+      "status": "ready",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_memorial.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_memorial.png"
+    },
+    {
+      "id": 100024,
+      "zh_name": "烤剑齿虎肉",
+      "sprite_ref": "core_ext:cooked_sabertooth_meat",
+      "status": "ready",
+      "file_2x": "core_ext/sabertooth_loot/cooked_sabertooth_meat.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/cooked_sabertooth_meat.png"
+    }
+  ],
+  "creatures": [
+    {
+      "id": 200001,
+      "zh_name": "荒原鹿",
+      "sprite_ref": "core_ext:steppe_deer",
+      "status": "ready",
+      "file_2x": "core_ext/creatures/steppe_deer.png",
+      "file_1x": "core_ext/creatures/1x/steppe_deer.png"
+    },
+    {
+      "id": 200010,
+      "zh_name": "剑齿虎",
+      "sprite_ref": "core_ext:sabertooth",
+      "status": "ready",
+      "file_2x": "core_ext/creatures/sabertooth.png",
+      "file_1x": "core_ext/creatures/1x/sabertooth.png"
+    },
+    {
+      "id": 200011,
+      "zh_name": "剑齿虎幼崽",
+      "sprite_ref": "core_ext:sabertooth_cub",
+      "status": "ready",
+      "file_2x": "core_ext/creatures/sabertooth_cub.png",
+      "file_1x": "core_ext/creatures/1x/sabertooth_cub.png"
+    },
+    {
+      "id": 200012,
+      "zh_name": "驯化剑齿虎",
+      "sprite_ref": "core_ext:sabertooth_tamed",
+      "status": "ready",
+      "file_2x": "core_ext/creatures/sabertooth_tamed.png",
+      "file_1x": "core_ext/creatures/1x/sabertooth_tamed.png"
+    }
+  ],
+  "day_night_ui": [
+    {
+      "key": "phase_dawn",
+      "zh_name": "黎明/破晓",
+      "file_2x": "core_ext/day_night_ui/phase_dawn.png",
+      "file_1x": "core_ext/day_night_ui/1x/phase_dawn.png"
+    },
+    {
+      "key": "phase_day",
+      "zh_name": "白昼",
+      "file_2x": "core_ext/day_night_ui/phase_day.png",
+      "file_1x": "core_ext/day_night_ui/1x/phase_day.png"
+    },
+    {
+      "key": "phase_dusk",
+      "zh_name": "黄昏",
+      "file_2x": "core_ext/day_night_ui/phase_dusk.png",
+      "file_1x": "core_ext/day_night_ui/1x/phase_dusk.png"
+    },
+    {
+      "key": "phase_night",
+      "zh_name": "黑夜",
+      "file_2x": "core_ext/day_night_ui/phase_night.png",
+      "file_1x": "core_ext/day_night_ui/1x/phase_night.png"
+    },
+    {
+      "key": "raid_warning_eyes",
+      "zh_name": "夜袭红瞳预警",
+      "file_2x": "core_ext/day_night_ui/raid_warning_eyes.png",
+      "file_1x": "core_ext/day_night_ui/1x/raid_warning_eyes.png"
+    },
+    {
+      "key": "pet_guard_badge",
+      "zh_name": "护村伙伴盾徽",
+      "file_2x": "core_ext/day_night_ui/pet_guard_badge.png",
+      "file_1x": "core_ext/day_night_ui/1x/pet_guard_badge.png"
+    }
+  ],
+  "ui_and_cinematic_packs": {
+    "wilderness_shop_ui": {
+      "dir": "custom_assets/core_ext/wilderness_shop_ui",
+      "metadata": "custom_assets/core_ext/wilderness_shop_ui/metadata.json",
+      "preview": "custom_assets/core_ext/wilderness_shop_ui/wilderness_shop_ui_preview.png",
+      "target_scripts": [
+        "onelife-next/client/scripts/ui/wilderness_shop_panel.gd",
+        "onelife-next/client/scripts/ui/stele_shop_modal.gd"
+      ],
+      "assets": [
+        "frame_shop_modal.png",
+        "frame_shop_card.png",
+        "btn_primary_gold.png",
+        "btn_secondary_wood.png",
+        "icon_trade_points.png",
+        "icon_deposit.png",
+        "icon_withdraw.png",
+        "icon_stock_crate.png",
+        "icon_refresh.png",
+        "icon_search.png"
+      ],
+      "count": 10,
+      "status": "ready"
+    },
+    "clan_pet_ui": {
+      "dir": "custom_assets/core_ext/clan_pet_ui",
+      "metadata": "custom_assets/core_ext/clan_pet_ui/metadata.json",
+      "preview": "custom_assets/core_ext/clan_pet_ui/clan_pet_ui_preview.png",
+      "target_scripts": [
+        "onelife-next/client/scripts/ui/tamed_pet_panel.gd",
+        "onelife-next/client/scripts/ui/clan_panel.gd",
+        "onelife-next/client/scripts/world/sabertooth_visual_fx.gd"
+      ],
+      "assets": [
+        "frame_pet_card.png",
+        "frame_clan_panel.png",
+        "frame_raid_alert_banner.png",
+        "icon_pet_stroke.png",
+        "icon_pet_feed.png",
+        "icon_pet_guard.png",
+        "icon_pet_follow.png",
+        "icon_clan_crest.png",
+        "icon_clan_hof.png",
+        "icon_milestone_bell.png",
+        "icon_milestone_monument.png"
+      ],
+      "count": 11,
+      "status": "ready"
+    },
+    "death_cinematic": {
+      "dir": "custom_assets/core_ext/death_cinematic",
+      "metadata": "custom_assets/core_ext/death_cinematic/metadata.json",
+      "preview": "custom_assets/core_ext/death_cinematic/death_cinematic_preview.png",
+      "target_scripts": [
+        "onelife-next/client/scripts/ui/death_modal.gd",
+        "onelife-next/client/scripts/ui/death_themes.gd",
+        "onelife-next/client/scripts/ui/death_silhouette_view.gd"
+      ],
+      "assets": [
+        "frame_death_memorial_card.png",
+        "cause_old_age.png",
+        "cause_starvation.png",
+        "cause_cold.png",
+        "cause_heat.png",
+        "cause_bleeding.png",
+        "cause_animal.png",
+        "cause_murder.png",
+        "cause_fever.png",
+        "cause_suicide.png"
+      ],
+      "count": 10,
+      "status": "ready"
+    }
+  }
+}

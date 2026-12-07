@@ -1,0 +1,42 @@
+{
+  "asset_name": "wilderness_shop",
+  "object_id": 100010,
+  "sprite_ref": "core_ext:wilderness_shop",
+  "display_name_zh": "荒野商栈",
+  "display_name_en": "Wilderness Shop",
+  "content_pack": "core_ext",
+  "category": "building",
+  "style": "onelife-art 2x HD (modern high-saturation vector hand-drawn 2D, #422010 deep brown outline, matte hand-drawn texture, 2-step cel shading, top-left warm lighting)",
+  "canvas_2x": {
+    "width": 512,
+    "height": 512
+  },
+  "canvas_1x": {
+    "width": 256,
+    "height": 256
+  },
+  "ground_baseline_y_2x": 472,
+  "ground_baseline_y_1x": 236,
+  "content_bbox_2x": {
+    "x": 28,
+    "y": 74,
+    "width": 456,
+    "height": 398
+  },
+  "file_2x": "wilderness_shop.png",
+  "file_1x": "1x/wilderness_shop.png",
+  "preview": "wilderness_shop_preview.png",
+  "suggested_onelife_sprite_txt": {
+    "anchor_x_offset": 0,
+    "anchor_y_offset": 0,
+    "multiplicative": 0,
+    "note": "Wilderness stone trading post (512x512 2x / 256x256 1x), ground baseline aligned to y=472 (2x) / y=236 (1x)."
+  },
+  "tags": [
+    "wilderness_shop",
+    "shop",
+    "trading_post",
+    "stone_building",
+    "core_ext"
+  ]
+}

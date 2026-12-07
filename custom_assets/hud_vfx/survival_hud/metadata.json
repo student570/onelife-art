@@ -1,0 +1,104 @@
+{
+  "asset_pack": "survival_hud",
+  "category": "hud_vfx",
+  "style": "onelife-art 2x HD (modern high-saturation vector hand-drawn, #422010 outline, matte finish, 2-step cel shading, top-left warm lighting)",
+  "source_references": [
+    "onelife-next/client/scripts/ui/hud_corners.gd",
+    "onelife-next/client/scripts/ui/survival_alert_controller.gd"
+  ],
+  "icon_size_2x": 128,
+  "icon_size_1x": 64,
+  "preview": "survival_hud_preview.png",
+  "icons": [
+    {
+      "key": "status_food",
+      "name_zh": "饱食度",
+      "description_zh": "暖橙金烤派/浆果面包食物图标",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "path_2x": "status_food.png",
+      "path_1x": "1x/status_food.png"
+    },
+    {
+      "key": "status_hungry",
+      "name_zh": "饥饿告警",
+      "description_zh": "空碗配红色警示感叹号图标",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "path_2x": "status_hungry.png",
+      "path_1x": "1x/status_hungry.png"
+    },
+    {
+      "key": "status_cold",
+      "name_zh": "寒冷低温",
+      "description_zh": "冰蓝晶莹雪花配低温蓝色水银温度计",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "path_2x": "status_cold.png",
+      "path_1x": "1x/status_cold.png"
+    },
+    {
+      "key": "status_hot",
+      "name_zh": "炎热高温",
+      "description_zh": "暖橙红炽烈太阳配高温红色水银温度计",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "path_2x": "status_hot.png",
+      "path_1x": "1x/status_hot.png"
+    },
+    {
+      "key": "status_age",
+      "name_zh": "年龄/寿命",
+      "description_zh": "复古黄铜金色流沙沙漏",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "path_2x": "status_age.png",
+      "path_1x": "1x/status_age.png"
+    },
+    {
+      "key": "status_bleeding",
+      "name_zh": "流血/濒死告警",
+      "description_zh": "鲜红水滴配医疗绷带警示",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "path_2x": "status_bleeding.png",
+      "path_1x": "1x/status_bleeding.png"
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "pack": "core_ext/death_cinematic",
+  "target_scripts": [
+    "onelife-next/client/scripts/ui/death_modal.gd",
+    "onelife-next/client/scripts/ui/death_themes.gd",
+    "onelife-next/client/scripts/ui/death_silhouette_view.gd"
+  ],
+  "style_bible": "onelife-art modern hand-drawn 2D indie game style (#422010 outline, RGBA transparent)",
+  "frames": [
+    {
+      "file": "frame_death_memorial_card.png",
+      "file_1x": "1x/frame_death_memorial_card.png",
+      "size_2x": [
+        512,
+        512
+      ],
+      "size_1x": [
+        256,
+        256
+      ],
+      "nine_patch_2x": {
+        "left": 96,
+        "right": 96,
+        "top": 96,
+        "bottom": 96
+      },
+      "nine_patch_1x": {
+        "left": 48,
+        "right": 48,
+        "top": 48,
+        "bottom": 48
+      },
+      "usage": "Universal memorial card base frame for all 9 death themes"
+    }
+  ],
+  "causes": [
+    {
+      "file": "cause_old_age.png",
+      "file_1x": "1x/cause_old_age.png",
+      "cause_key": "old_age",
+      "silhouette_kind": "sunset_leaf",
+      "label_zh": "寿终正寝",
+      "accent_color": "#FFD759",
+      "size_2x": [
+        256,
+        256
+      ],
+      "size_1x": [
+        128,
+        128
+      ]
+    },
+    {
+      "file": "cause_starvation.png",
+      "file_1x": "1x/cause_starvation.png",
+      "cause_key": "starvation",
+      "silhouette_kind": "empty_bowl",
+      "label_zh": "饥饿而死",
+      "accent_color": "#B89B6A",
+      "size_2x": [
+        256,
+        256
+      ],
+      "size_1x": [
+        128,
+        128
+      ]
+    },
+    {
+      "file": "cause_cold.png",
+      "file_1x": "1x/cause_cold.png",
+      "cause_key": "cold",
+      "silhouette_kind": "extinguished_fire",
+      "label_zh": "严寒冻死",
+      "accent_color": "#9AD8F5",
+      "size_2x": [
+        256,
+        256
+      ],
+      "size_1x": [
+        128,
+        128
+      ]
+    },
+    {
+      "file": "cause_heat.png",
+      "file_1x": "1x/cause_heat.png",
+      "cause_key": "heat",
+      "silhouette_kind": "cracked_sun",
+      "label_zh": "酷热中暑",
+      "accent_color": "#F28C38",
+      "size_2x": [
+        256,
+        256
+      ],
+      "size_1x": [
+        128,
+        128
+      ]
+    },
+    {
+      "file": "cause_bleeding.png",
+      "file_1x": "1x/cause_bleeding.png",
+      "cause_key": "bleeding",
+      "silhouette_kind": "bandage_drops",
+      "label_zh": "失血过多",
+      "accent_color": "#B83232",
+      "size_2x": [
+        256,
+        256
+      ],
+      "size_1x": [
+        128,
+        128
+      ]
+    },
+    {
+      "file": "cause_animal.png",
+      "file_1x": "1x/cause_animal.png",
+      "cause_key": "animal",
+      "silhouette_kind": "claw_marks",
+      "label_zh": "遭野兽袭击",
+      "accent_color": "#C94A38",
+      "size_2x": [
+        256,
+        256
+      ],
+      "size_1x": [
+        128,
+        128
+      ]
+    },
+    {
+      "file": "cause_murder.png",
+      "file_1x": "1x/cause_murder.png",
+      "cause_key": "murder",
+      "silhouette_kind": "broken_arrow",
+      "label_zh": "遭人杀害",
+      "accent_color": "#7C5C9E",
+      "size_2x": [
+        256,
+        256
+      ],
+      "size_1x": [
+        128,
+        128
+      ]
+    },
+    {
+      "file": "cause_fever.png",
+      "file_1x": "1x/cause_fever.png",
+      "cause_key": "fever",
+      "silhouette_kind": "dying_candle",
+      "label_zh": "高热病逝",
+      "accent_color": "#D96846",
+      "size_2x": [
+        256,
+        256
+      ],
+      "size_1x": [
+        128,
+        128
+      ]
+    },
+    {
+      "file": "cause_suicide.png",
+      "file_1x": "1x/cause_suicide.png",
+      "cause_key": "suicide",
+      "silhouette_kind": "closed_hourglass",
+      "label_zh": "自我了断",
+      "accent_color": "#A8A8A8",
+      "size_2x": [
+        256,
+        256
+      ],
+      "size_1x": [
+        128,
+        128
+      ]
+    }
+  ]
+}

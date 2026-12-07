@@ -1,0 +1,112 @@
+{
+  "asset_name": "compass",
+  "display_name_zh": "局内罗盘表盘与双指针（4 件套）",
+  "widget_target": "compass_widget.gd",
+  "style": "onelife-art 2x HD (modern high-saturation vector hand-drawn 2D, #422010 deep brown outline, matte hand-drawn texture, 2-step cel shading, top-left warm lighting)",
+  "coordinate_convention": {
+    "default_heading_deg": 0,
+    "default_heading_direction": "north_up",
+    "rotation_origin": "canvas_center"
+  },
+  "preview": "compass_preview.png",
+  "parts": [
+    {
+      "id": "compass_dial",
+      "name_zh": "复古黄铜罗盘表盘底座",
+      "z_index": 0,
+      "rotatable": false,
+      "size_2x": {
+        "width": 256,
+        "height": 256
+      },
+      "size_1x": {
+        "width": 128,
+        "height": 128
+      },
+      "pivot_2x": {
+        "x": 128,
+        "y": 128
+      },
+      "pivot_1x": {
+        "x": 64,
+        "y": 64
+      },
+      "file_2x": "compass_dial.png",
+      "file_1x": "1x/compass_dial.png"
+    },
+    {
+      "id": "compass_needle_home",
+      "name_zh": "归家主指针（暖金箭头 + 深绯红配重尾针）",
+      "z_index": 1,
+      "rotatable": true,
+      "default_angle_deg": 0,
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "pivot_2x": {
+        "x": 64,
+        "y": 64
+      },
+      "pivot_1x": {
+        "x": 32,
+        "y": 32
+      },
+      "file_2x": "compass_needle_home.png",
+      "file_1x": "1x/compass_needle_home.png"
+    },
+    {
+      "id": "compass_needle_social",
+      "name_zh": "情缘追踪副指针（玫瑰粉金细针）",
+      "z_index": 2,
+      "rotatable": true,
+      "default_angle_deg": 0,
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "pivot_2x": {
+        "x": 64,
+        "y": 64
+      },
+      "pivot_1x": {
+        "x": 32,
+        "y": 32
+      },
+      "file_2x": "compass_needle_social.png",
+      "file_1x": "1x/compass_needle_social.png"
+    },
+    {
+      "id": "compass_center_pin",
+      "name_zh": "罗盘中心黄铜铆钉盖帽",
+      "z_index": 3,
+      "rotatable": false,
+      "size_2x": {
+        "width": 64,
+        "height": 64
+      },
+      "size_1x": {
+        "width": 32,
+        "height": 32
+      },
+      "pivot_2x": {
+        "x": 32,
+        "y": 32
+      },
+      "pivot_1x": {
+        "x": 16,
+        "y": 16
+      },
+      "file_2x": "compass_center_pin.png",
+      "file_1x": "1x/compass_center_pin.png"
+    }
+  ]
+}

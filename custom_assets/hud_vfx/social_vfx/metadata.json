@@ -1,0 +1,99 @@
+{
+  "asset_pack": "social_vfx",
+  "display_name_zh": "情缘互动与灵魂觉醒特效图标",
+  "style": "onelife-art 2x HD (modern high-saturation vector hand-drawn, #422010 outline, 2-step cel shading, top-left warm lighting)",
+  "source_reference": "soul_awaken_vfx.gd",
+  "preview": "social_vfx_preview.png",
+  "assets": [
+    {
+      "key": "vfx_lover_heart",
+      "name_zh": "恋人红心",
+      "description_zh": "饱满暖绯红爱心+柔和星芒高光",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "file_2x": "vfx_lover_heart.png",
+      "file_1x": "1x/vfx_lover_heart.png"
+    },
+    {
+      "key": "vfx_guimi_star",
+      "name_zh": "闺蜜双星",
+      "description_zh": "一大一小粉金闪烁四角星+柔光点缀",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "file_2x": "vfx_guimi_star.png",
+      "file_1x": "1x/vfx_guimi_star.png"
+    },
+    {
+      "key": "vfx_guimi_tea",
+      "name_zh": "闺蜜暖茶",
+      "description_zh": "精致手绘暖陶茶杯与袅袅热气",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "file_2x": "vfx_guimi_tea.png",
+      "file_1x": "1x/vfx_guimi_tea.png"
+    },
+    {
+      "key": "vfx_bro_badge",
+      "name_zh": "兄弟情义盾徽",
+      "description_zh": "青蓝与银金镶边迷你盾徽",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "file_2x": "vfx_bro_badge.png",
+      "file_1x": "1x/vfx_bro_badge.png"
+    },
+    {
+      "key": "vfx_family_leaf",
+      "name_zh": "三世同堂金叶",
+      "description_zh": "温润金叶枝芽，叶脉清晰",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "file_2x": "vfx_family_leaf.png",
+      "file_1x": "1x/vfx_family_leaf.png"
+    },
+    {
+      "key": "vfx_awaken_aura",
+      "name_zh": "灵魂觉醒金色光环",
+      "description_zh": "俯视圆环金芒法阵+星尘光点，透明底叠加在角色脚下/周围",
+      "size_2x": {
+        "width": 256,
+        "height": 256
+      },
+      "size_1x": {
+        "width": 128,
+        "height": 128
+      },
+      "file_2x": "vfx_awaken_aura.png",
+      "file_1x": "1x/vfx_awaken_aura.png"
+    }
+  ]
+}

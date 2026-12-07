@@ -1,0 +1,217 @@
+{
+  "asset_pack": "equipment_slots",
+  "style": "onelife-art 2x HD (modern high-saturation vector hand-drawn, #422010 outline, 2-step cel shading, top-left warm lighting)",
+  "source_reference": "onelife-next/client/scripts/ui/equipment_bar.gd",
+  "silhouette_size_2x": {
+    "width": 96,
+    "height": 96
+  },
+  "silhouette_size_1x": {
+    "width": 48,
+    "height": 48
+  },
+  "frame_size_2x": {
+    "width": 128,
+    "height": 128
+  },
+  "frame_size_1x": {
+    "width": 64,
+    "height": 64
+  },
+  "slots": [
+    {
+      "slot_index": 0,
+      "key": "head",
+      "label_zh": "头",
+      "category": "clothing",
+      "description_zh": "草帽/帽子剪影",
+      "size_2x": {
+        "width": 96,
+        "height": 96
+      },
+      "size_1x": {
+        "width": 48,
+        "height": 48
+      },
+      "file_2x": "slot_head.png",
+      "file_1x": "1x/slot_head.png"
+    },
+    {
+      "slot_index": 1,
+      "key": "body",
+      "label_zh": "身",
+      "category": "clothing",
+      "description_zh": "短袍/上衣剪影",
+      "size_2x": {
+        "width": 96,
+        "height": 96
+      },
+      "size_1x": {
+        "width": 48,
+        "height": 48
+      },
+      "file_2x": "slot_body.png",
+      "file_1x": "1x/slot_body.png"
+    },
+    {
+      "slot_index": 2,
+      "key": "legs",
+      "label_zh": "腿",
+      "category": "clothing",
+      "description_zh": "长裤/下装剪影",
+      "size_2x": {
+        "width": 96,
+        "height": 96
+      },
+      "size_1x": {
+        "width": 48,
+        "height": 48
+      },
+      "file_2x": "slot_legs.png",
+      "file_1x": "1x/slot_legs.png"
+    },
+    {
+      "slot_index": 3,
+      "key": "shoe_left",
+      "label_zh": "左鞋",
+      "category": "clothing",
+      "description_zh": "左脚靴子剪影",
+      "size_2x": {
+        "width": 96,
+        "height": 96
+      },
+      "size_1x": {
+        "width": 48,
+        "height": 48
+      },
+      "file_2x": "slot_shoe_left.png",
+      "file_1x": "1x/slot_shoe_left.png"
+    },
+    {
+      "slot_index": 4,
+      "key": "shoe_right",
+      "label_zh": "右鞋",
+      "category": "clothing",
+      "description_zh": "右脚靴子剪影（与左鞋对称呼应）",
+      "size_2x": {
+        "width": 96,
+        "height": 96
+      },
+      "size_1x": {
+        "width": 48,
+        "height": 48
+      },
+      "file_2x": "slot_shoe_right.png",
+      "file_1x": "1x/slot_shoe_right.png"
+    },
+    {
+      "slot_index": 5,
+      "key": "back",
+      "label_zh": "背",
+      "category": "clothing",
+      "description_zh": "双肩背包剪影",
+      "size_2x": {
+        "width": 96,
+        "height": 96
+      },
+      "size_1x": {
+        "width": 48,
+        "height": 48
+      },
+      "file_2x": "slot_back.png",
+      "file_1x": "1x/slot_back.png"
+    },
+    {
+      "slot_index": 6,
+      "key": "held",
+      "label_zh": "手持",
+      "category": "equipment",
+      "description_zh": "手掌/握持剪影",
+      "size_2x": {
+        "width": 96,
+        "height": 96
+      },
+      "size_1x": {
+        "width": 48,
+        "height": 48
+      },
+      "file_2x": "slot_held.png",
+      "file_1x": "1x/slot_held.png"
+    },
+    {
+      "slot_index": 7,
+      "key": "mount",
+      "label_zh": "坐骑",
+      "category": "equipment",
+      "description_zh": "马头/马鞍剪影",
+      "size_2x": {
+        "width": 96,
+        "height": 96
+      },
+      "size_1x": {
+        "width": 48,
+        "height": 48
+      },
+      "file_2x": "slot_mount.png",
+      "file_1x": "1x/slot_mount.png"
+    }
+  ],
+  "frames": [
+    {
+      "id": "frame_slot_inactive",
+      "state": "inactive",
+      "label_zh": "未激活/空槽位底框",
+      "description_zh": "深胡桃木凹槽 + 低调古铜细框（Nine-Patch）",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "nine_patch_margins_2x": {
+        "left": 28,
+        "right": 28,
+        "top": 28,
+        "bottom": 28
+      },
+      "nine_patch_margins_1x": {
+        "left": 14,
+        "right": 14,
+        "top": 14,
+        "bottom": 14
+      },
+      "file_2x": "frame_slot_inactive.png",
+      "file_1x": "1x/frame_slot_inactive.png"
+    },
+    {
+      "id": "frame_slot_active",
+      "state": "active",
+      "label_zh": "已装备/高亮槽位底框",
+      "description_zh": "暖深棕底 + 亮鎏金边角与内发光边（Nine-Patch）",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "nine_patch_margins_2x": {
+        "left": 32,
+        "right": 32,
+        "top": 32,
+        "bottom": 32
+      },
+      "nine_patch_margins_1x": {
+        "left": 16,
+        "right": 16,
+        "top": 16,
+        "bottom": 16
+      },
+      "file_2x": "frame_slot_active.png",
+      "file_1x": "1x/frame_slot_active.png"
+    }
+  ]
+}

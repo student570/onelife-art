@@ -1,0 +1,138 @@
+{
+  "asset_group": "creatures",
+  "content_pack": "core_ext",
+  "display_name_zh": "荒野新生物（剑齿虎三形态 + 荒原鹿）",
+  "style": "onelife-art 2x HD (modern high-saturation vector hand-drawn, #422010 outline, 2-step cel shading, top-left warm lighting, facing right)",
+  "creatures": [
+    {
+      "creature_id": 200010,
+      "sprite_ref": "core_ext:sabertooth",
+      "name_zh": "剑齿虎",
+      "name_en": "Sabertooth",
+      "description_zh": "矫健威猛的史前剑齿虎，暖黄褐虎纹皮毛、醒目长弯象牙獠牙、锐利夜袭掠食者姿态",
+      "file_2x": "sabertooth.png",
+      "file_1x": "1x/sabertooth.png",
+      "facing": "right",
+      "canvas_2x": {
+        "width": 256,
+        "height": 256
+      },
+      "canvas_1x": {
+        "width": 128,
+        "height": 128
+      },
+      "ground_baseline_y_2x": 236,
+      "ground_baseline_y_1x": 118,
+      "sprite_bbox_2x": {
+        "x": 10,
+        "y": 93,
+        "width": 236,
+        "height": 143
+      },
+      "tags": [
+        "sabertooth",
+        "predator",
+        "wilderness",
+        "core_ext"
+      ]
+    },
+    {
+      "creature_id": 200011,
+      "sprite_ref": "core_ext:sabertooth_cub",
+      "name_zh": "剑齿虎幼崽",
+      "name_en": "Sabertooth Cub",
+      "description_zh": "圆润可爱的剑齿虎幼崽，大爪子、浅褐虎纹、刚冒出一点点小獠牙，好奇温和神态",
+      "file_2x": "sabertooth_cub.png",
+      "file_1x": "1x/sabertooth_cub.png",
+      "facing": "right",
+      "canvas_2x": {
+        "width": 192,
+        "height": 192
+      },
+      "canvas_1x": {
+        "width": 96,
+        "height": 96
+      },
+      "ground_baseline_y_2x": 176,
+      "ground_baseline_y_1x": 88,
+      "sprite_bbox_2x": {
+        "x": 14,
+        "y": 68,
+        "width": 164,
+        "height": 108
+      },
+      "tags": [
+        "sabertooth_cub",
+        "cub",
+        "tameable",
+        "wilderness",
+        "core_ext"
+      ]
+    },
+    {
+      "creature_id": 200012,
+      "sprite_ref": "core_ext:sabertooth_tamed",
+      "name_zh": "驯化剑齿虎",
+      "name_en": "Tamed Sabertooth",
+      "description_zh": "成年驯化护村剑齿虎，脖颈佩戴暖红金手工织带项圈，眼神忠诚沉稳",
+      "file_2x": "sabertooth_tamed.png",
+      "file_1x": "1x/sabertooth_tamed.png",
+      "facing": "right",
+      "canvas_2x": {
+        "width": 256,
+        "height": 256
+      },
+      "canvas_1x": {
+        "width": 128,
+        "height": 128
+      },
+      "ground_baseline_y_2x": 236,
+      "ground_baseline_y_1x": 118,
+      "sprite_bbox_2x": {
+        "x": 10,
+        "y": 93,
+        "width": 236,
+        "height": 143
+      },
+      "tags": [
+        "sabertooth_tamed",
+        "guardian",
+        "tamed",
+        "wilderness",
+        "core_ext"
+      ]
+    },
+    {
+      "creature_id": 200001,
+      "sprite_ref": "core_ext:steppe_deer",
+      "name_zh": "荒原鹿",
+      "name_en": "Steppe Deer",
+      "description_zh": "修长警觉的草原荒原鹿，暖沙褐皮毛、优雅分叉鹿角与白色尾簇",
+      "file_2x": "steppe_deer.png",
+      "file_1x": "1x/steppe_deer.png",
+      "facing": "right",
+      "canvas_2x": {
+        "width": 256,
+        "height": 256
+      },
+      "canvas_1x": {
+        "width": 128,
+        "height": 128
+      },
+      "ground_baseline_y_2x": 236,
+      "ground_baseline_y_1x": 118,
+      "sprite_bbox_2x": {
+        "x": 45,
+        "y": 14,
+        "width": 166,
+        "height": 222
+      },
+      "tags": [
+        "steppe_deer",
+        "herbivore",
+        "wilderness",
+        "core_ext"
+      ]
+    }
+  ]
+}

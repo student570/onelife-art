@@ -1,0 +1,112 @@
+{
+  "asset_pack": "sabertooth_loot",
+  "namespace": "core_ext",
+  "display_name_zh": "剑齿虎战利品与纪念物",
+  "style": "onelife-art 2x HD (modern high-saturation vector hand-drawn, #422010 outline, matte texture, 2-step cel shading, top-left warm lighting)",
+  "canvas_2x": {
+    "width": 128,
+    "height": 128
+  },
+  "canvas_1x": {
+    "width": 64,
+    "height": 64
+  },
+  "preview": "sabertooth_loot_preview.png",
+  "items": [
+    {
+      "object_id": 100020,
+      "sprite_ref": "core_ext:sabertooth_fang",
+      "name_zh": "剑齿虎獠牙",
+      "name_en": "Sabertooth Fang",
+      "description_zh": "修长微弯的象牙白剑齿虎尖牙，牙根带温润骨质质感",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "file_2x": "sabertooth_fang.png",
+      "file_1x": "1x/sabertooth_fang.png",
+      "path_2x": "custom_assets/core_ext/sabertooth_loot/sabertooth_fang.png",
+      "path_1x": "custom_assets/core_ext/sabertooth_loot/1x/sabertooth_fang.png"
+    },
+    {
+      "object_id": 100021,
+      "sprite_ref": "core_ext:sabertooth_pelt",
+      "name_zh": "剑齿虎毛皮",
+      "name_en": "Sabertooth Pelt",
+      "description_zh": "厚实折叠的暖金褐色虎纹毛皮",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "file_2x": "sabertooth_pelt.png",
+      "file_1x": "1x/sabertooth_pelt.png",
+      "path_2x": "custom_assets/core_ext/sabertooth_loot/sabertooth_pelt.png",
+      "path_1x": "custom_assets/core_ext/sabertooth_loot/1x/sabertooth_pelt.png"
+    },
+    {
+      "object_id": 100022,
+      "sprite_ref": "core_ext:large_raw_meat",
+      "name_zh": "生剑齿虎肉",
+      "name_en": "Large Raw Meat",
+      "description_zh": "饱满带骨截面的鲜红大理石纹大块生肉",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "file_2x": "large_raw_meat.png",
+      "file_1x": "1x/large_raw_meat.png",
+      "path_2x": "custom_assets/core_ext/sabertooth_loot/large_raw_meat.png",
+      "path_1x": "custom_assets/core_ext/sabertooth_loot/1x/large_raw_meat.png"
+    },
+    {
+      "object_id": 100023,
+      "sprite_ref": "core_ext:sabertooth_memorial",
+      "name_zh": "织带纪念项圈",
+      "name_en": "Sabertooth Memorial Collar",
+      "description_zh": "红金手工编织的宠物纪念项圈，缀有一枚小木牌与迷你牙饰，温情厚重",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "file_2x": "sabertooth_memorial.png",
+      "file_1x": "1x/sabertooth_memorial.png",
+      "path_2x": "custom_assets/core_ext/sabertooth_loot/sabertooth_memorial.png",
+      "path_1x": "custom_assets/core_ext/sabertooth_loot/1x/sabertooth_memorial.png"
+    },
+    {
+      "object_id": 100024,
+      "sprite_ref": "core_ext:cooked_sabertooth_meat",
+      "name_zh": "烤剑齿虎肉",
+      "name_en": "Cooked Sabertooth Meat",
+      "description_zh": "焦香诱人的金褐炙烤大块带骨烤肉，带烤痕与油润高光",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "file_2x": "cooked_sabertooth_meat.png",
+      "file_1x": "1x/cooked_sabertooth_meat.png",
+      "path_2x": "custom_assets/core_ext/sabertooth_loot/cooked_sabertooth_meat.png",
+      "path_1x": "custom_assets/core_ext/sabertooth_loot/1x/cooked_sabertooth_meat.png"
+    }
+  ]
+}

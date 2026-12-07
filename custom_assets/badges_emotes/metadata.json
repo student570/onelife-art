@@ -1,0 +1,326 @@
+{
+  "asset_pack": "badges_emotes",
+  "style": "onelife-art 2x HD (modern high-saturation vector hand-drawn, #422010 outline, 2-step cel shading, top-left warm lighting)",
+  "icon_size_2x": 128,
+  "icon_size_1x": 64,
+  "source_reference": "onelife-next/client/scripts/world/entity_view_badges.gd",
+  "emotes": [
+    {
+      "key": "happy",
+      "label_zh": "开心",
+      "file_2x": "emotes/emote_happy.png",
+      "file_1x": "emotes/1x/emote_happy.png"
+    },
+    {
+      "key": "joy",
+      "label_zh": "喜悦",
+      "file_2x": "emotes/emote_joy.png",
+      "file_1x": "emotes/1x/emote_joy.png"
+    },
+    {
+      "key": "love",
+      "label_zh": "喜爱",
+      "file_2x": "emotes/emote_love.png",
+      "file_1x": "emotes/1x/emote_love.png"
+    },
+    {
+      "key": "mad",
+      "label_zh": "生气",
+      "file_2x": "emotes/emote_mad.png",
+      "file_1x": "emotes/1x/emote_mad.png"
+    },
+    {
+      "key": "shock",
+      "label_zh": "惊讶",
+      "file_2x": "emotes/emote_shock.png",
+      "file_1x": "emotes/1x/emote_shock.png"
+    },
+    {
+      "key": "sad",
+      "label_zh": "伤心",
+      "file_2x": "emotes/emote_sad.png",
+      "file_1x": "emotes/1x/emote_sad.png"
+    },
+    {
+      "key": "ill",
+      "label_zh": "生病",
+      "file_2x": "emotes/emote_ill.png",
+      "file_1x": "emotes/1x/emote_ill.png"
+    },
+    {
+      "key": "wink",
+      "label_zh": "眨眼",
+      "file_2x": "emotes/emote_wink.png",
+      "file_1x": "emotes/1x/emote_wink.png"
+    },
+    {
+      "key": "blush",
+      "label_zh": "害羞",
+      "file_2x": "emotes/emote_blush.png",
+      "file_1x": "emotes/1x/emote_blush.png"
+    }
+  ],
+  "soul_titles": [
+    {
+      "title_id": 1,
+      "slug": "loving_mother",
+      "name_zh": "慈母之魂",
+      "file_2x": "soul_titles/title_1_loving_mother.png",
+      "file_1x": "soul_titles/1x/title_1_loving_mother.png"
+    },
+    {
+      "title_id": 2,
+      "slug": "watcher",
+      "name_zh": "守望者",
+      "file_2x": "soul_titles/title_2_watcher.png",
+      "file_1x": "soul_titles/1x/title_2_watcher.png"
+    },
+    {
+      "title_id": 3,
+      "slug": "guide",
+      "name_zh": "引路人",
+      "file_2x": "soul_titles/title_3_guide.png",
+      "file_1x": "soul_titles/1x/title_3_guide.png"
+    },
+    {
+      "title_id": 4,
+      "slug": "artisan",
+      "name_zh": "巧手匠心",
+      "file_2x": "soul_titles/title_4_artisan.png",
+      "file_1x": "soul_titles/1x/title_4_artisan.png"
+    },
+    {
+      "title_id": 5,
+      "slug": "longevity",
+      "name_zh": "长寿之魂",
+      "file_2x": "soul_titles/title_5_longevity.png",
+      "file_1x": "soul_titles/1x/title_5_longevity.png"
+    },
+    {
+      "title_id": 6,
+      "slug": "golden_wedding",
+      "name_zh": "金婚伴侣",
+      "file_2x": "soul_titles/title_6_golden_wedding.png",
+      "file_1x": "soul_titles/1x/title_6_golden_wedding.png"
+    },
+    {
+      "title_id": 7,
+      "slug": "confidante",
+      "name_zh": "白首闺蜜",
+      "file_2x": "soul_titles/title_7_confidante.png",
+      "file_1x": "soul_titles/1x/title_7_confidante.png"
+    },
+    {
+      "title_id": 8,
+      "slug": "comrades",
+      "name_zh": "生死之交",
+      "file_2x": "soul_titles/title_8_comrades.png",
+      "file_1x": "soul_titles/1x/title_8_comrades.png"
+    },
+    {
+      "title_id": 9,
+      "slug": "reunion",
+      "name_zh": "故人重逢",
+      "file_2x": "soul_titles/title_9_reunion.png",
+      "file_1x": "soul_titles/1x/title_9_reunion.png"
+    }
+  ],
+  "roles": [
+    {
+      "mode": "leader",
+      "label_zh": "领袖",
+      "file_2x": "roles/role_leader.png",
+      "file_1x": "roles/1x/role_leader.png"
+    },
+    {
+      "mode": "follower",
+      "label_zh": "追随者",
+      "file_2x": "roles/role_follower.png",
+      "file_1x": "roles/1x/role_follower.png"
+    }
+  ],
+  "frames": [
+    {
+      "id": "frame_soul_title_gold",
+      "label_zh": "灵魂称号鎏金缎带底框",
+      "size_2x": {
+        "width": 512,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 256,
+        "height": 64
+      },
+      "nine_patch_margins_2x": {
+        "left": 116,
+        "right": 116,
+        "top": 24,
+        "bottom": 34
+      },
+      "nine_patch_margins_1x": {
+        "left": 58,
+        "right": 58,
+        "top": 12,
+        "bottom": 17
+      },
+      "file_2x": "frames/frame_soul_title_gold.png",
+      "file_1x": "frames/1x/frame_soul_title_gold.png"
+    },
+    {
+      "id": "frame_emote_bubble",
+      "label_zh": "局内小表情羊皮纸气泡底框",
+      "size_2x": {
+        "width": 384,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 192,
+        "height": 64
+      },
+      "nine_patch_margins_2x": {
+        "left": 56,
+        "right": 56,
+        "top": 20,
+        "bottom": 38
+      },
+      "nine_patch_margins_1x": {
+        "left": 28,
+        "right": 28,
+        "top": 10,
+        "bottom": 19
+      },
+      "file_2x": "frames/frame_emote_bubble.png",
+      "file_1x": "frames/1x/frame_emote_bubble.png"
+    },
+    {
+      "id": "frame_role_leader",
+      "label_zh": "领袖暗金纹饰牌匾底框",
+      "size_2x": {
+        "width": 384,
+        "height": 112
+      },
+      "size_1x": {
+        "width": 192,
+        "height": 56
+      },
+      "nine_patch_margins_2x": {
+        "left": 48,
+        "right": 48,
+        "top": 24,
+        "bottom": 24
+      },
+      "nine_patch_margins_1x": {
+        "left": 24,
+        "right": 24,
+        "top": 12,
+        "bottom": 12
+      },
+      "file_2x": "frames/frame_role_leader.png",
+      "file_1x": "frames/1x/frame_role_leader.png"
+    },
+    {
+      "id": "frame_role_follower",
+      "label_zh": "追随者青蓝徽章牌匾底框",
+      "size_2x": {
+        "width": 384,
+        "height": 112
+      },
+      "size_1x": {
+        "width": 192,
+        "height": 56
+      },
+      "nine_patch_margins_2x": {
+        "left": 48,
+        "right": 48,
+        "top": 24,
+        "bottom": 24
+      },
+      "nine_patch_margins_1x": {
+        "left": 24,
+        "right": 24,
+        "top": 12,
+        "bottom": 12
+      },
+      "file_2x": "frames/frame_role_follower.png",
+      "file_1x": "frames/1x/frame_role_follower.png"
+    },
+    {
+      "id": "frame_speech_bubble",
+      "label_zh": "局内聊天说话气泡底框",
+      "size_2x": {
+        "width": 448,
+        "height": 224
+      },
+      "size_1x": {
+        "width": 224,
+        "height": 112
+      },
+      "nine_patch_margins_2x": {
+        "left": 40,
+        "right": 40,
+        "top": 28,
+        "bottom": 62
+      },
+      "nine_patch_margins_1x": {
+        "left": 20,
+        "right": 20,
+        "top": 14,
+        "bottom": 31
+      },
+      "file_2x": "frames/frame_speech_bubble.png",
+      "file_1x": "frames/1x/frame_speech_bubble.png"
+    },
+    {
+      "id": "frame_toast_banner",
+      "label_zh": "系统提示卷轴横幅底框",
+      "size_2x": {
+        "width": 512,
+        "height": 144
+      },
+      "size_1x": {
+        "width": 256,
+        "height": 72
+      },
+      "nine_patch_margins_2x": {
+        "left": 68,
+        "right": 68,
+        "top": 28,
+        "bottom": 28
+      },
+      "nine_patch_margins_1x": {
+        "left": 34,
+        "right": 34,
+        "top": 14,
+        "bottom": 14
+      },
+      "file_2x": "frames/frame_toast_banner.png",
+      "file_1x": "frames/1x/frame_toast_banner.png"
+    },
+    {
+      "id": "frame_soul_hall_panel",
+      "label_zh": "灵魂殿堂雕花面板装饰框",
+      "size_2x": {
+        "width": 768,
+        "height": 576
+      },
+      "size_1x": {
+        "width": 384,
+        "height": 288
+      },
+      "nine_patch_margins_2x": {
+        "left": 116,
+        "right": 116,
+        "top": 116,
+        "bottom": 116
+      },
+      "nine_patch_margins_1x": {
+        "left": 58,
+        "right": 58,
+        "top": 58,
+        "bottom": 58
+      },
+      "file_2x": "frames/frame_soul_hall_panel.png",
+      "file_1x": "frames/1x/frame_soul_hall_panel.png"
+    }
+  ]
+}

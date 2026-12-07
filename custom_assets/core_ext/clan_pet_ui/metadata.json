@@ -1,0 +1,311 @@
+{
+  "pack": "clan_pet_ui",
+  "title": "驯化剑齿虎互动卡、家族谱系面板与夜袭预警横幅 UI 皮肤与图标套件",
+  "style": "onelife-art Style Bible (现代高饱和矢量手绘 2D 独立游戏风, #422010 深棕轮廓线, 哑光手绘质感, 2阶赛璐璐明暗, 左上暖光, 暖胡桃木 #3B2618 / 古铜鎏金 #D9A441 #FFD759 / 赤红警戒 #C94A38)",
+  "count": 11,
+  "frames": [
+    {
+      "key": "frame_pet_card",
+      "name_zh": "驯化剑齿虎互动卡九宫格底框",
+      "name_en": "Tamed Pet Card Nine-Patch Frame",
+      "category": "nine_patch_frame",
+      "size_2x": [
+        256,
+        192
+      ],
+      "size_1x": [
+        128,
+        96
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/clan_pet_ui/frame_pet_card.png",
+      "path_1x": "custom_assets/core_ext/clan_pet_ui/1x/frame_pet_card.png",
+      "client_script": "client/scripts/ui/tamed_pet_panel.gd",
+      "script_fields": [
+        "TamedPetPanel",
+        "add_theme_stylebox_override('panel', ...)",
+        "custom_minimum_size=Vector2(256, 0)"
+      ],
+      "target_ui_size": [
+        260,
+        164
+      ],
+      "nine_patch_margins_2x": {
+        "left": 56,
+        "top": 52,
+        "right": 56,
+        "bottom": 52
+      },
+      "nine_patch_margins_1x": {
+        "left": 28,
+        "top": 26,
+        "right": 28,
+        "bottom": 26
+      }
+    },
+    {
+      "key": "frame_clan_panel",
+      "name_zh": "家族谱系大面板九宫格底框",
+      "name_en": "Clan Lineage Panel Nine-Patch Frame",
+      "category": "nine_patch_frame",
+      "size_2x": [
+        512,
+        512
+      ],
+      "size_1x": [
+        256,
+        256
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/clan_pet_ui/frame_clan_panel.png",
+      "path_1x": "custom_assets/core_ext/clan_pet_ui/1x/frame_clan_panel.png",
+      "client_script": "client/scripts/ui/clan_panel.gd",
+      "script_fields": [
+        "ClanPanel",
+        "add_theme_stylebox_override('panel', ...)",
+        "offset=(-290..290, -230..230)"
+      ],
+      "target_ui_size": [
+        580,
+        460
+      ],
+      "nine_patch_margins_2x": {
+        "left": 124,
+        "top": 124,
+        "right": 124,
+        "bottom": 124
+      },
+      "nine_patch_margins_1x": {
+        "left": 62,
+        "top": 62,
+        "right": 62,
+        "bottom": 62
+      }
+    },
+    {
+      "key": "frame_raid_alert_banner",
+      "name_zh": "夜袭八方向预警横幅九宫格底框",
+      "name_en": "Night Raid 8-Direction Alert Banner Frame",
+      "category": "nine_patch_frame",
+      "size_2x": [
+        512,
+        96
+      ],
+      "size_1x": [
+        256,
+        48
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/clan_pet_ui/frame_raid_alert_banner.png",
+      "path_1x": "custom_assets/core_ext/clan_pet_ui/1x/frame_raid_alert_banner.png",
+      "client_script": "client/scripts/world/sabertooth_visual_fx.gd",
+      "script_fields": [
+        "SabertoothVisualFx._alert_banner",
+        "_build_alert_banner()",
+        "show_raid_alert()"
+      ],
+      "target_ui_size": [
+        500,
+        48
+      ],
+      "nine_patch_margins_2x": {
+        "left": 76,
+        "top": 28,
+        "right": 76,
+        "bottom": 28
+      },
+      "nine_patch_margins_1x": {
+        "left": 38,
+        "top": 14,
+        "right": 38,
+        "bottom": 14
+      }
+    }
+  ],
+  "icons": [
+    {
+      "key": "icon_pet_stroke",
+      "name_zh": "抚摸宠物图标",
+      "name_en": "Pet Stroke Icon",
+      "category": "pet_action_icon",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/clan_pet_ui/icon_pet_stroke.png",
+      "path_1x": "custom_assets/core_ext/clan_pet_ui/1x/icon_pet_stroke.png",
+      "client_script": "client/scripts/ui/tamed_pet_panel.gd",
+      "script_fields": [
+        "_pet_btn",
+        "_on_pet_pressed()",
+        "pet_action_requested(..., 'pet', '')"
+      ]
+    },
+    {
+      "key": "icon_pet_feed",
+      "name_zh": "喂肉图标",
+      "name_en": "Pet Feed Meat Icon",
+      "category": "pet_action_icon",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/clan_pet_ui/icon_pet_feed.png",
+      "path_1x": "custom_assets/core_ext/clan_pet_ui/1x/icon_pet_feed.png",
+      "client_script": "client/scripts/ui/tamed_pet_panel.gd",
+      "script_fields": [
+        "_feed_btn",
+        "_on_feed_pressed()",
+        "pet_action_requested(..., 'feed', '')"
+      ]
+    },
+    {
+      "key": "icon_pet_guard",
+      "name_zh": "守村模式图标",
+      "name_en": "Pet Guard Mode Icon",
+      "category": "pet_action_icon",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/clan_pet_ui/icon_pet_guard.png",
+      "path_1x": "custom_assets/core_ext/clan_pet_ui/1x/icon_pet_guard.png",
+      "client_script": "client/scripts/ui/tamed_pet_panel.gd",
+      "script_fields": [
+        "_mode_toggle_btn",
+        "_status_badge_lbl",
+        "_mode == 'guard'"
+      ]
+    },
+    {
+      "key": "icon_pet_follow",
+      "name_zh": "跟随模式图标",
+      "name_en": "Pet Follow Mode Icon",
+      "category": "pet_action_icon",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/clan_pet_ui/icon_pet_follow.png",
+      "path_1x": "custom_assets/core_ext/clan_pet_ui/1x/icon_pet_follow.png",
+      "client_script": "client/scripts/ui/tamed_pet_panel.gd",
+      "script_fields": [
+        "_mode_toggle_btn",
+        "_status_badge_lbl",
+        "_mode == 'follow'"
+      ]
+    },
+    {
+      "key": "icon_clan_crest",
+      "name_zh": "家族徽记图标",
+      "name_en": "Clan Crest Icon",
+      "category": "clan_milestone_icon",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/clan_pet_ui/icon_clan_crest.png",
+      "path_1x": "custom_assets/core_ext/clan_pet_ui/1x/icon_clan_crest.png",
+      "client_script": "client/scripts/ui/clan_panel.gd",
+      "script_fields": [
+        "_title_lbl",
+        "format_clan_title()"
+      ]
+    },
+    {
+      "key": "icon_clan_hof",
+      "name_zh": "名人堂家族星徽图标",
+      "name_en": "Hall of Fame Clan Star Badge Icon",
+      "category": "clan_milestone_icon",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/clan_pet_ui/icon_clan_hof.png",
+      "path_1x": "custom_assets/core_ext/clan_pet_ui/1x/icon_clan_hof.png",
+      "client_script": "client/scripts/ui/clan_panel.gd",
+      "script_fields": [
+        "_hof_lbl",
+        "hall_of_fame",
+        "MILESTONE_KIND_LABELS['hall_of_fame']"
+      ]
+    },
+    {
+      "key": "icon_milestone_bell",
+      "name_zh": "钟楼里程碑图标",
+      "name_en": "Bell Tower Milestone Icon",
+      "category": "clan_milestone_icon",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/clan_pet_ui/icon_milestone_bell.png",
+      "path_1x": "custom_assets/core_ext/clan_pet_ui/1x/icon_milestone_bell.png",
+      "client_script": "client/scripts/ui/clan_panel.gd",
+      "script_fields": [
+        "_progress_lbl",
+        "bell_tower_done",
+        "MILESTONE_KIND_LABELS['bell_tower']"
+      ]
+    },
+    {
+      "key": "icon_milestone_monument",
+      "name_zh": "纪念碑里程碑图标",
+      "name_en": "Monument Milestone Icon",
+      "category": "clan_milestone_icon",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/clan_pet_ui/icon_milestone_monument.png",
+      "path_1x": "custom_assets/core_ext/clan_pet_ui/1x/icon_milestone_monument.png",
+      "client_script": "client/scripts/ui/clan_panel.gd",
+      "script_fields": [
+        "_progress_lbl",
+        "monument_done",
+        "MILESTONE_KIND_LABELS['monument']"
+      ]
+    }
+  ],
+  "preview": "custom_assets/core_ext/clan_pet_ui/clan_pet_ui_preview.png"
+}

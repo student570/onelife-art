@@ -1,0 +1,74 @@
+{
+  "asset_name": "clan_stele",
+  "display_name_zh": "族碑",
+  "style": "onelife-art 2x HD (modern high-saturation vector hand-drawn, #422010 outline, 2-step cel shading, top-left warm lighting)",
+  "canvas_2x": {
+    "width": 256,
+    "height": 512
+  },
+  "canvas_1x": {
+    "width": 128,
+    "height": 256
+  },
+  "ground_baseline_y_2x": 482,
+  "ground_baseline_y_1x": 241,
+  "suggested_onelife_sprite_txt": {
+    "anchor_x_offset": 0,
+    "anchor_y_offset": 0,
+    "multiplicative": 0,
+    "note": "Matches OneLife Monolith (#1114, 128x256 1x / 256x512 2x). All 3 stages share identical ground baseline and pedestal alignment for zero-jitter stage transitions."
+  },
+  "stages": [
+    {
+      "stage": 1,
+      "id": "clan_stele_stage1_base",
+      "name_zh": "族碑基座",
+      "description_zh": "放石块/土坯基座，顶面预留榫槽用于砌上大石碑体",
+      "file_2x": "clan_stele_stage1_base.png",
+      "file_1x": "1x/clan_stele_stage1_base.png",
+      "object_id": 100001,
+      "name_en": "Clan Stele Base",
+      "sprite_ref": "core_ext:clan_stele_base",
+      "tags": [
+        "clan_stele_base",
+        "clan_stele",
+        "stone_building"
+      ]
+    },
+    {
+      "stage": 2,
+      "id": "clan_stele_stage2_uncarved",
+      "name_zh": "未刻族碑",
+      "description_zh": "在基座上砌立整块弧顶大石，碑面光滑未铭刻",
+      "file_2x": "clan_stele_stage2_uncarved.png",
+      "file_1x": "1x/clan_stele_stage2_uncarved.png",
+      "object_id": 100002,
+      "name_en": "Unmarked Clan Stele",
+      "sprite_ref": "core_ext:clan_stele_unmarked",
+      "tags": [
+        "clan_stele_unmarked",
+        "clan_stele",
+        "stone_building"
+      ]
+    },
+    {
+      "stage": 3,
+      "id": "clan_stele_stage3_inscribed",
+      "name_zh": "已铭刻族碑",
+      "description_zh": "用铁锤/铁凿（或木炭）完成族徽、边框与铭文雕刻拓黑",
+      "file_2x": "clan_stele_stage3_inscribed.png",
+      "file_1x": "1x/clan_stele_stage3_inscribed.png",
+      "object_id": 100003,
+      "name_en": "Inscribed Clan Stele",
+      "sprite_ref": "core_ext:clan_stele_inscribed",
+      "tags": [
+        "clan_stele_inscribed",
+        "clan_stele",
+        "stone_building",
+        "clan_anchor"
+      ]
+    }
+  ],
+  "onelife_next_commit": "d25019bb3f3e8c0484876015c0ea08e32cc54ce6",
+  "content_pack": "core_ext"
+}

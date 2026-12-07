@@ -1,0 +1,104 @@
+{
+  "pack": "day_night_ui",
+  "title": "昼夜时段与剑齿虎夜袭/宠物 HUD 图标",
+  "style": "onelife-art 现代高饱和矢量手绘 2D 游戏风 (#422010 深棕描边, 哑光手绘质感, 左上暖光两段式赛璐璐明暗)",
+  "count": 6,
+  "icons": [
+    {
+      "key": "phase_dawn",
+      "name_zh": "黎明/破晓",
+      "script_ref": "hud_day_night_bridge.gd",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/day_night_ui/phase_dawn.png",
+      "path_1x": "custom_assets/core_ext/day_night_ui/1x/phase_dawn.png"
+    },
+    {
+      "key": "phase_day",
+      "name_zh": "白昼",
+      "script_ref": "hud_day_night_bridge.gd",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/day_night_ui/phase_day.png",
+      "path_1x": "custom_assets/core_ext/day_night_ui/1x/phase_day.png"
+    },
+    {
+      "key": "phase_dusk",
+      "name_zh": "黄昏",
+      "script_ref": "hud_day_night_bridge.gd",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/day_night_ui/phase_dusk.png",
+      "path_1x": "custom_assets/core_ext/day_night_ui/1x/phase_dusk.png"
+    },
+    {
+      "key": "phase_night",
+      "name_zh": "黑夜",
+      "script_ref": "hud_day_night_bridge.gd",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/day_night_ui/phase_night.png",
+      "path_1x": "custom_assets/core_ext/day_night_ui/1x/phase_night.png"
+    },
+    {
+      "key": "raid_warning_eyes",
+      "name_zh": "夜袭预警",
+      "script_ref": "sabertooth_visual_fx.gd",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/day_night_ui/raid_warning_eyes.png",
+      "path_1x": "custom_assets/core_ext/day_night_ui/1x/raid_warning_eyes.png"
+    },
+    {
+      "key": "pet_guard_badge",
+      "name_zh": "护村伙伴徽章",
+      "script_ref": "tamed_pet_panel.gd",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/day_night_ui/pet_guard_badge.png",
+      "path_1x": "custom_assets/core_ext/day_night_ui/1x/pet_guard_badge.png"
+    }
+  ]
+}

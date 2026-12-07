@@ -1,0 +1,260 @@
+{
+  "pack": "wilderness_shop_ui",
+  "title": "荒野商栈 & 族碑双模式弹窗手绘 UI 皮肤套件",
+  "target_modal_size": [
+    680,
+    540
+  ],
+  "scripts": [
+    "client/scripts/ui/wilderness_shop_panel.gd",
+    "client/scripts/ui/stele_shop_modal.gd"
+  ],
+  "style": "onelife-art Style Bible: 现代高饱和矢量手绘 2D 独立游戏风 (#422010 深棕轮廓线, 哑光手绘质感, 2 阶赛璐璐明暗, 左上暖光; 暖胡桃木 #3B2618/#4E3220, 古铜鎏金 #D9A441/#FFD759, 羊皮纸米白 #F4E6C8)",
+  "count": 10,
+  "nine_patch_count": 4,
+  "icon_count": 6,
+  "assets": [
+    {
+      "key": "frame_shop_modal",
+      "name_zh": "荒野商栈主弹窗九宫格底框",
+      "category": "nine_patch",
+      "size_2x": [
+        512,
+        512
+      ],
+      "size_1x": [
+        256,
+        256
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/wilderness_shop_ui/frame_shop_modal.png",
+      "path_1x": "custom_assets/core_ext/wilderness_shop_ui/1x/frame_shop_modal.png",
+      "script_usage": [
+        "stele_shop_modal.gd: SteleShopModal (root PanelContainer, 680x540 wilderness_shop / 560x460 stele & barter modes)"
+      ],
+      "nine_patch_margins_2x": {
+        "margin_left": 80,
+        "margin_right": 80,
+        "margin_top": 88,
+        "margin_bottom": 80
+      },
+      "nine_patch_margins_1x": {
+        "margin_left": 40,
+        "margin_right": 40,
+        "margin_top": 44,
+        "margin_bottom": 40
+      }
+    },
+    {
+      "key": "frame_shop_card",
+      "name_zh": "内嵌信息卡与商品条目卡九宫格底框",
+      "category": "nine_patch",
+      "size_2x": [
+        256,
+        128
+      ],
+      "size_1x": [
+        128,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/wilderness_shop_ui/frame_shop_card.png",
+      "path_1x": "custom_assets/core_ext/wilderness_shop_ui/1x/frame_shop_card.png",
+      "script_usage": [
+        "wilderness_shop_panel.gd: top_card, deposit_card, _build_item_row() card",
+        "stele_shop_modal.gd: _info_card, _build_offer_row() card"
+      ],
+      "nine_patch_margins_2x": {
+        "margin_left": 30,
+        "margin_right": 30,
+        "margin_top": 24,
+        "margin_bottom": 24
+      },
+      "nine_patch_margins_1x": {
+        "margin_left": 15,
+        "margin_right": 15,
+        "margin_top": 12,
+        "margin_bottom": 12
+      }
+    },
+    {
+      "key": "btn_primary_gold",
+      "name_zh": "主操作琥珀金木雕按钮九宫格",
+      "category": "nine_patch",
+      "size_2x": [
+        256,
+        96
+      ],
+      "size_1x": [
+        128,
+        48
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/wilderness_shop_ui/btn_primary_gold.png",
+      "path_1x": "custom_assets/core_ext/wilderness_shop_ui/1x/btn_primary_gold.png",
+      "script_usage": [
+        "wilderness_shop_panel.gd: _deposit_btn (存入当前手持物), withdraw_btn (兑换)",
+        "stele_shop_modal.gd: trade_btn (兑换), _name_btn (铭刻), _inherit_btn (继承旧址重建)"
+      ],
+      "nine_patch_margins_2x": {
+        "margin_left": 42,
+        "margin_right": 42,
+        "margin_top": 28,
+        "margin_bottom": 28
+      },
+      "nine_patch_margins_1x": {
+        "margin_left": 21,
+        "margin_right": 21,
+        "margin_top": 14,
+        "margin_bottom": 14
+      }
+    },
+    {
+      "key": "btn_secondary_wood",
+      "name_zh": "次操作胡桃木古铜边按钮九宫格",
+      "category": "nine_patch",
+      "size_2x": [
+        256,
+        96
+      ],
+      "size_1x": [
+        128,
+        48
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/wilderness_shop_ui/btn_secondary_wood.png",
+      "path_1x": "custom_assets/core_ext/wilderness_shop_ui/1x/btn_secondary_wood.png",
+      "script_usage": [
+        "wilderness_shop_panel.gd: _refresh_btn (刷新库存)",
+        "stele_shop_modal.gd: _close_btn (关闭)"
+      ],
+      "nine_patch_margins_2x": {
+        "margin_left": 44,
+        "margin_right": 44,
+        "margin_top": 28,
+        "margin_bottom": 28
+      },
+      "nine_patch_margins_1x": {
+        "margin_left": 22,
+        "margin_right": 22,
+        "margin_top": 14,
+        "margin_bottom": 14
+      }
+    },
+    {
+      "key": "icon_trade_points",
+      "name_zh": "贸易点数徽章",
+      "category": "icon",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/wilderness_shop_ui/icon_trade_points.png",
+      "path_1x": "custom_assets/core_ext/wilderness_shop_ui/1x/icon_trade_points.png",
+      "script_usage": [
+        "wilderness_shop_panel.gd: _points_lbl 左侧贸易点数徽章"
+      ]
+    },
+    {
+      "key": "icon_deposit",
+      "name_zh": "存入图标",
+      "category": "icon",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/wilderness_shop_ui/icon_deposit.png",
+      "path_1x": "custom_assets/core_ext/wilderness_shop_ui/1x/icon_deposit.png",
+      "script_usage": [
+        "wilderness_shop_panel.gd: _deposit_btn 按钮图标与存入区提示图标"
+      ]
+    },
+    {
+      "key": "icon_withdraw",
+      "name_zh": "兑换取出图标",
+      "category": "icon",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/wilderness_shop_ui/icon_withdraw.png",
+      "path_1x": "custom_assets/core_ext/wilderness_shop_ui/1x/icon_withdraw.png",
+      "script_usage": [
+        "wilderness_shop_panel.gd: withdraw_btn 兑换取出按钮图标",
+        "stele_shop_modal.gd: trade_btn 兑换按钮图标"
+      ]
+    },
+    {
+      "key": "icon_stock_crate",
+      "name_zh": "全服库存木箱图标",
+      "category": "icon",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/wilderness_shop_ui/icon_stock_crate.png",
+      "path_1x": "custom_assets/core_ext/wilderness_shop_ui/1x/icon_stock_crate.png",
+      "script_usage": [
+        "wilderness_shop_panel.gd: _title_lbl 商栈标题/全服库存条目默认图标"
+      ]
+    },
+    {
+      "key": "icon_refresh",
+      "name_zh": "刷新库存图标",
+      "category": "icon",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/wilderness_shop_ui/icon_refresh.png",
+      "path_1x": "custom_assets/core_ext/wilderness_shop_ui/1x/icon_refresh.png",
+      "script_usage": [
+        "wilderness_shop_panel.gd: _refresh_btn 刷新库存按钮图标"
+      ]
+    },
+    {
+      "key": "icon_search",
+      "name_zh": "物品搜索图标",
+      "category": "icon",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ],
+      "format": "RGBA",
+      "path_2x": "custom_assets/core_ext/wilderness_shop_ui/icon_search.png",
+      "path_1x": "custom_assets/core_ext/wilderness_shop_ui/1x/icon_search.png",
+      "script_usage": [
+        "wilderness_shop_panel.gd: _search_edit 搜索框前置放大镜图标"
+      ]
+    }
+  ]
+}

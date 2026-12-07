@@ -1,7 +1,7 @@
 {
   "synced_onelife_next_commit": "d25019bb3f3e8c0484876015c0ea08e32cc54ce6",
   "content_pack": "core_ext",
-  "coverage": "13/13 (100.0%) + 6 day_night_ui HUD icons",
+  "coverage": "19/19 (100.0%) + 6 day_night_ui HUD icons",
   "items": [
     {
       "id": 100001,
@@ -74,6 +74,46 @@
       "status": "ready",
       "file_2x": "core_ext/sabertooth_loot/cooked_sabertooth_meat.png",
       "file_1x": "core_ext/sabertooth_loot/1x/cooked_sabertooth_meat.png"
+    },
+    {
+      "id": 100030,
+      "zh_name": "大角鹿茸",
+      "sprite_ref": "core_ext:great_stag_antler",
+      "status": "ready",
+      "file_2x": "core_ext/great_stag_loot/great_stag_antler.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_antler.png"
+    },
+    {
+      "id": 100031,
+      "zh_name": "生大角鹿肉",
+      "sprite_ref": "core_ext:raw_venison",
+      "status": "ready",
+      "file_2x": "core_ext/great_stag_loot/raw_venison.png",
+      "file_1x": "core_ext/great_stag_loot/1x/raw_venison.png"
+    },
+    {
+      "id": 100032,
+      "zh_name": "大角鹿皮",
+      "sprite_ref": "core_ext:great_stag_hide",
+      "status": "ready",
+      "file_2x": "core_ext/great_stag_loot/great_stag_hide.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_hide.png"
+    },
+    {
+      "id": 100033,
+      "zh_name": "烤大角鹿肉",
+      "sprite_ref": "core_ext:roasted_venison",
+      "status": "ready",
+      "file_2x": "core_ext/great_stag_loot/roasted_venison.png",
+      "file_1x": "core_ext/great_stag_loot/1x/roasted_venison.png"
+    },
+    {
+      "id": 100034,
+      "zh_name": "归魂果",
+      "sprite_ref": "core_ext:soul_return_fruit",
+      "status": "ready",
+      "file_2x": "core_ext/soul_return_fruit/soul_return_fruit.png",
+      "file_1x": "core_ext/soul_return_fruit/1x/soul_return_fruit.png"
     }
   ],
   "creatures": [
@@ -108,6 +148,14 @@
       "status": "ready",
       "file_2x": "core_ext/creatures/sabertooth_tamed.png",
       "file_1x": "core_ext/creatures/1x/sabertooth_tamed.png"
+    },
+    {
+      "id": 200020,
+      "zh_name": "大角鹿",
+      "sprite_ref": "core_ext:great_stag",
+      "status": "ready",
+      "file_2x": "core_ext/creatures/great_stag.png",
+      "file_1x": "core_ext/creatures/1x/great_stag.png"
     }
   ],
   "day_night_ui": [

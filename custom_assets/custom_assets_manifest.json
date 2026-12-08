@@ -473,7 +473,21 @@
       "sha256": "c42a05c02c8428c58de42adebc90abf35b440e5b22c2353ec13d422f78edc134",
       "width_1x": 192,
       "height_1x": 64,
-      "sha256_1x": "763eeb698b983d3b7cacef88957cfdba30673f75145d6e22264222d434c6ab57"
+      "sha256_1x": "763eeb698b983d3b7cacef88957cfdba30673f75145d6e22264222d434c6ab57",
+      "nine_slice": {
+        "texture_margin": [
+          24,
+          16,
+          24,
+          38
+        ],
+        "content_margin": [
+          24,
+          14,
+          24,
+          34
+        ]
+      }
     },
     {
       "key": "frame_role_follower",
@@ -488,7 +502,21 @@
       "sha256": "b93a27fde27f42e602ed29b0daf8b9296921966a0b9269ded4bc13555aa4f8d2",
       "width_1x": 192,
       "height_1x": 56,
-      "sha256_1x": "590077f809b1a4f8efa3709c64ae943a6a51c1cec80df5c03cd2e8fb644a2794"
+      "sha256_1x": "590077f809b1a4f8efa3709c64ae943a6a51c1cec80df5c03cd2e8fb644a2794",
+      "nine_slice": {
+        "texture_margin": [
+          24,
+          18,
+          24,
+          18
+        ],
+        "content_margin": [
+          24,
+          12,
+          24,
+          12
+        ]
+      }
     },
     {
       "key": "frame_role_leader",
@@ -503,7 +531,21 @@
       "sha256": "d3b37cd3ec044ee246aa2e67d56b7e6b33c43273e7a5951795521ca67d7ea36a",
       "width_1x": 192,
       "height_1x": 56,
-      "sha256_1x": "8e4ba141b5799b40d8d66519bc0b3c528ff9071876e59411d9d208d94dbd4557"
+      "sha256_1x": "8e4ba141b5799b40d8d66519bc0b3c528ff9071876e59411d9d208d94dbd4557",
+      "nine_slice": {
+        "texture_margin": [
+          24,
+          18,
+          24,
+          18
+        ],
+        "content_margin": [
+          24,
+          12,
+          24,
+          12
+        ]
+      }
     },
     {
       "key": "frame_soul_hall_panel",
@@ -518,7 +560,21 @@
       "sha256": "9bb7adb9e1cc7663f76445f5fc086ccd5b9791b3130fbbcf78f22f7229d89a82",
       "width_1x": 384,
       "height_1x": 288,
-      "sha256_1x": "eace264b44430ecbadd2a8dd64325610a3c6856dab85e67dc93ac4160bd05ccb"
+      "sha256_1x": "eace264b44430ecbadd2a8dd64325610a3c6856dab85e67dc93ac4160bd05ccb",
+      "nine_slice": {
+        "texture_margin": [
+          24,
+          24,
+          24,
+          24
+        ],
+        "content_margin": [
+          24,
+          22,
+          24,
+          22
+        ]
+      }
     },
     {
       "key": "frame_soul_title_gold",
@@ -533,7 +589,21 @@
       "sha256": "a6b1adfbc25e9351f19e254c96e8644c24c6c7dff7184328f7f4a7227cdb039b",
       "width_1x": 256,
       "height_1x": 64,
-      "sha256_1x": "aa55e1e311301e6bb51b61b74ce25a29ab3ff7e37f2854a3438b038eb7e27c89"
+      "sha256_1x": "aa55e1e311301e6bb51b61b74ce25a29ab3ff7e37f2854a3438b038eb7e27c89",
+      "nine_slice": {
+        "texture_margin": [
+          28,
+          22,
+          28,
+          22
+        ],
+        "content_margin": [
+          30,
+          16,
+          30,
+          16
+        ]
+      }
     },
     {
       "key": "frame_speech_bubble",
@@ -548,7 +618,21 @@
       "sha256": "524c45730d4327536c7b878482135c7b8328f691378c28ce122dd3f684f4089a",
       "width_1x": 224,
       "height_1x": 112,
-      "sha256_1x": "00b115594548d83b240424a406c417a78e6903019f68e8a7429e935f4a028561"
+      "sha256_1x": "00b115594548d83b240424a406c417a78e6903019f68e8a7429e935f4a028561",
+      "nine_slice": {
+        "texture_margin": [
+          16,
+          14,
+          16,
+          28
+        ],
+        "content_margin": [
+          18,
+          12,
+          18,
+          26
+        ]
+      }
     },
     {
       "key": "frame_toast_banner",
@@ -563,7 +647,21 @@
       "sha256": "4257005aef5790dd4ecff9924a69638c8eed2faa37b3b070b4c6b6c6b7c1cdf3",
       "width_1x": 256,
       "height_1x": 72,
-      "sha256_1x": "dccb60dbbe0a926b0481e6b37e809fc3edc1ad0c7e363beff2174be43a53cb64"
+      "sha256_1x": "dccb60dbbe0a926b0481e6b37e809fc3edc1ad0c7e363beff2174be43a53cb64",
+      "nine_slice": {
+        "texture_margin": [
+          22,
+          22,
+          22,
+          18
+        ],
+        "content_margin": [
+          24,
+          20,
+          24,
+          18
+        ]
+      }
     },
     {
       "key": "role_follower",
@@ -788,7 +886,21 @@
       "sha256": "44db0f82fa298a0c95b33cd6d4953d6cf2c0cb99841841bf126b2fffe4745404",
       "width_1x": 256,
       "height_1x": 64,
-      "sha256_1x": "e716feefa50be946f45994457b060dc7f8791157b302a7ddfd5d833923a1988f"
+      "sha256_1x": "e716feefa50be946f45994457b060dc7f8791157b302a7ddfd5d833923a1988f",
+      "nine_slice": {
+        "texture_margin": [
+          22,
+          18,
+          22,
+          18
+        ],
+        "content_margin": [
+          24,
+          16,
+          24,
+          16
+        ]
+      }
     },
     {
       "key": "frame_clan_panel",
@@ -803,7 +915,21 @@
       "sha256": "e5134b3dfb751a4eb7423657151fa0295f3dc7c8e336a6159816eff105b010d4",
       "width_1x": 256,
       "height_1x": 256,
-      "sha256_1x": "b678e1dc4a8f738dd01deb24ded36f9082445ac0cd01d188944da24ff37008d5"
+      "sha256_1x": "b678e1dc4a8f738dd01deb24ded36f9082445ac0cd01d188944da24ff37008d5",
+      "nine_slice": {
+        "texture_margin": [
+          44,
+          42,
+          44,
+          42
+        ],
+        "content_margin": [
+          48,
+          44,
+          48,
+          44
+        ]
+      }
     },
     {
       "key": "frame_pet_card",
@@ -818,7 +944,21 @@
       "sha256": "f6a60865b430d5580f2f589b6796677344c8e285550515ef10ab6b231e29bd20",
       "width_1x": 128,
       "height_1x": 96,
-      "sha256_1x": "ce2b52c6340f10edf02fa6ada5cd83680cdf8cebde55ec544d29af37e5092d97"
+      "sha256_1x": "ce2b52c6340f10edf02fa6ada5cd83680cdf8cebde55ec544d29af37e5092d97",
+      "nine_slice": {
+        "texture_margin": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "content_margin": [
+          18,
+          14,
+          18,
+          14
+        ]
+      }
     },
     {
       "key": "frame_raid_alert_banner",
@@ -833,7 +973,21 @@
       "sha256": "916fe1defd28f05366e9325c7fdcec92d4bc1b3bc23c5dcfe286e3179dd7f046",
       "width_1x": 256,
       "height_1x": 48,
-      "sha256_1x": "2f4f8b67d888559dcea05ef70000d70851084b65e03b896e2793884b5b45ef5a"
+      "sha256_1x": "2f4f8b67d888559dcea05ef70000d70851084b65e03b896e2793884b5b45ef5a",
+      "nine_slice": {
+        "texture_margin": [
+          24,
+          18,
+          24,
+          18
+        ],
+        "content_margin": [
+          24,
+          16,
+          24,
+          16
+        ]
+      }
     },
     {
       "key": "icon_clan_crest",
@@ -1193,7 +1347,21 @@
       "sha256": "222aa3eeb3207f5912afa93dfa54c9e6193467b2134d294a83cf518014873d9a",
       "width_1x": 256,
       "height_1x": 256,
-      "sha256_1x": "f7ca5d04d7f8a37df5788c82d88fdc4d3377e5c1a30d00d39eda60f535cc45d9"
+      "sha256_1x": "f7ca5d04d7f8a37df5788c82d88fdc4d3377e5c1a30d00d39eda60f535cc45d9",
+      "nine_slice": {
+        "texture_margin": [
+          32,
+          30,
+          32,
+          30
+        ],
+        "content_margin": [
+          34,
+          30,
+          34,
+          30
+        ]
+      }
     },
     {
       "key": "icon_will_quill",
@@ -1223,7 +1391,21 @@
       "sha256": "bd99abdf7ab586f615ae4ff6d4d447de17af37d462612810f2bf0aafbafaaac7",
       "width_1x": 32,
       "height_1x": 32,
-      "sha256_1x": "4f2157f5032b99b5e393abf284d03c9b2afa8863f854e3f9eccd9d067b81219b"
+      "sha256_1x": "4f2157f5032b99b5e393abf284d03c9b2afa8863f854e3f9eccd9d067b81219b",
+      "nine_slice": {
+        "texture_margin": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "content_margin": [
+          8,
+          6,
+          8,
+          6
+        ]
+      }
     },
     {
       "key": "btn_toolbar_normal",
@@ -1238,7 +1420,21 @@
       "sha256": "144a14e7c0ef5bbe4682c851b3bf5fdbe6b2589e6127422417abeb9b2fed0879",
       "width_1x": 32,
       "height_1x": 32,
-      "sha256_1x": "1bb7bdc041be31ff307aba0991601edd027b602179f7c7df8c63859aba18a7b2"
+      "sha256_1x": "1bb7bdc041be31ff307aba0991601edd027b602179f7c7df8c63859aba18a7b2",
+      "nine_slice": {
+        "texture_margin": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "content_margin": [
+          8,
+          6,
+          8,
+          6
+        ]
+      }
     },
     {
       "key": "btn_toolbar_pressed",
@@ -1253,7 +1449,21 @@
       "sha256": "c6def4174402730962b17d9d520c70f1d0a2b6ed9cb77389274857f5829e61b1",
       "width_1x": 32,
       "height_1x": 32,
-      "sha256_1x": "a479e11d56cb4c593f012691068dc92bfa0d54344235f1160d79f47c9ab56fa0"
+      "sha256_1x": "a479e11d56cb4c593f012691068dc92bfa0d54344235f1160d79f47c9ab56fa0",
+      "nine_slice": {
+        "texture_margin": [
+          12,
+          12,
+          12,
+          12
+        ],
+        "content_margin": [
+          8,
+          6,
+          8,
+          6
+        ]
+      }
     },
     {
       "key": "icon_audio_muted",
@@ -1913,7 +2123,21 @@
       "sha256": "f9da369e533550922a734f1652b415c156dbd7dbd5465715d3e12cf5390f48a0",
       "width_1x": 96,
       "height_1x": 32,
-      "sha256_1x": "60b4594dfe51462e39f4324ceaa8ac8fadd308ffa96176f9c59d67c395b14177"
+      "sha256_1x": "60b4594dfe51462e39f4324ceaa8ac8fadd308ffa96176f9c59d67c395b14177",
+      "nine_slice": {
+        "texture_margin": [
+          14,
+          10,
+          14,
+          10
+        ],
+        "content_margin": [
+          16,
+          6,
+          16,
+          6
+        ]
+      }
     },
     {
       "key": "frame_card_inner",
@@ -1928,7 +2152,21 @@
       "sha256": "276a801b8e6919a573732f767827a571b13bf5e5f2c5e48089d8215558f13800",
       "width_1x": 96,
       "height_1x": 96,
-      "sha256_1x": "bd978311e2109887992d9f59f3dc3decef91437067db19584f66031f5cb8d6c2"
+      "sha256_1x": "bd978311e2109887992d9f59f3dc3decef91437067db19584f66031f5cb8d6c2",
+      "nine_slice": {
+        "texture_margin": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "content_margin": [
+          14,
+          12,
+          14,
+          12
+        ]
+      }
     },
     {
       "key": "frame_hint_banner",
@@ -1943,7 +2181,21 @@
       "sha256": "456566f2b10620ed5b54d3fa1f78905b9e94c751f7a0edddb8f0098a67866b4f",
       "width_1x": 160,
       "height_1x": 32,
-      "sha256_1x": "0e32abb6f757bae2f45f2a01fd5c855bc8b58255e91fbf22ea74fa35c297c80c"
+      "sha256_1x": "0e32abb6f757bae2f45f2a01fd5c855bc8b58255e91fbf22ea74fa35c297c80c",
+      "nine_slice": {
+        "texture_margin": [
+          16,
+          12,
+          16,
+          12
+        ],
+        "content_margin": [
+          18,
+          10,
+          18,
+          10
+        ]
+      }
     },
     {
       "key": "frame_input_box",
@@ -1958,7 +2210,21 @@
       "sha256": "1dc0686682c839286325402b9298c06e3cfcba508146ad142141c1845e647650",
       "width_1x": 128,
       "height_1x": 32,
-      "sha256_1x": "b8db35b36ff2582d83ac8e5fb26c61daed818232f78fb4d6970147ab72c4901a"
+      "sha256_1x": "b8db35b36ff2582d83ac8e5fb26c61daed818232f78fb4d6970147ab72c4901a",
+      "nine_slice": {
+        "texture_margin": [
+          12,
+          10,
+          12,
+          10
+        ],
+        "content_margin": [
+          12,
+          8,
+          12,
+          8
+        ]
+      }
     },
     {
       "key": "frame_login_card",
@@ -1973,7 +2239,21 @@
       "sha256": "489a744279f8a7bcbcf47874c8b4947399c887ebe2d34a9f1974188f9a990f63",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "083fdea1c5b67a60fd91b91460b2ecb7c2dccdcd9ae074664ebd9aec4178648d"
+      "sha256_1x": "083fdea1c5b67a60fd91b91460b2ecb7c2dccdcd9ae074664ebd9aec4178648d",
+      "nine_slice": {
+        "texture_margin": [
+          18,
+          18,
+          18,
+          18
+        ],
+        "content_margin": [
+          20,
+          18,
+          20,
+          18
+        ]
+      }
     },
     {
       "key": "frame_modal_base",
@@ -1988,7 +2268,21 @@
       "sha256": "15b1373719bf5bad1b17c2b99ef75b39904e62bf207408595436eb822b752100",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "167f96992b2a5a1d8d521609f38ac9f00aeaf0313749b59d7a88d5577f01ec7d"
+      "sha256_1x": "167f96992b2a5a1d8d521609f38ac9f00aeaf0313749b59d7a88d5577f01ec7d",
+      "nine_slice": {
+        "texture_margin": [
+          22,
+          22,
+          22,
+          22
+        ],
+        "content_margin": [
+          22,
+          20,
+          22,
+          20
+        ]
+      }
     },
     {
       "key": "frame_panel_base",
@@ -2003,7 +2297,21 @@
       "sha256": "d5e53c5c4e75c80638e5fbf18226f07901d1dbbff1c7fcaf56d06c2a52f061d8",
       "width_1x": 96,
       "height_1x": 96,
-      "sha256_1x": "3b0c6e7cdcd0e5d997c3218f8e3c4f23204cc57b60fdf8f2362a68bee0f307e9"
+      "sha256_1x": "3b0c6e7cdcd0e5d997c3218f8e3c4f23204cc57b60fdf8f2362a68bee0f307e9",
+      "nine_slice": {
+        "texture_margin": [
+          16,
+          16,
+          16,
+          16
+        ],
+        "content_margin": [
+          16,
+          14,
+          16,
+          14
+        ]
+      }
     },
     {
       "key": "frame_tooltip",
@@ -2018,7 +2326,21 @@
       "sha256": "dd0ce8dcfa5da23fe9d178b222b1fe2d98f6d8146a1afb21af8b7afa33990ab8",
       "width_1x": 96,
       "height_1x": 32,
-      "sha256_1x": "0d3a5e5e7df2613566ce09c6cd771e1d4520e943df43f750d458c1fa2bd2b91d"
+      "sha256_1x": "0d3a5e5e7df2613566ce09c6cd771e1d4520e943df43f750d458c1fa2bd2b91d",
+      "nine_slice": {
+        "texture_margin": [
+          10,
+          8,
+          10,
+          8
+        ],
+        "content_margin": [
+          12,
+          8,
+          12,
+          8
+        ]
+      }
     },
     {
       "key": "btn_primary_gold",
@@ -2033,7 +2355,21 @@
       "sha256": "1eca460e5d47d42afb9f5c7ea9a5afc15ad88a9d434ef6ebc32829c744cf80fc",
       "width_1x": 128,
       "height_1x": 48,
-      "sha256_1x": "c3d9448b6ee63c87e2826fdc896b53d80bc7cac2b313f21bb160e2142c61a769"
+      "sha256_1x": "c3d9448b6ee63c87e2826fdc896b53d80bc7cac2b313f21bb160e2142c61a769",
+      "nine_slice": {
+        "texture_margin": [
+          14,
+          8,
+          14,
+          8
+        ],
+        "content_margin": [
+          18,
+          6,
+          18,
+          6
+        ]
+      }
     },
     {
       "key": "btn_secondary_wood",
@@ -2048,7 +2384,21 @@
       "sha256": "c736a30cc0b66f46a44d078772989f52951b224178ae59109f2408e198161846",
       "width_1x": 128,
       "height_1x": 48,
-      "sha256_1x": "716c5b16cb0d70cf562ed30d7a141e78fcaae61ba0a2dba7bcab04b837ccb24a"
+      "sha256_1x": "716c5b16cb0d70cf562ed30d7a141e78fcaae61ba0a2dba7bcab04b837ccb24a",
+      "nine_slice": {
+        "texture_margin": [
+          14,
+          8,
+          14,
+          8
+        ],
+        "content_margin": [
+          18,
+          6,
+          18,
+          6
+        ]
+      }
     },
     {
       "key": "frame_shop_card",
@@ -2063,7 +2413,21 @@
       "sha256": "b62476358d7462f61842e5fbb1ef55dce01fa507bbe213215a7198190289d485",
       "width_1x": 128,
       "height_1x": 64,
-      "sha256_1x": "8a48695d1a2a7a1eb9018d432c384328bfafc91fe0875f62efd83205ed56a054"
+      "sha256_1x": "8a48695d1a2a7a1eb9018d432c384328bfafc91fe0875f62efd83205ed56a054",
+      "nine_slice": {
+        "texture_margin": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "content_margin": [
+          14,
+          10,
+          14,
+          10
+        ]
+      }
     },
     {
       "key": "frame_shop_modal",
@@ -2078,7 +2442,21 @@
       "sha256": "6bfba4d5930a43f75c08285bcc4840508e68e767c2e4d073af6da57a5108ef05",
       "width_1x": 256,
       "height_1x": 256,
-      "sha256_1x": "301a78a1f4cc54bcbd7a16043ba0dbf43263e58758956561338df7859251abc7"
+      "sha256_1x": "301a78a1f4cc54bcbd7a16043ba0dbf43263e58758956561338df7859251abc7",
+      "nine_slice": {
+        "texture_margin": [
+          22,
+          24,
+          22,
+          22
+        ],
+        "content_margin": [
+          26,
+          26,
+          26,
+          24
+        ]
+      }
     },
     {
       "key": "icon_deposit",

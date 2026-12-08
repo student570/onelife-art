@@ -1658,7 +1658,21 @@
       "sha256": "50b98d5abc8160aa558b14888230bd7256948f069a85d9a1e44f951ee3277c35",
       "width_1x": 64,
       "height_1x": 64,
-      "sha256_1x": "d77809abd2ef20827cb206170fb2dbca2df1f2d95e4505f301037c09e1c72a79"
+      "sha256_1x": "d77809abd2ef20827cb206170fb2dbca2df1f2d95e4505f301037c09e1c72a79",
+      "nine_slice": {
+        "texture_margin": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "content_margin": [
+          10,
+          10,
+          10,
+          10
+        ]
+      }
     },
     {
       "key": "frame_slot_inactive",
@@ -1673,7 +1687,21 @@
       "sha256": "87000e3265a3fcedae289b3b2b201a12c1efeaa3f9424dd450af681b2845c2da",
       "width_1x": 64,
       "height_1x": 64,
-      "sha256_1x": "8a80bb42bdd1b8881f498a30b414a0b5b7b4bd6c5fb28ed254f690169ccec4a5"
+      "sha256_1x": "8a80bb42bdd1b8881f498a30b414a0b5b7b4bd6c5fb28ed254f690169ccec4a5",
+      "nine_slice": {
+        "texture_margin": [
+          14,
+          14,
+          14,
+          14
+        ],
+        "content_margin": [
+          10,
+          10,
+          10,
+          10
+        ]
+      }
     },
     {
       "key": "slot_back",

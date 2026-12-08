@@ -469,23 +469,23 @@
       "file_1x": "badges_emotes/frames/1x/frame_emote_bubble.png",
       "width": 384,
       "height": 128,
-      "size_bytes": 44478,
-      "sha256": "c42a05c02c8428c58de42adebc90abf35b440e5b22c2353ec13d422f78edc134",
+      "size_bytes": 52604,
+      "sha256": "356641c76d86412f619cff85d5159d41af5149b25a19937cb2fb73a72fbf3659",
       "width_1x": 192,
       "height_1x": 64,
-      "sha256_1x": "763eeb698b983d3b7cacef88957cfdba30673f75145d6e22264222d434c6ab57",
+      "sha256_1x": "727393acfc4e42ba5d18a0c8af5875692cbf9cd103a5ccc51496e4a82f194ba9",
       "nine_slice": {
         "texture_margin": [
-          24,
-          16,
-          24,
-          38
+          38,
+          20,
+          38,
+          36
         ],
         "content_margin": [
-          24,
-          14,
-          24,
-          34
+          22,
+          12,
+          22,
+          30
         ]
       }
     },
@@ -498,17 +498,17 @@
       "file_1x": "badges_emotes/frames/1x/frame_role_follower.png",
       "width": 384,
       "height": 112,
-      "size_bytes": 42471,
-      "sha256": "b93a27fde27f42e602ed29b0daf8b9296921966a0b9269ded4bc13555aa4f8d2",
+      "size_bytes": 50699,
+      "sha256": "132431e3f6d755122197506c2fec79c1c64b9ee0c15e0de1fb9abbb51e9c12b9",
       "width_1x": 192,
       "height_1x": 56,
-      "sha256_1x": "590077f809b1a4f8efa3709c64ae943a6a51c1cec80df5c03cd2e8fb644a2794",
+      "sha256_1x": "382c276dee71895e77425790d09f3441ff14d6e0e27fbce3f3587249ac8554b0",
       "nine_slice": {
         "texture_margin": [
-          24,
-          18,
-          24,
-          18
+          40,
+          26,
+          40,
+          26
         ],
         "content_margin": [
           24,
@@ -527,22 +527,22 @@
       "file_1x": "badges_emotes/frames/1x/frame_role_leader.png",
       "width": 384,
       "height": 112,
-      "size_bytes": 49326,
-      "sha256": "d3b37cd3ec044ee246aa2e67d56b7e6b33c43273e7a5951795521ca67d7ea36a",
+      "size_bytes": 58305,
+      "sha256": "2806ac9fb0f86da24710cd2720b20995fd7289d090b793b0906e4385cde3627d",
       "width_1x": 192,
       "height_1x": 56,
-      "sha256_1x": "8e4ba141b5799b40d8d66519bc0b3c528ff9071876e59411d9d208d94dbd4557",
+      "sha256_1x": "80aa3d88fd3e99ee00657ca97382f5147920660a33d0ea70862a72264e6d616c",
       "nine_slice": {
         "texture_margin": [
-          24,
-          18,
-          24,
-          18
+          44,
+          28,
+          44,
+          28
         ],
         "content_margin": [
-          24,
+          26,
           12,
-          24,
+          26,
           12
         ]
       }
@@ -585,23 +585,23 @@
       "file_1x": "badges_emotes/frames/1x/frame_soul_title_gold.png",
       "width": 512,
       "height": 128,
-      "size_bytes": 67120,
-      "sha256": "a6b1adfbc25e9351f19e254c96e8644c24c6c7dff7184328f7f4a7227cdb039b",
+      "size_bytes": 87768,
+      "sha256": "68453dc7604f7068e56766658a7c0fc12ae3e3aff0f5a12de79771538a954533",
       "width_1x": 256,
       "height_1x": 64,
-      "sha256_1x": "aa55e1e311301e6bb51b61b74ce25a29ab3ff7e37f2854a3438b038eb7e27c89",
+      "sha256_1x": "3724d9664d551189ddab80a6310b54bffc057285001819f8ac423cab04fb577e",
       "nine_slice": {
         "texture_margin": [
-          28,
-          22,
-          28,
-          22
+          132,
+          30,
+          132,
+          34
         ],
         "content_margin": [
-          30,
-          16,
-          30,
-          16
+          64,
+          12,
+          64,
+          14
         ]
       }
     },
@@ -1943,7 +1943,21 @@
       "sha256": "adc6b1d46d247612258d9956f317db5c29481535d722d50a64ca4054a56a394e",
       "width_1x": 64,
       "height_1x": 14,
-      "sha256_1x": "f03092b721359946819532eab1a3f15cb25acc7b5acaa8b11faccf0402893234"
+      "sha256_1x": "f03092b721359946819532eab1a3f15cb25acc7b5acaa8b11faccf0402893234",
+      "nine_slice": {
+        "texture_margin": [
+          14,
+          8,
+          14,
+          8
+        ],
+        "content_margin": [
+          6,
+          2,
+          6,
+          2
+        ]
+      }
     },
     {
       "key": "status_age",

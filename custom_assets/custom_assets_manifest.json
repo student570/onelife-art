@@ -1,6 +1,6 @@
 {
-  "synced_onelife_next_commit": "7ebaf5328c3eb0537ff5cb7ac878c3923ffbe9a6",
-  "total_assets": 142,
+  "synced_onelife_next_commit": "5d568a27083c255f24901debc9c4f9a2ada0f34d",
+  "total_assets": 181,
   "assets": [
     {
       "key": "core_ext:clan_stele_base",
@@ -829,6 +829,36 @@
       "sha256_1x": "55ff88bc4ef163cf2c24c2fb39ab4a64cea5d874f83b3c3612d4b65319250dfa"
     },
     {
+      "key": "birth_backdrop",
+      "name": "birth_backdrop",
+      "category": "birth_cinematic",
+      "path": "birth_cinematic/birth_backdrop.png",
+      "file_2x": "birth_cinematic/birth_backdrop.png",
+      "file_1x": "birth_cinematic/1x/birth_backdrop.png",
+      "width": 1280,
+      "height": 720,
+      "size_bytes": 1455419,
+      "sha256": "faad25a21bca97a76fb105e7792a6d0154fb8732681de7f843b2e3c9ffd69606",
+      "width_1x": 640,
+      "height_1x": 360,
+      "sha256_1x": "447c29ab8d8b2a59bf984a151cc0f9368e27090dfdf5d0b879db6cdd33759203"
+    },
+    {
+      "key": "birth_emblem_child",
+      "name": "birth_emblem_child",
+      "category": "birth_cinematic",
+      "path": "birth_cinematic/birth_emblem_child.png",
+      "file_2x": "birth_cinematic/birth_emblem_child.png",
+      "file_1x": "birth_cinematic/1x/birth_emblem_child.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 114666,
+      "sha256": "e3ae0151e514da53a4df2937bf5cdd8c881e6d054ad521044489186585b753e7",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "f0257fe410231eca87e1b57080eb746f3505ef902604b4c881b020d09440294a"
+    },
+    {
       "key": "birth_emblem_eve",
       "name": "birth_emblem_eve",
       "category": "birth_cinematic",
@@ -844,6 +874,36 @@
       "sha256_1x": "03770961bccca265de568a9fdb4b448661652d5af94e6d1112067806319d3ef0"
     },
     {
+      "key": "birth_emblem_reincarnation",
+      "name": "birth_emblem_reincarnation",
+      "category": "birth_cinematic",
+      "path": "birth_cinematic/birth_emblem_reincarnation.png",
+      "file_2x": "birth_cinematic/birth_emblem_reincarnation.png",
+      "file_1x": "birth_cinematic/1x/birth_emblem_reincarnation.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 120101,
+      "sha256": "65aa4ed152fe5df8d5099d285888702f27d02d489b05be1a21b1a22dc90d3b1e",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "83ee9437ebea2e7caf1537fcc5697fa646c24d8b4e09f1f7f5daf5975fea0b70"
+    },
+    {
+      "key": "birth_halo_child",
+      "name": "birth_halo_child",
+      "category": "birth_cinematic",
+      "path": "birth_cinematic/birth_halo_child.png",
+      "file_2x": "birth_cinematic/birth_halo_child.png",
+      "file_1x": "birth_cinematic/1x/birth_halo_child.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 88553,
+      "sha256": "8e8f4276da4902f08d3c80cb72aa75e95edae0fab145ff8e9087a3bdccfc5f7d",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "4025be19c82312b294997469d392bb8ed4666d19f020c04777df7dd2fd56e41e"
+    },
+    {
       "key": "birth_halo_eve",
       "name": "birth_halo_eve",
       "category": "birth_cinematic",
@@ -857,6 +917,21 @@
       "width_1x": 256,
       "height_1x": 256,
       "sha256_1x": "d7732c32b6462767a39a952a263b5f2cc780d742fe893e95290ce1704a30dcdb"
+    },
+    {
+      "key": "birth_halo_reincarnation",
+      "name": "birth_halo_reincarnation",
+      "category": "birth_cinematic",
+      "path": "birth_cinematic/birth_halo_reincarnation.png",
+      "file_2x": "birth_cinematic/birth_halo_reincarnation.png",
+      "file_1x": "birth_cinematic/1x/birth_halo_reincarnation.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 89002,
+      "sha256": "8fa36674cca713f55763f09b62a1b599abf0199a0f83efd8ed38c3b3bb95ad72",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "385dce6abe05c0c5db3903c0a689a7f259f1ac03572e7e0d397e21f626f1033a"
     },
     {
       "key": "birth_spark_particle",
@@ -901,6 +976,51 @@
           16
         ]
       }
+    },
+    {
+      "key": "app_icon",
+      "name": "app_icon",
+      "category": "branding",
+      "path": "branding/app_icon.png",
+      "file_2x": "branding/app_icon.png",
+      "file_1x": "branding/1x/app_icon.png",
+      "width": 512,
+      "height": 512,
+      "size_bytes": 204099,
+      "sha256": "85fa6543f0a7344ee50e0a2d6721792a308385d769231db2ecca8035917883d7",
+      "width_1x": 256,
+      "height_1x": 256,
+      "sha256_1x": "b9ad47f77854427dd2e2ce872a97a1f6d4fa563a0add2936a0c60edc6a598d17"
+    },
+    {
+      "key": "brand_logo",
+      "name": "brand_logo",
+      "category": "branding",
+      "path": "branding/brand_logo.png",
+      "file_2x": "branding/brand_logo.png",
+      "file_1x": "branding/1x/brand_logo.png",
+      "width": 880,
+      "height": 462,
+      "size_bytes": 579115,
+      "sha256": "01bf425654752e43c0ac9e37877d347e4f4c40c1f284b3e7cd95d3fa097199a2",
+      "width_1x": 440,
+      "height_1x": 231,
+      "sha256_1x": "aeadb19c49c7eec180377acf66aa7a03167a0eb5ab7c3a7a30b4d5ffee370926"
+    },
+    {
+      "key": "splash_emblem",
+      "name": "splash_emblem",
+      "category": "branding",
+      "path": "branding/splash_emblem.png",
+      "file_2x": "branding/splash_emblem.png",
+      "file_1x": "branding/1x/splash_emblem.png",
+      "width": 512,
+      "height": 512,
+      "size_bytes": 204099,
+      "sha256": "85fa6543f0a7344ee50e0a2d6721792a308385d769231db2ecca8035917883d7",
+      "width_1x": 256,
+      "height_1x": 256,
+      "sha256_1x": "b9ad47f77854427dd2e2ce872a97a1f6d4fa563a0add2936a0c60edc6a598d17"
     },
     {
       "key": "frame_clan_panel",
@@ -1200,6 +1320,35 @@
       "sha256_1x": "6ee69be6f890adccce113896c9bc7ee8bab204579bf12c7571d0b5bff204e726"
     },
     {
+      "key": "btn_death_action",
+      "name": "btn_death_action",
+      "category": "death_cinematic",
+      "path": "core_ext/death_cinematic/btn_death_action.png",
+      "file_2x": "core_ext/death_cinematic/btn_death_action.png",
+      "file_1x": "core_ext/death_cinematic/1x/btn_death_action.png",
+      "width": 256,
+      "height": 80,
+      "size_bytes": 23413,
+      "sha256": "a4d9992d6680f823d303031fa0d2e0d5afa458a6dc440be07c57ac15a699ad40",
+      "width_1x": 128,
+      "height_1x": 40,
+      "sha256_1x": "24e122dab7892d62e05b6c049e218811718c88dce353d3df6de32748b86e81fa",
+      "nine_slice": {
+        "texture_margin": [
+          28,
+          22,
+          28,
+          22
+        ],
+        "content_margin": [
+          16,
+          8,
+          16,
+          8
+        ]
+      }
+    },
+    {
       "key": "cause_animal",
       "name": "cause_animal",
       "category": "death_cinematic",
@@ -1335,6 +1484,64 @@
       "sha256_1x": "73ac2cd33ac70466da431e1bffbae2955bba02425422ea18389feab2341bb648"
     },
     {
+      "key": "frame_death_data_card",
+      "name": "frame_death_data_card",
+      "category": "death_cinematic",
+      "path": "core_ext/death_cinematic/frame_death_data_card.png",
+      "file_2x": "core_ext/death_cinematic/frame_death_data_card.png",
+      "file_1x": "core_ext/death_cinematic/1x/frame_death_data_card.png",
+      "width": 256,
+      "height": 192,
+      "size_bytes": 42539,
+      "sha256": "6fea9bf19581206c779109f636cff1e79322c6ca1bddb1d596e1df1ba7148810",
+      "width_1x": 128,
+      "height_1x": 96,
+      "sha256_1x": "bf960a9d70a3d1c9675de940ec5e64953595c0746a8d700c3dd9bdefcfb2e47c",
+      "nine_slice": {
+        "texture_margin": [
+          34,
+          34,
+          34,
+          34
+        ],
+        "content_margin": [
+          14,
+          14,
+          14,
+          14
+        ]
+      }
+    },
+    {
+      "key": "frame_death_glory_banner",
+      "name": "frame_death_glory_banner",
+      "category": "death_cinematic",
+      "path": "core_ext/death_cinematic/frame_death_glory_banner.png",
+      "file_2x": "core_ext/death_cinematic/frame_death_glory_banner.png",
+      "file_1x": "core_ext/death_cinematic/1x/frame_death_glory_banner.png",
+      "width": 512,
+      "height": 112,
+      "size_bytes": 63220,
+      "sha256": "ef82e00b3364f38a5313dd5825de137328d30ae0d522ec80329afcfd7ee899d7",
+      "width_1x": 256,
+      "height_1x": 56,
+      "sha256_1x": "738c4f17ecd8a19bd2f2477c28d930c0c9b13f1138667963328cb3bbe2e29256",
+      "nine_slice": {
+        "texture_margin": [
+          60,
+          48,
+          60,
+          48
+        ],
+        "content_margin": [
+          32,
+          10,
+          32,
+          10
+        ]
+      }
+    },
+    {
       "key": "frame_death_memorial_card",
       "name": "frame_death_memorial_card",
       "category": "death_cinematic",
@@ -1364,6 +1571,267 @@
       }
     },
     {
+      "key": "frame_death_soul_return_banner",
+      "name": "frame_death_soul_return_banner",
+      "category": "death_cinematic",
+      "path": "core_ext/death_cinematic/frame_death_soul_return_banner.png",
+      "file_2x": "core_ext/death_cinematic/frame_death_soul_return_banner.png",
+      "file_1x": "core_ext/death_cinematic/1x/frame_death_soul_return_banner.png",
+      "width": 512,
+      "height": 112,
+      "size_bytes": 56183,
+      "sha256": "227212ec8b64fe110d1940a279c7c9498955dd9b3e5ef2d363ba3b68a1dbff5c",
+      "width_1x": 256,
+      "height_1x": 56,
+      "sha256_1x": "1f4925f1817295e4fc9285ab0cf60c4cfc3f9124a9b498701a5fb286624fc807",
+      "nine_slice": {
+        "texture_margin": [
+          48,
+          48,
+          48,
+          48
+        ],
+        "content_margin": [
+          28,
+          10,
+          28,
+          10
+        ]
+      }
+    },
+    {
+      "key": "btn_echo_close",
+      "name": "btn_echo_close",
+      "category": "emotion_modals",
+      "path": "emotion_modals/btn_echo_close.png",
+      "file_2x": "emotion_modals/btn_echo_close.png",
+      "file_1x": "emotion_modals/1x/btn_echo_close.png",
+      "width": 256,
+      "height": 80,
+      "size_bytes": 19659,
+      "sha256": "4d20570b80f061dda1ea41201a1a414d550a5cf73f8debe46aa3ecad370c66a7",
+      "width_1x": 128,
+      "height_1x": 40,
+      "sha256_1x": "aabe644437be465026a72dcc6abb9f53640bcc585d723e06e7b4d5bdd0110e47",
+      "nine_slice": {
+        "texture_margin": [
+          32,
+          24,
+          32,
+          24
+        ],
+        "content_margin": [
+          16,
+          10,
+          16,
+          10
+        ]
+      }
+    },
+    {
+      "key": "btn_will_cancel",
+      "name": "btn_will_cancel",
+      "category": "emotion_modals",
+      "path": "emotion_modals/btn_will_cancel.png",
+      "file_2x": "emotion_modals/btn_will_cancel.png",
+      "file_1x": "emotion_modals/1x/btn_will_cancel.png",
+      "width": 256,
+      "height": 80,
+      "size_bytes": 26157,
+      "sha256": "116312e5c983a08a58ead1b8e0414a5f18ea070a7a327edcd15b87bee35c7146",
+      "width_1x": 128,
+      "height_1x": 40,
+      "sha256_1x": "0a78d2e5f413347f5c1b4d3d1b1b2ef6c7593d855ed53130cae316ebdf84372d",
+      "nine_slice": {
+        "texture_margin": [
+          32,
+          24,
+          32,
+          24
+        ],
+        "content_margin": [
+          16,
+          10,
+          16,
+          10
+        ]
+      }
+    },
+    {
+      "key": "btn_will_shortcut",
+      "name": "btn_will_shortcut",
+      "category": "emotion_modals",
+      "path": "emotion_modals/btn_will_shortcut.png",
+      "file_2x": "emotion_modals/btn_will_shortcut.png",
+      "file_1x": "emotion_modals/1x/btn_will_shortcut.png",
+      "width": 96,
+      "height": 96,
+      "size_bytes": 10563,
+      "sha256": "52e3177a8800e563d836ab2323bb316cd52f21a0af08a64fdd2d6f6f3cdc10a4",
+      "width_1x": 48,
+      "height_1x": 48,
+      "sha256_1x": "d535a9638275a1aed670eb380cb5821536db0e234d47ff605b4c99bb77619a36",
+      "nine_slice": {
+        "texture_margin": [
+          24,
+          24,
+          24,
+          24
+        ],
+        "content_margin": [
+          8,
+          8,
+          8,
+          8
+        ]
+      }
+    },
+    {
+      "key": "btn_will_submit",
+      "name": "btn_will_submit",
+      "category": "emotion_modals",
+      "path": "emotion_modals/btn_will_submit.png",
+      "file_2x": "emotion_modals/btn_will_submit.png",
+      "file_1x": "emotion_modals/1x/btn_will_submit.png",
+      "width": 256,
+      "height": 80,
+      "size_bytes": 24526,
+      "sha256": "37d10fc2efdba7f0befd753aab5b729db431d18fe84fbf9b5b6277597d7b3c9d",
+      "width_1x": 128,
+      "height_1x": 40,
+      "sha256_1x": "0d99e8ca9e9bee7bf0985f90fdfad7e994d40d2f6ba59dd8e4d13ddeee64acda",
+      "nine_slice": {
+        "texture_margin": [
+          36,
+          24,
+          36,
+          24
+        ],
+        "content_margin": [
+          16,
+          10,
+          16,
+          10
+        ]
+      }
+    },
+    {
+      "key": "frame_echo_epitaph",
+      "name": "frame_echo_epitaph",
+      "category": "emotion_modals",
+      "path": "emotion_modals/frame_echo_epitaph.png",
+      "file_2x": "emotion_modals/frame_echo_epitaph.png",
+      "file_1x": "emotion_modals/1x/frame_echo_epitaph.png",
+      "width": 384,
+      "height": 128,
+      "size_bytes": 54544,
+      "sha256": "db2cbc2767debaafaea8322ded4842c0dd61809da4380d66e3a218adc6e4e1d6",
+      "width_1x": 192,
+      "height_1x": 64,
+      "sha256_1x": "817969e00a954e8e499e6cd3469308ea8fae603f7063c6356691b9cc722d4e01",
+      "nine_slice": {
+        "texture_margin": [
+          52,
+          42,
+          52,
+          42
+        ],
+        "content_margin": [
+          20,
+          14,
+          20,
+          14
+        ]
+      }
+    },
+    {
+      "key": "frame_echo_modal",
+      "name": "frame_echo_modal",
+      "category": "emotion_modals",
+      "path": "emotion_modals/frame_echo_modal.png",
+      "file_2x": "emotion_modals/frame_echo_modal.png",
+      "file_1x": "emotion_modals/1x/frame_echo_modal.png",
+      "width": 512,
+      "height": 384,
+      "size_bytes": 231153,
+      "sha256": "709a4a9a6490cfe04083df9f8192c1a201956bfdab869affa4e455a26dc95c77",
+      "width_1x": 256,
+      "height_1x": 192,
+      "sha256_1x": "2b5273350cca75ac54f821fd8ec0f556d25efb090bd83e63e7eb76bdf4b60020",
+      "nine_slice": {
+        "texture_margin": [
+          80,
+          76,
+          80,
+          76
+        ],
+        "content_margin": [
+          24,
+          24,
+          24,
+          24
+        ]
+      }
+    },
+    {
+      "key": "frame_will_input",
+      "name": "frame_will_input",
+      "category": "emotion_modals",
+      "path": "emotion_modals/frame_will_input.png",
+      "file_2x": "emotion_modals/frame_will_input.png",
+      "file_1x": "emotion_modals/1x/frame_will_input.png",
+      "width": 384,
+      "height": 96,
+      "size_bytes": 42716,
+      "sha256": "e55c6849c3c43a13a6babe1793ab5aab502805832421f78d7e59ad95df2713c5",
+      "width_1x": 192,
+      "height_1x": 48,
+      "sha256_1x": "73c9bd473a73c933c88b06bf75f481b5c88ef540b849f18d4cd94f318b717d9b",
+      "nine_slice": {
+        "texture_margin": [
+          36,
+          28,
+          36,
+          28
+        ],
+        "content_margin": [
+          14,
+          10,
+          14,
+          10
+        ]
+      }
+    },
+    {
+      "key": "frame_will_modal",
+      "name": "frame_will_modal",
+      "category": "emotion_modals",
+      "path": "emotion_modals/frame_will_modal.png",
+      "file_2x": "emotion_modals/frame_will_modal.png",
+      "file_1x": "emotion_modals/1x/frame_will_modal.png",
+      "width": 512,
+      "height": 384,
+      "size_bytes": 268914,
+      "sha256": "5af8cdf8306057a2db8d8f3abc1a550af32b73e615d5ab43d5d628fa9fbbc703",
+      "width_1x": 256,
+      "height_1x": 192,
+      "sha256_1x": "23104511b0ba7fc7dce2d144c90eeec4d4793c64cf7b7cdc7526c4d606356488",
+      "nine_slice": {
+        "texture_margin": [
+          88,
+          84,
+          88,
+          84
+        ],
+        "content_margin": [
+          28,
+          26,
+          28,
+          26
+        ]
+      }
+    },
+    {
       "key": "icon_will_quill",
       "name": "icon_will_quill",
       "category": "emotion_modals",
@@ -1377,6 +1845,21 @@
       "width_1x": 64,
       "height_1x": 64,
       "sha256_1x": "35db20bc970ad5d826e2b8b4323ba0c304e6a965aa517c91cfe020e9c54e5234"
+    },
+    {
+      "key": "overlay_elder_glow",
+      "name": "overlay_elder_glow",
+      "category": "emotion_modals",
+      "path": "emotion_modals/overlay_elder_glow.png",
+      "file_2x": "emotion_modals/overlay_elder_glow.png",
+      "file_1x": "emotion_modals/1x/overlay_elder_glow.png",
+      "width": 512,
+      "height": 512,
+      "size_bytes": 268635,
+      "sha256": "0b66f74a1da31b2b0ff1a184b9a556ecf09639c2508f7ea827c08672f9baefe7",
+      "width_1x": 256,
+      "height_1x": 256,
+      "sha256_1x": "6c6f6a9d99a4f462bdf47fe95ce2fdb4797d068ee5725cd86a5ac7633cf7482b"
     },
     {
       "key": "btn_toolbar_hover",
@@ -2033,6 +2516,51 @@
       "sha256_1x": "3fb8cdc1592405f6e4ed037b8d05ca2c6327e9793646e925d944e38ce6f6238d"
     },
     {
+      "key": "status_cursed",
+      "name": "status_cursed",
+      "category": "hud_vfx",
+      "path": "hud_vfx/survival_hud/status_cursed.png",
+      "file_2x": "hud_vfx/survival_hud/status_cursed.png",
+      "file_1x": "hud_vfx/survival_hud/1x/status_cursed.png",
+      "width": 128,
+      "height": 128,
+      "size_bytes": 24179,
+      "sha256": "d513cf71f1de5a4493d285196f3b10057daf070ff9d46ff6673a5eb6654d1b26",
+      "width_1x": 64,
+      "height_1x": 64,
+      "sha256_1x": "5022185fcdcac83dc6c47c5c2c092de62216914ff67f8815249215bf832057b9"
+    },
+    {
+      "key": "status_dying",
+      "name": "status_dying",
+      "category": "hud_vfx",
+      "path": "hud_vfx/survival_hud/status_dying.png",
+      "file_2x": "hud_vfx/survival_hud/status_dying.png",
+      "file_1x": "hud_vfx/survival_hud/1x/status_dying.png",
+      "width": 128,
+      "height": 128,
+      "size_bytes": 18108,
+      "sha256": "321aed4699cd320316eeaa3aab3a06f18b0b7e96c013e571f43d2bf768ddd49e",
+      "width_1x": 64,
+      "height_1x": 64,
+      "sha256_1x": "f7f6dcab96668b7f7b0107fd8dda499ca2609d561e9e81d2098a10ae76932d32"
+    },
+    {
+      "key": "status_fever",
+      "name": "status_fever",
+      "category": "hud_vfx",
+      "path": "hud_vfx/survival_hud/status_fever.png",
+      "file_2x": "hud_vfx/survival_hud/status_fever.png",
+      "file_1x": "hud_vfx/survival_hud/1x/status_fever.png",
+      "width": 128,
+      "height": 128,
+      "size_bytes": 18691,
+      "sha256": "bce7f5ee8d4921e4e29c4b9a8fa279e4668c7c8c12da4b73872a105fbaf82ad4",
+      "width_1x": 64,
+      "height_1x": 64,
+      "sha256_1x": "de8d1265989e601f7384950c3a0ac0737999a6b1ffa1e9f4786aa351aa8f5b4e"
+    },
+    {
       "key": "status_food",
       "name": "status_food",
       "category": "hud_vfx",
@@ -2076,6 +2604,238 @@
       "width_1x": 64,
       "height_1x": 64,
       "sha256_1x": "438ffee92ee514e35baad65413162505cea3edc867f69e8186c6b26358814e2b"
+    },
+    {
+      "key": "btn_remembrance_active",
+      "name": "btn_remembrance_active",
+      "category": "soul_modals",
+      "path": "soul_modals/btn_remembrance_active.png",
+      "file_2x": "soul_modals/btn_remembrance_active.png",
+      "file_1x": "soul_modals/1x/btn_remembrance_active.png",
+      "width": 256,
+      "height": 96,
+      "size_bytes": 32425,
+      "sha256": "fa5f990a45db957381e8cd4334fdaf9619aa049f50aa7876865dfb3be8476e99",
+      "width_1x": 128,
+      "height_1x": 48,
+      "sha256_1x": "fc7f2d125ffa4cab96b48ce481dfe3a0bbc78b655b75af299cfb62bf1ae2e1a9",
+      "nine_slice": {
+        "texture_margin": [
+          56,
+          32,
+          56,
+          32
+        ],
+        "content_margin": [
+          20,
+          12,
+          20,
+          12
+        ]
+      }
+    },
+    {
+      "key": "btn_remembrance_normal",
+      "name": "btn_remembrance_normal",
+      "category": "soul_modals",
+      "path": "soul_modals/btn_remembrance_normal.png",
+      "file_2x": "soul_modals/btn_remembrance_normal.png",
+      "file_1x": "soul_modals/1x/btn_remembrance_normal.png",
+      "width": 256,
+      "height": 96,
+      "size_bytes": 26995,
+      "sha256": "0e98508040cb730c92a40b786808fcf4b52b08ca3a347a2cd95c44729b0c53c8",
+      "width_1x": 128,
+      "height_1x": 48,
+      "sha256_1x": "33252b15450fca63ad645501254133911c417d5ca0e58af6f0fca51b21b209dc",
+      "nine_slice": {
+        "texture_margin": [
+          36,
+          28,
+          36,
+          28
+        ],
+        "content_margin": [
+          16,
+          12,
+          16,
+          12
+        ]
+      }
+    },
+    {
+      "key": "btn_remembrance_submit",
+      "name": "btn_remembrance_submit",
+      "category": "soul_modals",
+      "path": "soul_modals/btn_remembrance_submit.png",
+      "file_2x": "soul_modals/btn_remembrance_submit.png",
+      "file_1x": "soul_modals/1x/btn_remembrance_submit.png",
+      "width": 256,
+      "height": 80,
+      "size_bytes": 32303,
+      "sha256": "f503b08fe194cae655a401ce9be31e1c86d65c243809fe5103797275b06451a9",
+      "width_1x": 128,
+      "height_1x": 40,
+      "sha256_1x": "c08804021bf3abd3d7981c7ba25ccf5e289d2ee7c0b7d99dc7c13b16cfc31251",
+      "nine_slice": {
+        "texture_margin": [
+          48,
+          24,
+          48,
+          24
+        ],
+        "content_margin": [
+          20,
+          10,
+          20,
+          10
+        ]
+      }
+    },
+    {
+      "key": "btn_soul_close",
+      "name": "btn_soul_close",
+      "category": "soul_modals",
+      "path": "soul_modals/btn_soul_close.png",
+      "file_2x": "soul_modals/btn_soul_close.png",
+      "file_1x": "soul_modals/1x/btn_soul_close.png",
+      "width": 256,
+      "height": 80,
+      "size_bytes": 26849,
+      "sha256": "9bdb03946b9c0c8033fb35ea835008d3769bca3e22a9ce5b1acdab1d222f4226",
+      "width_1x": 128,
+      "height_1x": 40,
+      "sha256_1x": "21adbb5b643df71b267934e6ef050137680e6890c7c44f3fe6abab945894c53a",
+      "nine_slice": {
+        "texture_margin": [
+          40,
+          24,
+          40,
+          24
+        ],
+        "content_margin": [
+          18,
+          10,
+          18,
+          10
+        ]
+      }
+    },
+    {
+      "key": "btn_soul_submit",
+      "name": "btn_soul_submit",
+      "category": "soul_modals",
+      "path": "soul_modals/btn_soul_submit.png",
+      "file_2x": "soul_modals/btn_soul_submit.png",
+      "file_1x": "soul_modals/1x/btn_soul_submit.png",
+      "width": 256,
+      "height": 80,
+      "size_bytes": 29400,
+      "sha256": "33261784203debfe5e7012dbfb6eb1801df29ade22782e2e832d0d398e8ee241",
+      "width_1x": 128,
+      "height_1x": 40,
+      "sha256_1x": "784e11669b622c9fc5cc798a761a6a7ce4866a935436d4e844028e7c213233fa",
+      "nine_slice": {
+        "texture_margin": [
+          48,
+          24,
+          48,
+          24
+        ],
+        "content_margin": [
+          20,
+          10,
+          20,
+          10
+        ]
+      }
+    },
+    {
+      "key": "frame_remembrance_panel",
+      "name": "frame_remembrance_panel",
+      "category": "soul_modals",
+      "path": "soul_modals/frame_remembrance_panel.png",
+      "file_2x": "soul_modals/frame_remembrance_panel.png",
+      "file_1x": "soul_modals/1x/frame_remembrance_panel.png",
+      "width": 512,
+      "height": 384,
+      "size_bytes": 324877,
+      "sha256": "a2d913ac579f96824adb972dd1d7e467a84d88be3273c87559b99a0627bffa7a",
+      "width_1x": 256,
+      "height_1x": 192,
+      "sha256_1x": "3a9c6ea2275c3bd35f5c89c962b3e9d756dd983477f09bc5b9c4a3073f5d307d",
+      "nine_slice": {
+        "texture_margin": [
+          96,
+          96,
+          96,
+          96
+        ],
+        "content_margin": [
+          28,
+          28,
+          28,
+          28
+        ]
+      }
+    },
+    {
+      "key": "frame_soul_input",
+      "name": "frame_soul_input",
+      "category": "soul_modals",
+      "path": "soul_modals/frame_soul_input.png",
+      "file_2x": "soul_modals/frame_soul_input.png",
+      "file_1x": "soul_modals/1x/frame_soul_input.png",
+      "width": 384,
+      "height": 80,
+      "size_bytes": 36884,
+      "sha256": "3a20759f803a8e27828e50e25aa33656e891ddfe3a317a314464ee626f2f648c",
+      "width_1x": 192,
+      "height_1x": 40,
+      "sha256_1x": "6c80657d12e33144e5f69176e3a7da18ffa352898dd21e9da0a6206d196113a3",
+      "nine_slice": {
+        "texture_margin": [
+          32,
+          24,
+          32,
+          24
+        ],
+        "content_margin": [
+          14,
+          10,
+          14,
+          10
+        ]
+      }
+    },
+    {
+      "key": "frame_soul_naming_modal",
+      "name": "frame_soul_naming_modal",
+      "category": "soul_modals",
+      "path": "soul_modals/frame_soul_naming_modal.png",
+      "file_2x": "soul_modals/frame_soul_naming_modal.png",
+      "file_1x": "soul_modals/1x/frame_soul_naming_modal.png",
+      "width": 512,
+      "height": 384,
+      "size_bytes": 302708,
+      "sha256": "b192b266b22f614f86c5e38c6f227e4e7506d8611b7e459fd9d4d007d6ef4793",
+      "width_1x": 256,
+      "height_1x": 192,
+      "sha256_1x": "e46e30da5be5fb01fdbff360b7b17b0ba466d35e5869b645b5a39b95427f65f8",
+      "nine_slice": {
+        "texture_margin": [
+          104,
+          104,
+          104,
+          104
+        ],
+        "content_margin": [
+          24,
+          24,
+          24,
+          24
+        ]
+      }
     },
     {
       "key": "icon_remembrance_1_nurture",
@@ -2153,6 +2913,64 @@
       "sha256_1x": "2d1b40d567a7154ab164286cad776c3c8cd3363b2acf5a5082c41457525fa2f7"
     },
     {
+      "key": "ui_common/btn_primary_gold",
+      "name": "btn_primary_gold",
+      "category": "ui_common",
+      "path": "ui_common/btn_primary_gold.png",
+      "file_2x": "ui_common/btn_primary_gold.png",
+      "file_1x": "ui_common/1x/btn_primary_gold.png",
+      "width": 256,
+      "height": 96,
+      "size_bytes": 31313,
+      "sha256": "8c74308e41a37be0d61b392421c3535b978b298f20c0009cd7224f383725bc3c",
+      "width_1x": 128,
+      "height_1x": 48,
+      "sha256_1x": "7ac1d9edefe41fb9ee4fdb279685b63b28ab6b3bcf57360448c727ef26b3c1d6",
+      "nine_slice": {
+        "texture_margin": [
+          28,
+          24,
+          28,
+          24
+        ],
+        "content_margin": [
+          14,
+          8,
+          14,
+          8
+        ]
+      }
+    },
+    {
+      "key": "ui_common/btn_secondary_wood",
+      "name": "btn_secondary_wood",
+      "category": "ui_common",
+      "path": "ui_common/btn_secondary_wood.png",
+      "file_2x": "ui_common/btn_secondary_wood.png",
+      "file_1x": "ui_common/1x/btn_secondary_wood.png",
+      "width": 256,
+      "height": 96,
+      "size_bytes": 30943,
+      "sha256": "3c9afa30c6267061f7f8465f898964f10c1aea8d0c2f7033fe97926ab38b7c0a",
+      "width_1x": 128,
+      "height_1x": 48,
+      "sha256_1x": "b81ecf63bbdd4e9ccabf884d7e85d7758ceec7fa925903286c2ab3e7689632ea",
+      "nine_slice": {
+        "texture_margin": [
+          32,
+          24,
+          32,
+          24
+        ],
+        "content_margin": [
+          14,
+          8,
+          14,
+          8
+        ]
+      }
+    },
+    {
       "key": "btn_tab_active",
       "name": "btn_tab_active",
       "category": "ui_common",
@@ -2177,6 +2995,64 @@
           16,
           6,
           16,
+          6
+        ]
+      }
+    },
+    {
+      "key": "frame_badge_active",
+      "name": "frame_badge_active",
+      "category": "ui_common",
+      "path": "ui_common/frame_badge_active.png",
+      "file_2x": "ui_common/frame_badge_active.png",
+      "file_1x": "ui_common/1x/frame_badge_active.png",
+      "width": 192,
+      "height": 64,
+      "size_bytes": 14475,
+      "sha256": "37aaca59da27f8ebf2cc612a167e8cc8a26bbb5e03e07005d2b5e7a36a20d789",
+      "width_1x": 96,
+      "height_1x": 32,
+      "sha256_1x": "5e51cef0b5f1ffc78dabe8d8abf3c3a79346b02e209df1189fbdccf9615e4386",
+      "nine_slice": {
+        "texture_margin": [
+          32,
+          16,
+          32,
+          16
+        ],
+        "content_margin": [
+          14,
+          6,
+          14,
+          6
+        ]
+      }
+    },
+    {
+      "key": "frame_badge_inactive",
+      "name": "frame_badge_inactive",
+      "category": "ui_common",
+      "path": "ui_common/frame_badge_inactive.png",
+      "file_2x": "ui_common/frame_badge_inactive.png",
+      "file_1x": "ui_common/1x/frame_badge_inactive.png",
+      "width": 192,
+      "height": 64,
+      "size_bytes": 14360,
+      "sha256": "78ea7c6f8a0a73820882cbdade05bdd791f6d7bf9a30f9a625dad42f3a15c4d9",
+      "width_1x": 96,
+      "height_1x": 32,
+      "sha256_1x": "f6c1f3b214ffe692725e0a250b92f26bfc072e851828e748e5cfb040a9dbe208",
+      "nine_slice": {
+        "texture_margin": [
+          32,
+          16,
+          32,
+          16
+        ],
+        "content_margin": [
+          14,
+          6,
+          14,
           6
         ]
       }
@@ -2211,6 +3087,64 @@
       }
     },
     {
+      "key": "frame_day_night_badge",
+      "name": "frame_day_night_badge",
+      "category": "ui_common",
+      "path": "ui_common/frame_day_night_badge.png",
+      "file_2x": "ui_common/frame_day_night_badge.png",
+      "file_1x": "ui_common/1x/frame_day_night_badge.png",
+      "width": 192,
+      "height": 64,
+      "size_bytes": 16373,
+      "sha256": "679594f18a027b4ab9e8bee989de3d47fddc2fc0ca2aa8f9b8451fb94a998ebe",
+      "width_1x": 96,
+      "height_1x": 32,
+      "sha256_1x": "fe6a8d449e57c841181515c6c53ae5261b4bf99477eb1b4c6b3bb6e602a797ac",
+      "nine_slice": {
+        "texture_margin": [
+          32,
+          16,
+          32,
+          16
+        ],
+        "content_margin": [
+          14,
+          6,
+          14,
+          6
+        ]
+      }
+    },
+    {
+      "key": "frame_equipment_bar",
+      "name": "frame_equipment_bar",
+      "category": "ui_common",
+      "path": "ui_common/frame_equipment_bar.png",
+      "file_2x": "ui_common/frame_equipment_bar.png",
+      "file_1x": "ui_common/1x/frame_equipment_bar.png",
+      "width": 384,
+      "height": 96,
+      "size_bytes": 43095,
+      "sha256": "97911cc1b7d675ccc9e2b5a61a8a08704126931fabcb10fc0acc174852726d7a",
+      "width_1x": 192,
+      "height_1x": 48,
+      "sha256_1x": "a5df5c4a96b1fb083ea9b9f89d8b06369600f93254ff9acfc9881529af31cfcd",
+      "nine_slice": {
+        "texture_margin": [
+          30,
+          28,
+          30,
+          28
+        ],
+        "content_margin": [
+          12,
+          10,
+          12,
+          10
+        ]
+      }
+    },
+    {
       "key": "frame_hint_banner",
       "name": "frame_hint_banner",
       "category": "ui_common",
@@ -2235,6 +3169,35 @@
           18,
           10,
           18,
+          10
+        ]
+      }
+    },
+    {
+      "key": "frame_hud_corner",
+      "name": "frame_hud_corner",
+      "category": "ui_common",
+      "path": "ui_common/frame_hud_corner.png",
+      "file_2x": "ui_common/frame_hud_corner.png",
+      "file_1x": "ui_common/1x/frame_hud_corner.png",
+      "width": 256,
+      "height": 128,
+      "size_bytes": 37028,
+      "sha256": "ec2e4915a3cdbdeb93fd03f00429575651513d9fb5c7a316c8338cc659884e1f",
+      "width_1x": 128,
+      "height_1x": 64,
+      "sha256_1x": "3178aeac0ac996e13a513cae9f4f96792706ac3656cad188cc77d31c4dace1a8",
+      "nine_slice": {
+        "texture_margin": [
+          32,
+          32,
+          32,
+          32
+        ],
+        "content_margin": [
+          12,
+          10,
+          12,
           10
         ]
       }

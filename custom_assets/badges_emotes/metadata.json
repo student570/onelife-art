@@ -322,5 +322,238 @@
       "file_2x": "frames/frame_soul_hall_panel.png",
       "file_1x": "frames/1x/frame_soul_hall_panel.png"
     }
+  ],
+  "honors": [
+    {
+      "key": "honor_three_gen",
+      "group": "honors_wall",
+      "label_zh": "三世同堂",
+      "file_2x": "honors/honor_three_gen.png",
+      "file_1x": "honors/1x/honor_three_gen.png"
+    },
+    {
+      "key": "honor_co_burial",
+      "group": "honors_wall",
+      "label_zh": "比翼合葬",
+      "file_2x": "honors/honor_co_burial.png",
+      "file_1x": "honors/1x/honor_co_burial.png"
+    },
+    {
+      "key": "honor_side_by_side",
+      "group": "honors_wall",
+      "label_zh": "并肩安眠",
+      "file_2x": "honors/honor_side_by_side.png",
+      "file_1x": "honors/1x/honor_side_by_side.png"
+    },
+    {
+      "key": "imprint_featured",
+      "group": "imprints",
+      "label_zh": "精选世",
+      "file_2x": "honors/imprint_featured.png",
+      "file_1x": "honors/1x/imprint_featured.png"
+    },
+    {
+      "key": "imprint_heroic_heal",
+      "group": "imprints",
+      "label_zh": "舍身救治",
+      "file_2x": "honors/imprint_heroic_heal.png",
+      "file_1x": "honors/1x/imprint_heroic_heal.png"
+    },
+    {
+      "key": "imprint_grand_craft",
+      "group": "imprints",
+      "label_zh": "筑造重器",
+      "file_2x": "honors/imprint_grand_craft.png",
+      "file_1x": "honors/1x/imprint_grand_craft.png"
+    },
+    {
+      "key": "imprint_raise_child",
+      "group": "imprints",
+      "label_zh": "育儿成材",
+      "file_2x": "honors/imprint_raise_child.png",
+      "file_1x": "honors/1x/imprint_raise_child.png"
+    },
+    {
+      "key": "imprint_multi_gen",
+      "group": "imprints",
+      "label_zh": "多代同堂",
+      "file_2x": "honors/imprint_multi_gen.png",
+      "file_1x": "honors/1x/imprint_multi_gen.png"
+    },
+    {
+      "key": "imprint_golden_oath",
+      "group": "imprints",
+      "label_zh": "金婚誓约",
+      "file_2x": "honors/imprint_golden_oath.png",
+      "file_1x": "honors/1x/imprint_golden_oath.png"
+    },
+    {
+      "key": "imprint_longevity_60",
+      "group": "imprints",
+      "label_zh": "花甲长寿",
+      "file_2x": "honors/imprint_longevity_60.png",
+      "file_1x": "honors/1x/imprint_longevity_60.png"
+    },
+    {
+      "key": "imprint_good_deed",
+      "group": "imprints",
+      "label_zh": "善举获铭",
+      "file_2x": "honors/imprint_good_deed.png",
+      "file_1x": "honors/1x/imprint_good_deed.png"
+    },
+    {
+      "key": "remembrance_childcare",
+      "group": "remembrance",
+      "label_zh": "育儿照料",
+      "file_2x": "honors/remembrance_childcare.png",
+      "file_1x": "honors/1x/remembrance_childcare.png"
+    },
+    {
+      "key": "remembrance_heal",
+      "group": "remembrance",
+      "label_zh": "救治守护",
+      "file_2x": "honors/remembrance_heal.png",
+      "file_1x": "honors/1x/remembrance_heal.png"
+    },
+    {
+      "key": "remembrance_guide",
+      "group": "remembrance",
+      "label_zh": "指引教导",
+      "file_2x": "honors/remembrance_guide.png",
+      "file_1x": "honors/1x/remembrance_guide.png"
+    },
+    {
+      "key": "remembrance_comrade",
+      "group": "remembrance",
+      "label_zh": "风雨同舟",
+      "file_2x": "honors/remembrance_comrade.png",
+      "file_1x": "honors/1x/remembrance_comrade.png"
+    },
+    {
+      "key": "codex_craft_well",
+      "group": "codex_craft",
+      "label_zh": "水井 / 深水井",
+      "file_2x": "honors/codex_craft_well.png",
+      "file_1x": "honors/1x/codex_craft_well.png"
+    },
+    {
+      "key": "codex_craft_kiln",
+      "group": "codex_craft",
+      "label_zh": "土窑 / 锻造炉",
+      "file_2x": "honors/codex_craft_kiln.png",
+      "file_1x": "honors/1x/codex_craft_kiln.png"
+    },
+    {
+      "key": "codex_craft_oven",
+      "group": "codex_craft",
+      "label_zh": "面包烤炉",
+      "file_2x": "honors/codex_craft_oven.png",
+      "file_1x": "honors/1x/codex_craft_oven.png"
+    },
+    {
+      "key": "codex_craft_loom",
+      "group": "codex_craft",
+      "label_zh": "织布机",
+      "file_2x": "honors/codex_craft_loom.png",
+      "file_1x": "honors/1x/codex_craft_loom.png"
+    },
+    {
+      "key": "codex_craft_steam",
+      "group": "codex_craft",
+      "label_zh": "蒸汽机 / 水泵",
+      "file_2x": "honors/codex_craft_steam.png",
+      "file_1x": "honors/1x/codex_craft_steam.png"
+    },
+    {
+      "key": "codex_craft_vehicle",
+      "group": "codex_craft",
+      "label_zh": "汽车 / 飞机",
+      "file_2x": "honors/codex_craft_vehicle.png",
+      "file_1x": "honors/1x/codex_craft_vehicle.png"
+    },
+    {
+      "key": "codex_craft_gate",
+      "group": "codex_craft",
+      "label_zh": "围墙大门",
+      "file_2x": "honors/codex_craft_gate.png",
+      "file_1x": "honors/1x/codex_craft_gate.png"
+    },
+    {
+      "key": "codex_lineage_eve",
+      "group": "codex_lineage",
+      "label_zh": "夏娃始祖",
+      "file_2x": "honors/codex_lineage_eve.png",
+      "file_1x": "honors/1x/codex_lineage_eve.png"
+    },
+    {
+      "key": "codex_lineage_newborn",
+      "group": "codex_lineage",
+      "label_zh": "诞育新苗",
+      "file_2x": "honors/codex_lineage_newborn.png",
+      "file_1x": "honors/1x/codex_lineage_newborn.png"
+    },
+    {
+      "key": "codex_lineage_raised",
+      "group": "codex_lineage",
+      "label_zh": "抚养成人",
+      "file_2x": "honors/codex_lineage_raised.png",
+      "file_1x": "honors/1x/codex_lineage_raised.png"
+    },
+    {
+      "key": "codex_lineage_old_age",
+      "group": "codex_lineage",
+      "label_zh": "寿终正寝",
+      "file_2x": "honors/codex_lineage_old_age.png",
+      "file_1x": "honors/1x/codex_lineage_old_age.png"
+    },
+    {
+      "key": "codex_enc_tomb",
+      "group": "codex_encounter",
+      "label_zh": "凭吊旧墓",
+      "file_2x": "honors/codex_enc_tomb.png",
+      "file_1x": "honors/1x/codex_enc_tomb.png"
+    },
+    {
+      "key": "codex_enc_return_clan",
+      "group": "codex_encounter",
+      "label_zh": "重归旧族",
+      "file_2x": "honors/codex_enc_return_clan.png",
+      "file_1x": "honors/1x/codex_enc_return_clan.png"
+    },
+    {
+      "key": "milestone_stele_erected",
+      "group": "clan_milestones",
+      "label_zh": "立起族碑",
+      "file_2x": "honors/milestone_stele_erected.png",
+      "file_1x": "honors/1x/milestone_stele_erected.png"
+    },
+    {
+      "key": "milestone_ruin_inherited",
+      "group": "clan_milestones",
+      "label_zh": "继承古族旧址",
+      "file_2x": "honors/milestone_ruin_inherited.png",
+      "file_1x": "honors/1x/milestone_ruin_inherited.png"
+    },
+    {
+      "key": "milestone_bell_tower",
+      "group": "clan_milestones",
+      "label_zh": "建成钟楼",
+      "file_2x": "honors/milestone_bell_tower.png",
+      "file_1x": "honors/1x/milestone_bell_tower.png"
+    },
+    {
+      "key": "milestone_monument",
+      "group": "clan_milestones",
+      "label_zh": "建成纪念碑",
+      "file_2x": "honors/milestone_monument.png",
+      "file_1x": "honors/1x/milestone_monument.png"
+    },
+    {
+      "key": "milestone_hall_of_fame",
+      "group": "clan_milestones",
+      "label_zh": "刻入灵魂殿堂",
+      "file_2x": "honors/milestone_hall_of_fame.png",
+      "file_1x": "honors/1x/milestone_hall_of_fame.png"
+    }
   ]
 }

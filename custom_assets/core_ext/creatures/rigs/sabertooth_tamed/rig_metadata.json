@@ -1,0 +1,61 @@
+{
+  "species": "sabertooth_tamed",
+  "name_zh": "驯化剑齿虎",
+  "facing": "right",
+  "canvas_2x": [
+    256,
+    256
+  ],
+  "canvas_1x": [
+    128,
+    128
+  ],
+  "z_order": [
+    "tail",
+    "leg_bl",
+    "leg_fl",
+    "body",
+    "head",
+    "collar",
+    "leg_br",
+    "leg_fr"
+  ],
+  "pivots_2x": {
+    "tail_root": [
+      68,
+      138
+    ],
+    "hip": [
+      76,
+      160
+    ],
+    "shoulder": [
+      164,
+      158
+    ],
+    "neck": [
+      186,
+      114
+    ],
+    "foot_y": 234
+  },
+  "pivots_1x": {
+    "tail_root": [
+      34,
+      69
+    ],
+    "hip": [
+      38,
+      80
+    ],
+    "shoulder": [
+      82,
+      79
+    ],
+    "neck": [
+      93,
+      57
+    ],
+    "foot_y": 117
+  }
+}

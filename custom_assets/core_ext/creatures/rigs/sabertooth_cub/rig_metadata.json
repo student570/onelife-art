@@ -1,0 +1,60 @@
+{
+  "species": "sabertooth_cub",
+  "name_zh": "剑齿虎幼崽",
+  "facing": "right",
+  "canvas_2x": [
+    192,
+    192
+  ],
+  "canvas_1x": [
+    96,
+    96
+  ],
+  "z_order": [
+    "tail",
+    "leg_bl",
+    "leg_fl",
+    "body",
+    "head",
+    "leg_br",
+    "leg_fr"
+  ],
+  "pivots_2x": {
+    "tail_root": [
+      38,
+      114
+    ],
+    "hip": [
+      50,
+      124
+    ],
+    "shoulder": [
+      108,
+      122
+    ],
+    "neck": [
+      126,
+      106
+    ],
+    "foot_y": 176
+  },
+  "pivots_1x": {
+    "tail_root": [
+      19,
+      57
+    ],
+    "hip": [
+      25,
+      62
+    ],
+    "shoulder": [
+      54,
+      61
+    ],
+    "neck": [
+      63,
+      53
+    ],
+    "foot_y": 88
+  }
+}

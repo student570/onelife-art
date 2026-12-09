@@ -1,0 +1,60 @@
+{
+  "species": "great_stag",
+  "name_zh": "巨鹿",
+  "facing": "right",
+  "canvas_2x": [
+    256,
+    256
+  ],
+  "canvas_1x": [
+    128,
+    128
+  ],
+  "z_order": [
+    "tail",
+    "leg_bl",
+    "leg_fl",
+    "body",
+    "head",
+    "leg_br",
+    "leg_fr"
+  ],
+  "pivots_2x": {
+    "tail_root": [
+      64,
+      128
+    ],
+    "hip": [
+      76,
+      152
+    ],
+    "shoulder": [
+      152,
+      152
+    ],
+    "neck": [
+      158,
+      120
+    ],
+    "foot_y": 236
+  },
+  "pivots_1x": {
+    "tail_root": [
+      32,
+      64
+    ],
+    "hip": [
+      38,
+      76
+    ],
+    "shoulder": [
+      76,
+      76
+    ],
+    "neck": [
+      79,
+      60
+    ],
+    "foot_y": 118
+  }
+}

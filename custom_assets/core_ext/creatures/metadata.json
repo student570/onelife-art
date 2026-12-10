@@ -105,7 +105,7 @@
     {
       "creature_id": 200001,
       "sprite_ref": "core_ext:steppe_deer",
-      "name_zh": "荒原鹿",
+      "name_zh": "占位符",
       "name_en": "Steppe Deer",
       "description_zh": "修长警觉的草原荒原鹿，暖沙褐皮毛、优雅分叉鹿角与白色尾簇",
       "file_2x": "steppe_deer.png",

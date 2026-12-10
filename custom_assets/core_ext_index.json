@@ -119,7 +119,7 @@
   "creatures": [
     {
       "id": 200001,
-      "zh_name": "荒原鹿",
+      "zh_name": "占位符",
       "sprite_ref": "core_ext:steppe_deer",
       "status": "ready",
       "file_2x": "core_ext/creatures/steppe_deer.png",

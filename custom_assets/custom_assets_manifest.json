@@ -244,7 +244,7 @@
       "key": "core_ext:steppe_deer",
       "sprite_ref": "core_ext:steppe_deer",
       "id": 200001,
-      "name": "荒原鹿",
+      "name": "占位符",
       "category": "creatures",
       "path": "core_ext/creatures/steppe_deer.png",
       "file_2x": "core_ext/creatures/steppe_deer.png",

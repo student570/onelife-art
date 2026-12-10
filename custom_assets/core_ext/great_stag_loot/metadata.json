@@ -62,6 +62,111 @@
         64,
         64
       ]
+    },
+    {
+      "id": 100050,
+      "sprite_ref": "core_ext:great_stag_hide_coat",
+      "zh_name": "大角鹿皮大衣",
+      "file_2x": "great_stag_hide_coat.png",
+      "file_1x": "1x/great_stag_hide_coat.png",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": 100051,
+      "sprite_ref": "core_ext:great_stag_hide_rug",
+      "zh_name": "大角鹿皮地毯",
+      "file_2x": "great_stag_hide_rug.png",
+      "file_1x": "1x/great_stag_hide_rug.png",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": 100052,
+      "sprite_ref": "core_ext:great_stag_antler_crown",
+      "zh_name": "大角鹿茸王冠",
+      "file_2x": "great_stag_antler_crown.png",
+      "file_1x": "1x/great_stag_antler_crown.png",
+      "size_2x": [
+        128,
+        128
+      ],
+      "size_1x": [
+        64,
+        64
+      ]
+    },
+    {
+      "id": 100053,
+      "sprite_ref": "core_ext:great_stag_carcass",
+      "zh_name": "大角鹿尸体",
+      "file_2x": "great_stag_carcass.png",
+      "file_1x": "1x/great_stag_carcass.png",
+      "size_2x": [
+        256,
+        256
+      ],
+      "size_1x": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": 100054,
+      "sprite_ref": "core_ext:great_stag_carcass_skinned",
+      "zh_name": "剥皮大角鹿尸体",
+      "file_2x": "great_stag_carcass_skinned.png",
+      "file_1x": "1x/great_stag_carcass_skinned.png",
+      "size_2x": [
+        256,
+        256
+      ],
+      "size_1x": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": 100055,
+      "sprite_ref": "core_ext:great_stag_skeleton",
+      "zh_name": "大角鹿骸骨",
+      "file_2x": "great_stag_skeleton.png",
+      "file_1x": "1x/great_stag_skeleton.png",
+      "size_2x": [
+        256,
+        256
+      ],
+      "size_1x": [
+        128,
+        128
+      ]
+    },
+    {
+      "id": 100056,
+      "sprite_ref": "core_ext:great_stag_carcass_arrow",
+      "zh_name": "插箭大角鹿尸体",
+      "file_2x": "great_stag_carcass_arrow.png",
+      "file_1x": "1x/great_stag_carcass_arrow.png",
+      "size_2x": [
+        256,
+        256
+      ],
+      "size_1x": [
+        128,
+        128
+      ]
     }
   ]
 }

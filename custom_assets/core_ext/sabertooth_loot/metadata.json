@@ -107,6 +107,158 @@
       "file_1x": "1x/cooked_sabertooth_meat.png",
       "path_2x": "custom_assets/core_ext/sabertooth_loot/cooked_sabertooth_meat.png",
       "path_1x": "custom_assets/core_ext/sabertooth_loot/1x/cooked_sabertooth_meat.png"
+    },
+    {
+      "object_id": 100040,
+      "sprite_ref": "core_ext:sabertooth_fur_coat",
+      "name_zh": "剑齿虎皮大衣",
+      "name_en": "Sabertooth Fur Coat",
+      "description_zh": "厚重奢华的剑齿虎斑纹皮毛大衣，米白厚绒毛领与袖口，提供顶级防寒。",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "file_2x": "sabertooth_fur_coat.png",
+      "file_1x": "1x/sabertooth_fur_coat.png",
+      "path_2x": "custom_assets/core_ext/sabertooth_loot/sabertooth_fur_coat.png",
+      "path_1x": "custom_assets/core_ext/sabertooth_loot/1x/sabertooth_fur_coat.png"
+    },
+    {
+      "object_id": 100041,
+      "sprite_ref": "core_ext:sabertooth_fur_hat",
+      "name_zh": "剑齿虎毛皮帽",
+      "name_en": "Sabertooth Fur Hat",
+      "description_zh": "带虎耳造型、铆钉皮带与交叉骨牙徽扣的剑齿虎毛皮帽，厚实米白绒毛帽檐，无下垂部件。",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "file_2x": "sabertooth_fur_hat.png",
+      "file_1x": "1x/sabertooth_fur_hat.png",
+      "path_2x": "custom_assets/core_ext/sabertooth_loot/sabertooth_fur_hat.png",
+      "path_1x": "custom_assets/core_ext/sabertooth_loot/1x/sabertooth_fur_hat.png"
+    },
+    {
+      "object_id": 100042,
+      "sprite_ref": "core_ext:sabertooth_fur_rug",
+      "name_zh": "剑齿虎皮地毯",
+      "name_en": "Sabertooth Fur Rug",
+      "description_zh": "平铺展开的完整剑齿虎皮装饰地毯，保留头部、獠牙与虎纹轮廓。",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "file_2x": "sabertooth_fur_rug.png",
+      "file_1x": "1x/sabertooth_fur_rug.png",
+      "path_2x": "custom_assets/core_ext/sabertooth_loot/sabertooth_fur_rug.png",
+      "path_1x": "custom_assets/core_ext/sabertooth_loot/1x/sabertooth_fur_rug.png"
+    },
+    {
+      "object_id": 100043,
+      "sprite_ref": "core_ext:sabertooth_fang_crown",
+      "name_zh": "剑齿虎獠牙王冠",
+      "name_en": "Sabertooth Fang Crown",
+      "description_zh": "兽皮与古铜铆钉基底镶嵌弯曲象牙白獠牙的部族狩猎王冠。",
+      "size_2x": {
+        "width": 128,
+        "height": 128
+      },
+      "size_1x": {
+        "width": 64,
+        "height": 64
+      },
+      "file_2x": "sabertooth_fang_crown.png",
+      "file_1x": "1x/sabertooth_fang_crown.png",
+      "path_2x": "custom_assets/core_ext/sabertooth_loot/sabertooth_fang_crown.png",
+      "path_1x": "custom_assets/core_ext/sabertooth_loot/1x/sabertooth_fang_crown.png"
+    },
+    {
+      "object_id": 100044,
+      "sprite_ref": "core_ext:sabertooth_carcass",
+      "name_zh": "剑齿虎尸体",
+      "name_en": "Sabertooth Carcass",
+      "description_zh": "刚猎杀侧卧倒地的剑齿虎完整尸体，朝右，待剥皮。",
+      "size_2x": {
+        "width": 256,
+        "height": 256
+      },
+      "size_1x": {
+        "width": 128,
+        "height": 128
+      },
+      "file_2x": "sabertooth_carcass.png",
+      "file_1x": "1x/sabertooth_carcass.png",
+      "path_2x": "custom_assets/core_ext/sabertooth_loot/sabertooth_carcass.png",
+      "path_1x": "custom_assets/core_ext/sabertooth_loot/1x/sabertooth_carcass.png"
+    },
+    {
+      "object_id": 100045,
+      "sprite_ref": "core_ext:sabertooth_carcass_skinned",
+      "name_zh": "剥皮剑齿虎尸体",
+      "name_en": "Skinned Sabertooth Carcass",
+      "description_zh": "已剥皮的剑齿虎尸体，与完整尸体同位对齐，待割肉。",
+      "size_2x": {
+        "width": 256,
+        "height": 256
+      },
+      "size_1x": {
+        "width": 128,
+        "height": 128
+      },
+      "file_2x": "sabertooth_carcass_skinned.png",
+      "file_1x": "1x/sabertooth_carcass_skinned.png",
+      "path_2x": "custom_assets/core_ext/sabertooth_loot/sabertooth_carcass_skinned.png",
+      "path_1x": "custom_assets/core_ext/sabertooth_loot/1x/sabertooth_carcass_skinned.png"
+    },
+    {
+      "object_id": 100046,
+      "sprite_ref": "core_ext:sabertooth_skeleton",
+      "name_zh": "剑齿虎骸骨",
+      "name_en": "Sabertooth Skeleton",
+      "description_zh": "象牙白剑齿虎骨架与招牌弯獠牙头骨，与尸体同位对齐，待取獠牙或自然腐败。",
+      "size_2x": {
+        "width": 256,
+        "height": 256
+      },
+      "size_1x": {
+        "width": 128,
+        "height": 128
+      },
+      "file_2x": "sabertooth_skeleton.png",
+      "file_1x": "1x/sabertooth_skeleton.png",
+      "path_2x": "custom_assets/core_ext/sabertooth_loot/sabertooth_skeleton.png",
+      "path_1x": "custom_assets/core_ext/sabertooth_loot/1x/sabertooth_skeleton.png"
+    },
+    {
+      "object_id": 100047,
+      "sprite_ref": "core_ext:sabertooth_carcass_arrow",
+      "name_zh": "插箭剑齿虎尸体",
+      "name_en": "Arrowed Sabertooth Carcass",
+      "description_zh": "基于剑齿虎尸体原图同位叠加 4 支猎箭与少量血迹，拔箭切换零抖动。",
+      "size_2x": {
+        "width": 256,
+        "height": 256
+      },
+      "size_1x": {
+        "width": 128,
+        "height": 128
+      },
+      "file_2x": "sabertooth_carcass_arrow.png",
+      "file_1x": "1x/sabertooth_carcass_arrow.png",
+      "path_2x": "custom_assets/core_ext/sabertooth_loot/sabertooth_carcass_arrow.png",
+      "path_1x": "custom_assets/core_ext/sabertooth_loot/1x/sabertooth_carcass_arrow.png"
     }
   ]
 }

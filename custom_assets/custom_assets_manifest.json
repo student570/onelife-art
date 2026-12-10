@@ -1,6 +1,6 @@
 {
   "synced_onelife_next_commit": "5d568a27083c255f24901debc9c4f9a2ada0f34d",
-  "total_assets": 379,
+  "total_assets": 406,
   "assets": [
     {
       "key": "core_ext:clan_stele_base",
@@ -1031,11 +1031,11 @@
       "file_1x": "core_ext/canine_variants/1x/airedale_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 30584,
-      "sha256": "0cc06e485d71a301ff6f4366376cd059af4ea874da41f2886e709f195412d03d",
+      "size_bytes": 21909,
+      "sha256": "ad565fc4942e57db1f86128e99cf50ea0cd959d6e6565c7f75de8d7397598da5",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "c8b6311a6c529cf7dd465b34a11bcc4e2db271916178262f14b3fb7a4e05723c"
+      "sha256_1x": "bd34e0ad729cc8906546742cdaea571ab6ba7438e44f30278e462d0a39f71113"
     },
     {
       "key": "airedale_dying",
@@ -1121,11 +1121,11 @@
       "file_1x": "core_ext/canine_variants/1x/airedale_puppy_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 18958,
-      "sha256": "f491dcec4ad562d98f5d200cb66f2417ee903d563e83283eba4b2d754741b844",
+      "size_bytes": 14858,
+      "sha256": "fe3db3a086a0ec9dfb5a22e8edaea258b114a6112aec9c6d45a8dbeb1c114d49",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "56fc002f086065b495a0de7b1972fa77dab1c5a39e10554b36a4270c00c60fea"
+      "sha256_1x": "0f402de38a58bddc0506ced1462f6fc9b21cf2b6744c84f45890de07f1f243c1"
     },
     {
       "key": "airedale_puppy_hungry",
@@ -1181,11 +1181,11 @@
       "file_1x": "core_ext/canine_variants/1x/beagle_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 31605,
-      "sha256": "82df53a07f7dbf1d9c751e5678d15beb08fee44f5d09dcc063b94f7f65d109ab",
+      "size_bytes": 19669,
+      "sha256": "986fb3166b842e5598833e9041361b3f22646cd1783249c92b74bb122b41708a",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "c5ed84679a24f33bb6509d566d3abedd985baea27565f75c33f99cd177bcb5cd"
+      "sha256_1x": "3978bf38c1cc715efc0e822f86d2f6253215b2b9d41516c8b472681255f2a5ff"
     },
     {
       "key": "beagle_dying",
@@ -1271,11 +1271,11 @@
       "file_1x": "core_ext/canine_variants/1x/beagle_puppy_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 18507,
-      "sha256": "6d69840cdf9c6a4878b381a08bdf807c83e2b5b206874bc7b1d015ae91f3cf79",
+      "size_bytes": 9661,
+      "sha256": "89a866241b8a0f5145a4dc2ee2a1f6b845565e4253a9324471a0d7353a1b7a4b",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "187f39cb9dd303772eda172725fbf014d89d9aecefdeac77b1dbb77a6f1c5aff"
+      "sha256_1x": "164d21a129baaa76ef8dc9b6dfddb4ccc8bc23efe6316ec2d614f1f04d093634"
     },
     {
       "key": "beagle_puppy_hungry",
@@ -1331,11 +1331,11 @@
       "file_1x": "core_ext/canine_variants/1x/chihuahua_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 22008,
-      "sha256": "2fe0e3af9505bdcf7bb911925d07e41874a7f74016fd0faa9387ef705748d35d",
+      "size_bytes": 10148,
+      "sha256": "fe5704a94d9912de954b0a894cadfbf6b84d440ba94f6a3e670ddf4d7f909f24",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "da3985cfb191c7a4124b23c922b2b77750e3989260cef7993cc1e92d9aa632fd"
+      "sha256_1x": "4d450436cef6791b6e2774b5b33e36a784393fb07b865f702b7e977c5054d601"
     },
     {
       "key": "chihuahua_dying",
@@ -1421,11 +1421,11 @@
       "file_1x": "core_ext/canine_variants/1x/chihuahua_puppy_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 17716,
-      "sha256": "3caa78ea02d9f155d239b3a68781e67a27336e7ed4b87a665bfcd7a258625139",
+      "size_bytes": 6170,
+      "sha256": "e65abbf8956ec468cb8b8475406c4597447f5f1e71b2d066d5bc200c92f40d3d",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "b7ef0450f6b9cdb8616662a5942e00b13db2188c26e3e79f8f4c935962b60333"
+      "sha256_1x": "c6736ef87984909468c3df9388ded7898dbdc50c16dbf0ac95174372e4af1763"
     },
     {
       "key": "chihuahua_puppy_hungry",
@@ -1481,11 +1481,11 @@
       "file_1x": "core_ext/canine_variants/1x/collie_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 31260,
-      "sha256": "3a8693d4737b788f4806c4e159b0186daeb2ba208d5cb22b97ce3820110341ed",
+      "size_bytes": 36694,
+      "sha256": "8e04bb4f5427dcf68cd35969f298d38a4426e987b19ed835083eb9e27a7f58bf",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "d826b0f29999e166ce7fb9d3037c05e788738234fdd3fad01802625166b059b9"
+      "sha256_1x": "62cba613dc3dec794e4990dbf3b21cc468c2cc1f1d343d37c2a9aed35856af25"
     },
     {
       "key": "collie_dying",
@@ -1571,11 +1571,11 @@
       "file_1x": "core_ext/canine_variants/1x/collie_puppy_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 17652,
-      "sha256": "56bdce7285a72487e8e4ab4fcc6535ca2764d7f785ebd7ee99b9d857eff457a0",
+      "size_bytes": 14229,
+      "sha256": "1409f5ff5620ef86f0ea599f237378692f81c7d65aedbd484976da0606554c7b",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "2c484b757d560d689ede0073b544fe0cb53549e696744269c14361c0ee7fda15"
+      "sha256_1x": "9fbe66ee9f1224463c6a3df2525af059776b5f92363080ec588c8749db8d0af2"
     },
     {
       "key": "collie_puppy_hungry",
@@ -1631,11 +1631,11 @@
       "file_1x": "core_ext/canine_variants/1x/dachshund_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 17629,
-      "sha256": "09543c1cf5d2c8dce685e7fc493a6536c4699eb9de7d9ba82437c81e49a50ed3",
+      "size_bytes": 13886,
+      "sha256": "15791d82cd3e6872ad2f08dcb165d9ffcd6a5cf3bcacf1fbda4b923652174b9f",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "ee832c6c15a6bd8d2839568be99a6e078f724174f5b7bd16a4297261ff5f672d"
+      "sha256_1x": "c34a6b4dfd680fd691e4b4861c14214fcf631467896c96a2d3dadb324e60452d"
     },
     {
       "key": "dachshund_dying",
@@ -1721,11 +1721,11 @@
       "file_1x": "core_ext/canine_variants/1x/dachshund_puppy_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 15683,
-      "sha256": "4981f4250831f073f1faea22ca9929ab397dd582c1de66a009456735bd12e8fb",
+      "size_bytes": 7778,
+      "sha256": "65d35c7b80c3db293ade90c94cc1136d5aa1700a064a3401464e4f9d26eadad5",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "0a8ec912d67647f77e63a7ee411b882354fcca33c41633527213f1f12f3ca387"
+      "sha256_1x": "fec4cd664b542edd0fa50e66a612600f7725b8074ccc389f095f0bc090c85f13"
     },
     {
       "key": "dachshund_puppy_hungry",
@@ -1781,11 +1781,11 @@
       "file_1x": "core_ext/canine_variants/1x/german_shepherd_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 29063,
-      "sha256": "f8ff3bee10c08ebc6774ca22a62138963f5d21406951f8e52518952d69c6d2b6",
+      "size_bytes": 28689,
+      "sha256": "ee9948bb0c87c9936c27dd8d556ad6ef3e0fb5fe2fcf1b58179f125888f11894",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "284419e10ca2e6e5eee785ed55555e1d0d43465335d99b16405ec63d512700e8"
+      "sha256_1x": "d1c69787d7e439fce2eb4a67593eab307828821cd61fe5be0581b1473966afbe"
     },
     {
       "key": "german_shepherd_dying",
@@ -1871,11 +1871,11 @@
       "file_1x": "core_ext/canine_variants/1x/german_shepherd_puppy_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 17521,
-      "sha256": "26539fd70d219325b4c750a12b0c5e5f212937449bea53931aa4995857b14068",
+      "size_bytes": 11679,
+      "sha256": "4dbcab0a029e2dfb8326942b1791ba27adaf992f487e5a0da5875af1ce401516",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "1ae91857254f54c7ffcc595a56004112a3836a4751ddd4f3876cf149930832cc"
+      "sha256_1x": "e7db15308b3319fdadbfb63292b42abf7eb294e080205a9a172ab2d6b53d819f"
     },
     {
       "key": "german_shepherd_puppy_hungry",
@@ -1931,11 +1931,11 @@
       "file_1x": "core_ext/canine_variants/1x/pit_bull_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 31954,
-      "sha256": "20a9fceadb0d1ea2fc0caa866758e30a3b0f2151b5b7eaf949f4f4c63c7509ba",
+      "size_bytes": 21270,
+      "sha256": "158ad6fc195913be17033871eeaa7e0d4d49c0856789fea5e718a1db7bb38d4e",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "80fb0d88858131c426643415e53d72805e812802a7e58bb1969b715e64fec043"
+      "sha256_1x": "d77dc80c0713eddf4f9570f4e55852ae578e87c0f166ee4ffdb83a28fc6d7531"
     },
     {
       "key": "pit_bull_dying",
@@ -2021,11 +2021,11 @@
       "file_1x": "core_ext/canine_variants/1x/pit_bull_puppy_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 18896,
-      "sha256": "44c8ec1a816c72af02818131907758c44cd02da0459fc070a774a2152c552fa6",
+      "size_bytes": 9138,
+      "sha256": "78b9395b2125850db3f00adce227bb129670514a528e355ac63d7b005da1eb7d",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "2994b1305b789565fe44f07d12ab5c719d47774bbad8663b8786405228a916e7"
+      "sha256_1x": "c39abba11260d87ffbbf59838642f9745642d24c83321767a1cd0edc655e9213"
     },
     {
       "key": "pit_bull_puppy_hungry",
@@ -2081,11 +2081,11 @@
       "file_1x": "core_ext/canine_variants/1x/poodle_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 32651,
-      "sha256": "7b6d7384d87ab1a877ab91885501f2345ae3292e7c8e3906acc52225b5be9cd0",
+      "size_bytes": 22072,
+      "sha256": "198fe16387e8c6993773c7585d5307d30ac36a7606eef93f034dbd7e19190cbd",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "7670abc070df4a36acda0d3352c3a42d933acffa58b7c53ff9c0928963c4d46f"
+      "sha256_1x": "ba308d98ff3294612caf80f0bc25068e5feae08f3a644d21eb6e867bb55f1b3b"
     },
     {
       "key": "poodle_dying",
@@ -2171,11 +2171,11 @@
       "file_1x": "core_ext/canine_variants/1x/poodle_puppy_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 20228,
-      "sha256": "2576aabba4f8496ec617297091409aa02b315545619dbfa4a647a5a5789ddb26",
+      "size_bytes": 10232,
+      "sha256": "de09a28685322b46bb2cd7cfcad0090a78271196689d35945a94c5eba932408e",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "d92433d0092594bfffd9af09768b6fcde1a48a7154b4f9cf594c139c3f1e1fc4"
+      "sha256_1x": "13653c3569eb10b2ec1878b4b7b0ba53e04c5d30cd58c7abad074da43a95e754"
     },
     {
       "key": "poodle_puppy_hungry",
@@ -2231,11 +2231,11 @@
       "file_1x": "core_ext/canine_variants/1x/schnauzer_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 32473,
-      "sha256": "8dff5699d53758ff9b927deafdca51afa93cae46bce8ad06405fe26165dc2ba3",
+      "size_bytes": 17587,
+      "sha256": "ff66bb70870e5e8c57f1b153e1bedd1a957cfe72c75b50c42572e3c1787284e6",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "53dd87b2471f711a8c15416e4984622cb234cf27f773a8c1e164152ee25e8900"
+      "sha256_1x": "d01560d66fdca4ec3a55a7baae9a25db89866324e1e5c068e4133ea03202e0c6"
     },
     {
       "key": "schnauzer_dying",
@@ -2321,11 +2321,11 @@
       "file_1x": "core_ext/canine_variants/1x/schnauzer_puppy_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 19468,
-      "sha256": "74c7e83aa1d049622e47a446d606ac5b48d9b7c4d0467ad6eaf67f23ac19311b",
+      "size_bytes": 10747,
+      "sha256": "e71aa42718102ebd46effe5e90778a99695b91a55f0bf627e02c73dab8fd0c81",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "ab4746aec117b8ea62f7416f7a8eb238e26aa979b02d499edd4ef9b9b4855d6f"
+      "sha256_1x": "43efd82836625b731143260fa3ebea07e67b4de665aab23b111ca3416c71f494"
     },
     {
       "key": "schnauzer_puppy_hungry",
@@ -2396,11 +2396,11 @@
       "file_1x": "core_ext/canine_variants/1x/semi_tame_wolf_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 35800,
-      "sha256": "0c944f02ff958072df311a960c72697289a12d61d5068e20a12cc569f1b1272a",
+      "size_bytes": 31538,
+      "sha256": "ef5b5cd1bf885c100d15a28affcbe75e0c541180df1967771382fcfa9573c867",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "08be2341b390ac86c1b9d765dda337e0721740c1d91b6c24ed7312db421a3029"
+      "sha256_1x": "72604d37d3f2124ca66fa29a97ad82adf9f77b457c99a396994c2609085ea516"
     },
     {
       "key": "semi_tame_wolf_dying",
@@ -2501,11 +2501,11 @@
       "file_1x": "core_ext/canine_variants/1x/wolf_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 37085,
-      "sha256": "03eeb9e6f7ed3a7399a03ebd3e40b329a9aa97a87c0945bab86db0422bab3c9c",
+      "size_bytes": 31094,
+      "sha256": "af63899ecbe9980c1ae8620929477e2d2fb971d1fe99867ddf56982925cb0951",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "ddd6bf1a20ee9ea507f679ea1a12a3db1615aacc8bc45c25e239b9b9a0af5e4c"
+      "sha256_1x": "c9af94664f37e45ef556ece0f66fb8fe6f573cdb456caeea08b51d9646875c17"
     },
     {
       "key": "wolf_dead_arrow",
@@ -2516,11 +2516,11 @@
       "file_1x": "core_ext/canine_variants/1x/wolf_dead_arrow.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 39226,
-      "sha256": "8e9de966509480f82c565200b7495d9be777b06723df8478bc017b64cece6d54",
+      "size_bytes": 34716,
+      "sha256": "3c4a37434c28a09059dff1e2696369fee2240be22444fed49cd395f4534edd7e",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "92fccad7a49551dff8be95e84638a14619dc6b7f24944a91308076cb0f42ff3d"
+      "sha256_1x": "f8e986efc445a9f0cb5e5f25054df29c543039d3b93a08a51804c57aedf5c46c"
     },
     {
       "key": "wolf_dying_shot",
@@ -2546,11 +2546,11 @@
       "file_1x": "core_ext/canine_variants/1x/wolf_puppy_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 21013,
-      "sha256": "6d58335baede00679033411ab8c5f5f0212e18c908055865e5f9549d93db51b3",
+      "size_bytes": 13379,
+      "sha256": "13c4b58f8cd612dcab3530c6b1da900d2829420db6e3ed22d045d4df5c2a7921",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "8b8b2f394719c3d99d3f62f032508fe77e71024ec77230c169400793f114ea1d"
+      "sha256_1x": "b7498dc5e3f91bc9d08f113aadfcc4f03dc2816ddafa4ce26f1c7ba2522d392a"
     },
     {
       "key": "wolf_puppy_hungry",
@@ -4189,11 +4189,11 @@
       "file_1x": "core_ext/livestock_variants/1x/bison_calf_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 17165,
-      "sha256": "3bb3139d91704de719f70d17b68befbb6cf9cc3a98050cebfdcc32e44e2c4e5a",
+      "size_bytes": 13977,
+      "sha256": "62b0cc4a37a1359e0dab4e8e8f97482cd3bd601e9c26bcabf87b565ccb334564",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "5c7c077837cdc70238b028c375dc0543ce36256f56f1589935d8c55e6d59baa4"
+      "sha256_1x": "4392d370fbbf3c5d23dad782d0eae074146c8811d4d8fafaffa734e4f5d6c71a"
     },
     {
       "key": "bison_calf_hungry",
@@ -4234,11 +4234,11 @@
       "file_1x": "core_ext/livestock_variants/1x/bison_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 41172,
-      "sha256": "a96a295ab7216b997f0f54048c03e63f3d1ca8e68ba6b916d35fd83716fce3b0",
+      "size_bytes": 30764,
+      "sha256": "62e0eabc454459ceb0e2008316b764f64c417fb676af7f524d9024dc6c912687",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "5fa5f0c17804aa74c1d02088c3d3bd2d0681ff329b77b9b79d5104afe2ebee50"
+      "sha256_1x": "9979f4e59b92c2612380ca00fe215155aed8d02e8f82c25b7b14c1a988d21600"
     },
     {
       "key": "boar_dead",
@@ -4249,11 +4249,11 @@
       "file_1x": "core_ext/livestock_variants/1x/boar_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 45074,
-      "sha256": "272ab033b0ff5b885e961cea36510b45d807df57b0bc55176959e423e7f5221f",
+      "size_bytes": 34648,
+      "sha256": "7ba5c54681f669f4b4455c2c9ba21a7cc5daa5ea9daf07d4b27539ed5775b40f",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "c4342807aed789818e19c59fa7217641e78350e3389bdc9b78f239c8658613fb"
+      "sha256_1x": "39e28b580079fbcaeeeaa62f171e1945894c0f70289b3bd471c66f8adaaa84cf"
     },
     {
       "key": "domestic_calf_dead",
@@ -4264,11 +4264,11 @@
       "file_1x": "core_ext/livestock_variants/1x/domestic_calf_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 18139,
-      "sha256": "23daba3ab3ac045995e22e44f47b59b5872cfc4890f1a601d3328b6bb47455af",
+      "size_bytes": 19799,
+      "sha256": "5eeb22ec4e595e0fdb976e708beda57ece5f43b2b980edcb4ab21f184e9b3508",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "177211ef866187170fc95be43aeb51d9b97451147d03d700e31dc62b7e3411a9"
+      "sha256_1x": "e8e328990ac151fbd9bf3cfdf8d66769227f19723336bdb9bee44e9d10190f29"
     },
     {
       "key": "domestic_calf_hungry",
@@ -4309,11 +4309,11 @@
       "file_1x": "core_ext/livestock_variants/1x/domestic_cow_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 38006,
-      "sha256": "4a5ff6f94d29ae1e67add33b7bfb107d8b1ee00ec84b1dd911a14480d39fb7ac",
+      "size_bytes": 39653,
+      "sha256": "fd9f51568463e960d82b2f1552aa58b4082d0f73af3e8ac103fd2dc3d877d8dd",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "45814337efc4b73ce68f50fe830eed872128a18ecad9094cd0ecd6fe9bb5e24c"
+      "sha256_1x": "9ad38ac2a62efc42abf7023d86659021f8c8b0d8c925531cfe7c4f51243a83df"
     },
     {
       "key": "domestic_lamb_dead",
@@ -4324,11 +4324,11 @@
       "file_1x": "core_ext/livestock_variants/1x/domestic_lamb_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 18550,
-      "sha256": "139ca4638d5246d23797a9af9b4e40b59c5a0734ba579bd7176686eb08321144",
+      "size_bytes": 13835,
+      "sha256": "79b4d5abd415387c906a66e7effbe548a63fec8cc4afbd7ffc2113e4e651af2b",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "f7387db7d35c2ebe7f1b49953003bf48742018f443c613bea6b6b3554330126d"
+      "sha256_1x": "8034b91ef7a27c353edf4cfab6c87065980d7daf4742113cc4407e92e2db8b5b"
     },
     {
       "key": "domestic_lamb_hungry",
@@ -4369,11 +4369,11 @@
       "file_1x": "core_ext/livestock_variants/1x/domestic_pig_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 31851,
-      "sha256": "f54d6ca884bf4834471d99343d0b483e653d18e87ee0909e981b6e906ef04592",
+      "size_bytes": 28151,
+      "sha256": "0fd1a01c48169c29ecc6fa174d507b89e63643baebd1d2b854d23dbf49340d7e",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "7b86a3de7df0eeb63504dc3dab84492ce3775292d575583d8eaece4acde81416"
+      "sha256_1x": "dc7e88aa1c2a18ceb8bc121cd3b6d39fc4d657dfe9690024ead00dccea445291"
     },
     {
       "key": "domestic_pig_just_fed",
@@ -4399,11 +4399,11 @@
       "file_1x": "core_ext/livestock_variants/1x/domestic_piglet_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 19014,
-      "sha256": "8f0bfd69152967c62383d8f5cd330b09b9429549ffe840c27e69800b20f158cd",
+      "size_bytes": 12013,
+      "sha256": "0e2e9db821bbae548adf1da883c1a3e8d29d0254ec1cbe36c415ca6c9c60638e",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "6ea06a8dfdb9fb156d4fd9fbd223fa0dd8575b809f425f933c50f7738525b44b"
+      "sha256_1x": "b373f771f1f4e00ccfecb02b30141e731e38e4f52a6a81fd975208ed8c923ace"
     },
     {
       "key": "domestic_piglet_hungry",
@@ -4459,11 +4459,11 @@
       "file_1x": "core_ext/livestock_variants/1x/domestic_sheep_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 36789,
-      "sha256": "7e4d38d528da97e74edffe9d85467b4246ab025cc9792a815a887e53a959a8ad",
+      "size_bytes": 34169,
+      "sha256": "b07c9a8f4e2e25cf54b4e494b9a8a5f591ea53e659ec6c4c0da29e9f84889679",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "1b46fe28186736f01264969bc58f160f9a5acd531b6df6fb4c4f80beb24824f5"
+      "sha256_1x": "a9a63a16a7f674f391a6d2c2ab2c976e1459498f5c4ce76f0ee0351148f831ff"
     },
     {
       "key": "domestic_sheep_shorn_dead",
@@ -4474,11 +4474,11 @@
       "file_1x": "core_ext/livestock_variants/1x/domestic_sheep_shorn_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 29698,
-      "sha256": "545efce9788617b5a7d5218619c3d2a7d76e23b5a7d73a28d5761c9a3f77930c",
+      "size_bytes": 30310,
+      "sha256": "2591d97b1f3bb3c8e73393ed6ef02cf58ca2d4fe208b5fed595ea41a1cef18ed",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "4fe9f58302c70fa01d59dc74904b252092154c8a04ac679ee2fc19645ba91153"
+      "sha256_1x": "80b4fcd9e9088da8be3dfef8aa9c1fb2be672c0d1a6dd2c1982ff6b14573103e"
     },
     {
       "key": "mouflon_dead",
@@ -4489,11 +4489,11 @@
       "file_1x": "core_ext/livestock_variants/1x/mouflon_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 36941,
-      "sha256": "72bb18fe28c5b3fca86cbafdc6308b1b212b748f1aa9540e894ca3e7415d3f89",
+      "size_bytes": 26443,
+      "sha256": "880f10e286ddcb225cbc0708fa5a83d77cac0c2f535b48170a90ae656f9d04c0",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "8722b787c39b859e825b61290564983bf438a1ff99f8072b5db111b914813b9d"
+      "sha256_1x": "288789993a6368de9f4dd731efb3eb3b3578fc7f3a9075fe90b0b52e35e8a9b9"
     },
     {
       "key": "mouflon_lamb_dead",
@@ -4504,11 +4504,11 @@
       "file_1x": "core_ext/livestock_variants/1x/mouflon_lamb_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 16743,
-      "sha256": "ecbb1a716651aea32b1f5b972cd0d357c1c61c63e47939b2b7faca2ba4ad8872",
+      "size_bytes": 9640,
+      "sha256": "171224904b42c3f2cc6d2f7d64a202861bcfd07e15d69d14145020420d5d6136",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "558280b944b064e5933a510562ab89b79cb256bf551e8f15806e5d15e870bb72"
+      "sha256_1x": "8ba7d3f013d821a888e8048860ec1ad087aad5fb7249494a7afb9dbc7065762b"
     },
     {
       "key": "mouflon_lamb_hungry",
@@ -4549,11 +4549,11 @@
       "file_1x": "core_ext/livestock_variants/1x/wild_piglet_dead.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 20129,
-      "sha256": "27879fdcc4a13abf672d831a7f1356e602058ca39981b92747a7ac9920f36adb",
+      "size_bytes": 14913,
+      "sha256": "da63798c393e0b86512174207ece0da2c9eb6f816d563710e62d6b8c504084ef",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "24b1991719ac41702a36f62bfb6c30e9e4163b667d520fb89df8b4dbb47f97a8"
+      "sha256_1x": "7fe049a11cddbb4ee3fb90d21013cff0875515a7b188399542b578b4931f2c1a"
     },
     {
       "key": "wild_piglet_hungry",
@@ -6522,6 +6522,441 @@
       "width_1x": 32,
       "height_1x": 32,
       "sha256_1x": "363a027ba47aac94204cf6f4d621121f9f411487ba032b3699e62e53dd112b1c"
+    },
+    {
+      "key": "core_ext:sabertooth_fur_coat",
+      "sprite_ref": "core_ext:sabertooth_fur_coat",
+      "id": 100040,
+      "name": "剑齿虎皮大衣",
+      "category": "items",
+      "path": "core_ext/sabertooth_loot/sabertooth_fur_coat.png",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_fur_coat.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_fur_coat.png",
+      "width": 128,
+      "height": 128,
+      "size_bytes": 22627,
+      "sha256": "4dad3e9548334b6198adb1fb96e84b02f50479c14533a423afc0ca79bcd6d434",
+      "width_1x": 64,
+      "height_1x": 64,
+      "sha256_1x": "6040dbcb1c70df23ca3e74a2f46fa90015092c219b5130c4dc996dd2288816f2"
+    },
+    {
+      "key": "core_ext:sabertooth_fur_hat",
+      "sprite_ref": "core_ext:sabertooth_fur_hat",
+      "id": 100041,
+      "name": "剑齿虎毛皮帽",
+      "category": "items",
+      "path": "core_ext/sabertooth_loot/sabertooth_fur_hat.png",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_fur_hat.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_fur_hat.png",
+      "width": 128,
+      "height": 128,
+      "size_bytes": 24206,
+      "sha256": "d15f87a19ee01fd539e327d9ac7fe72591b0f40d34dfafc71dc2c5c1939f42d5",
+      "width_1x": 64,
+      "height_1x": 64,
+      "sha256_1x": "ba5cb1c219de4344d64b9432597335cdd4932f065409972d0f54250112bf25da"
+    },
+    {
+      "key": "core_ext:sabertooth_fur_rug",
+      "sprite_ref": "core_ext:sabertooth_fur_rug",
+      "id": 100042,
+      "name": "剑齿虎皮地毯",
+      "category": "items",
+      "path": "core_ext/sabertooth_loot/sabertooth_fur_rug.png",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_fur_rug.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_fur_rug.png",
+      "width": 128,
+      "height": 128,
+      "size_bytes": 15272,
+      "sha256": "e37c13473f90b8b76d4167a4ff3365b98d8e785991b063759d1a56009c6ca06d",
+      "width_1x": 64,
+      "height_1x": 64,
+      "sha256_1x": "657403d07f50afb4af0dd8ebe00483bb05ca2147997eaf0dcf40b50cc944e8db"
+    },
+    {
+      "key": "core_ext:sabertooth_fang_crown",
+      "sprite_ref": "core_ext:sabertooth_fang_crown",
+      "id": 100043,
+      "name": "剑齿虎獠牙王冠",
+      "category": "items",
+      "path": "core_ext/sabertooth_loot/sabertooth_fang_crown.png",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_fang_crown.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_fang_crown.png",
+      "width": 128,
+      "height": 128,
+      "size_bytes": 16642,
+      "sha256": "1f009f8677e215f27f2e07540da4e1ae738e706cbae4eefcb79fc712660e74c2",
+      "width_1x": 64,
+      "height_1x": 64,
+      "sha256_1x": "fba2363f52941f04de70681504258d4a3049044a9455856c10c91d2bfcdc9abb"
+    },
+    {
+      "key": "core_ext:sabertooth_carcass",
+      "sprite_ref": "core_ext:sabertooth_carcass",
+      "id": 100044,
+      "name": "剑齿虎尸体",
+      "category": "items",
+      "path": "core_ext/sabertooth_loot/sabertooth_carcass.png",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_carcass.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_carcass.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 41180,
+      "sha256": "4de65da4e4cc08b90220f41025ad8e81315728781f740247f7adfdb1afaae2cb",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "bc5e449c629152168454123546eb236957e5ea69a5272af28a47784ca9589530"
+    },
+    {
+      "key": "core_ext:sabertooth_carcass_skinned",
+      "sprite_ref": "core_ext:sabertooth_carcass_skinned",
+      "id": 100045,
+      "name": "剥皮剑齿虎尸体",
+      "category": "items",
+      "path": "core_ext/sabertooth_loot/sabertooth_carcass_skinned.png",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_carcass_skinned.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_carcass_skinned.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 38166,
+      "sha256": "e449d23eb33e5d82b218448c6b2a572d2197e88f08b29987aaad94621b847e66",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "995a29b763a6dbe349e7cd0d2e04e12e75da61d23a73bbb919d3505742e1dfd5"
+    },
+    {
+      "key": "core_ext:sabertooth_skeleton",
+      "sprite_ref": "core_ext:sabertooth_skeleton",
+      "id": 100046,
+      "name": "剑齿虎骸骨",
+      "category": "items",
+      "path": "core_ext/sabertooth_loot/sabertooth_skeleton.png",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_skeleton.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_skeleton.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 36821,
+      "sha256": "87172d42b037c875c84d4fa9bddcf8b705777f6455249a9fa7952010607ea197",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "933b2c221692d680aef5e58d85110d74907547260f0bcfd4c56323373d75730f"
+    },
+    {
+      "key": "core_ext:great_stag_hide_coat",
+      "sprite_ref": "core_ext:great_stag_hide_coat",
+      "id": 100050,
+      "name": "大角鹿皮大衣",
+      "category": "items",
+      "path": "core_ext/great_stag_loot/great_stag_hide_coat.png",
+      "file_2x": "core_ext/great_stag_loot/great_stag_hide_coat.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_hide_coat.png",
+      "width": 128,
+      "height": 128,
+      "size_bytes": 20902,
+      "sha256": "7987f647d5dfa6c4ef24bc730b01c793048d90eeb22b6111d4fc79060248b7cf",
+      "width_1x": 64,
+      "height_1x": 64,
+      "sha256_1x": "067c0f9c4ac0842c26eccb45f6aacda118c8049ffd848a44afbdbec19e498d9f"
+    },
+    {
+      "key": "core_ext:great_stag_hide_rug",
+      "sprite_ref": "core_ext:great_stag_hide_rug",
+      "id": 100051,
+      "name": "大角鹿皮地毯",
+      "category": "items",
+      "path": "core_ext/great_stag_loot/great_stag_hide_rug.png",
+      "file_2x": "core_ext/great_stag_loot/great_stag_hide_rug.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_hide_rug.png",
+      "width": 128,
+      "height": 128,
+      "size_bytes": 20895,
+      "sha256": "485bec60ac74ccd9087f358e58b89d0bbdc52933fd7ee0b7c19806511ea130d8",
+      "width_1x": 64,
+      "height_1x": 64,
+      "sha256_1x": "f98d02af56fcb8584b01635f3e3f3cf9eee6a1676a4472431ee087a528a13dad"
+    },
+    {
+      "key": "core_ext:great_stag_antler_crown",
+      "sprite_ref": "core_ext:great_stag_antler_crown",
+      "id": 100052,
+      "name": "大角鹿茸王冠",
+      "category": "items",
+      "path": "core_ext/great_stag_loot/great_stag_antler_crown.png",
+      "file_2x": "core_ext/great_stag_loot/great_stag_antler_crown.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_antler_crown.png",
+      "width": 128,
+      "height": 128,
+      "size_bytes": 11701,
+      "sha256": "c0a90165a2e04c76d18458ba423115f171e9dbdad4c89e0d69a4e73c0ad2244a",
+      "width_1x": 64,
+      "height_1x": 64,
+      "sha256_1x": "e32b17244eee2933c78106832e9c0fb3e5a9479a1cf27c7ab81a4f05c576b368"
+    },
+    {
+      "key": "core_ext:great_stag_carcass",
+      "sprite_ref": "core_ext:great_stag_carcass",
+      "id": 100053,
+      "name": "大角鹿尸体",
+      "category": "items",
+      "path": "core_ext/great_stag_loot/great_stag_carcass.png",
+      "file_2x": "core_ext/great_stag_loot/great_stag_carcass.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_carcass.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 46318,
+      "sha256": "df9a4d294002383b50f76a5dcd7bd12199691c5c5ffd8002c610fc10788b4552",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "e60f42aa51c60d423ab145b834ef0cca93969f30dd9c8466ddfed2efa76cb63a"
+    },
+    {
+      "key": "core_ext:great_stag_carcass_skinned",
+      "sprite_ref": "core_ext:great_stag_carcass_skinned",
+      "id": 100054,
+      "name": "剥皮大角鹿尸体",
+      "category": "items",
+      "path": "core_ext/great_stag_loot/great_stag_carcass_skinned.png",
+      "file_2x": "core_ext/great_stag_loot/great_stag_carcass_skinned.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_carcass_skinned.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 49258,
+      "sha256": "2e77fe35275ad87d48f7f23ae09093ce616fe176a229ab0c007caedc31dcbfc1",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "39fb34c7e582fa533e04888adcf7b9aa533636dc7b25bc777ed0398a88bf7ad5"
+    },
+    {
+      "key": "core_ext:great_stag_skeleton",
+      "sprite_ref": "core_ext:great_stag_skeleton",
+      "id": 100055,
+      "name": "大角鹿骸骨",
+      "category": "items",
+      "path": "core_ext/great_stag_loot/great_stag_skeleton.png",
+      "file_2x": "core_ext/great_stag_loot/great_stag_skeleton.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_skeleton.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 48780,
+      "sha256": "a862d906e4bf9986fa9a8215b232784ce85ad82037b9a67f0beacf21bb09877a",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "eddbc76890fbdb2e8ae2fbe698a6dc9d0c6c801de4f9054bb5408fda82f09515"
+    },
+    {
+      "key": "core_ext:sabertooth_carcass_arrow",
+      "sprite_ref": "core_ext:sabertooth_carcass_arrow",
+      "id": 100047,
+      "name": "插箭剑齿虎尸体",
+      "category": "items",
+      "path": "core_ext/sabertooth_loot/sabertooth_carcass_arrow.png",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_carcass_arrow.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_carcass_arrow.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 45665,
+      "sha256": "2d471d4556c63005c24439f8fafe0f65f00bea61c2dd9ea963fe449108e26661",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "2066aee91e3490c6dba9eaa92fc23f8e661cb2a52fce31b24c02c1d25cb62b29"
+    },
+    {
+      "key": "core_ext:great_stag_carcass_arrow",
+      "sprite_ref": "core_ext:great_stag_carcass_arrow",
+      "id": 100056,
+      "name": "插箭大角鹿尸体",
+      "category": "items",
+      "path": "core_ext/great_stag_loot/great_stag_carcass_arrow.png",
+      "file_2x": "core_ext/great_stag_loot/great_stag_carcass_arrow.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_carcass_arrow.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 51654,
+      "sha256": "5ef7ba65cc303faf019ec2b2b462a17d876dc4c56b9bab40d399cfbca13a6952",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "f60c1b5a166d08a754266f1ad55ed97156d9f2168974a970dab00365056f41a8"
+    },
+    {
+      "key": "mouflon_dead_arrow",
+      "name": "mouflon_dead_arrow",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/mouflon_dead_arrow.png",
+      "file_2x": "core_ext/livestock_variants/mouflon_dead_arrow.png",
+      "file_1x": "core_ext/livestock_variants/1x/mouflon_dead_arrow.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 29252,
+      "sha256": "54158db7f33bdf8ecbe44332030e24164cdd1a93f62e7e576de14059efde373e",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "a5b9d1a140aea61350373590b9e35ce4f740a3f78b19d2e868daddfc88e2e0a6"
+    },
+    {
+      "key": "mouflon_with_lamb_dead_arrow",
+      "name": "mouflon_with_lamb_dead_arrow",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/mouflon_with_lamb_dead_arrow.png",
+      "file_2x": "core_ext/livestock_variants/mouflon_with_lamb_dead_arrow.png",
+      "file_1x": "core_ext/livestock_variants/1x/mouflon_with_lamb_dead_arrow.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 35473,
+      "sha256": "9bcb40c9ed04fb0f18192411781bc565a97272d7ea8c35a2bc8698d243357996",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "cfff0be706ad5181e6c9c5fa1f48ed35a6caf5425325ec618725e2944d9ea385"
+    },
+    {
+      "key": "mouflon_with_lamb_dead",
+      "name": "mouflon_with_lamb_dead",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/mouflon_with_lamb_dead.png",
+      "file_2x": "core_ext/livestock_variants/mouflon_with_lamb_dead.png",
+      "file_1x": "core_ext/livestock_variants/1x/mouflon_with_lamb_dead.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 32804,
+      "sha256": "1071d7e2161a82b56832ce9ed6637949f0e7422ce9207629d0cde63277a63951",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "11fd0f602b8eaa9101b885ace68545b8c58a9bcfbe76a737d0349ff711136697"
+    },
+    {
+      "key": "bison_dead_arrow1",
+      "name": "bison_dead_arrow1",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/bison_dead_arrow1.png",
+      "file_2x": "core_ext/livestock_variants/bison_dead_arrow1.png",
+      "file_1x": "core_ext/livestock_variants/1x/bison_dead_arrow1.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 33160,
+      "sha256": "c4a0a21206899a09b12a39fa364da02f763580c3a02d60bc402ad834ea4b0daa",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "bd42bce8e371fd56c61e808f6d7dad9ef680e439b6af7650ef7b77553a932579"
+    },
+    {
+      "key": "bison_dead_arrow2",
+      "name": "bison_dead_arrow2",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/bison_dead_arrow2.png",
+      "file_2x": "core_ext/livestock_variants/bison_dead_arrow2.png",
+      "file_1x": "core_ext/livestock_variants/1x/bison_dead_arrow2.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 36330,
+      "sha256": "3d6d88573c9e7310f25af5d095a532f8e7a98f2645de98a2cd8153c444002e78",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "f60d3dfe8889496d8985a50b64f02dfc482bbdbefae46eadf8c17c314dc6fe35"
+    },
+    {
+      "key": "bison_with_calf_dead",
+      "name": "bison_with_calf_dead",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/bison_with_calf_dead.png",
+      "file_2x": "core_ext/livestock_variants/bison_with_calf_dead.png",
+      "file_1x": "core_ext/livestock_variants/1x/bison_with_calf_dead.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 38704,
+      "sha256": "77e4921e750c807ddca284c379d5a83228437b28b5cbc6fa762c7ed07665feed",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "3be41f22bb2b09b34a42ffa50890b3c7a08b2ea229f5eea3191622486ac231ff"
+    },
+    {
+      "key": "bison_with_calf_dead_arrow1",
+      "name": "bison_with_calf_dead_arrow1",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/bison_with_calf_dead_arrow1.png",
+      "file_2x": "core_ext/livestock_variants/bison_with_calf_dead_arrow1.png",
+      "file_1x": "core_ext/livestock_variants/1x/bison_with_calf_dead_arrow1.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 40985,
+      "sha256": "9fbca11bf6cbebb13e625c26e1c8686edec58366e356affe8e2eaa7ce8fea3ca",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "ccf1087985f808001db020d0d055fdfb13d0739b61014470f258e09913539cb5"
+    },
+    {
+      "key": "bison_with_calf_dead_arrow2",
+      "name": "bison_with_calf_dead_arrow2",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/bison_with_calf_dead_arrow2.png",
+      "file_2x": "core_ext/livestock_variants/bison_with_calf_dead_arrow2.png",
+      "file_1x": "core_ext/livestock_variants/1x/bison_with_calf_dead_arrow2.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 44148,
+      "sha256": "60f48b3cb0e86ab06469aa35f89e2eb14d9cba33853d7b7542137f2102abe7ea",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "0712b18eda9c6c9b388e2dfe01c42915256775aa3fcfd3e2df5945eceb9a0328"
+    },
+    {
+      "key": "boar_dead_arrow",
+      "name": "boar_dead_arrow",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/boar_dead_arrow.png",
+      "file_2x": "core_ext/livestock_variants/boar_dead_arrow.png",
+      "file_1x": "core_ext/livestock_variants/1x/boar_dead_arrow.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 37672,
+      "sha256": "f879a0104c81775d3d48ecd587b277a833390eb5949afddb576bc896e73423e9",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "1fec05df88a63b2c3bea3e586d321e46803c49f4f5103672e13612b9dddb8b55"
+    },
+    {
+      "key": "boar_with_piglet_dead_arrow",
+      "name": "boar_with_piglet_dead_arrow",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/boar_with_piglet_dead_arrow.png",
+      "file_2x": "core_ext/livestock_variants/boar_with_piglet_dead_arrow.png",
+      "file_1x": "core_ext/livestock_variants/1x/boar_with_piglet_dead_arrow.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 40159,
+      "sha256": "16060c1993789b9fcf4933eabd2f15f9fa12ba122f814a14295a3426ab0488d3",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "4bcaac533f882a9b64f1b024e6c41b645e13bca650901eb0b21bd3af374483a1"
+    },
+    {
+      "key": "boar_with_piglet_dead",
+      "name": "boar_with_piglet_dead",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/boar_with_piglet_dead.png",
+      "file_2x": "core_ext/livestock_variants/boar_with_piglet_dead.png",
+      "file_1x": "core_ext/livestock_variants/1x/boar_with_piglet_dead.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 37160,
+      "sha256": "1a9470751baf432bd2adf47249a8e985af0cfbcc19045f3aaad7c59f5afe6b3a",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "71ab4c3de20293a1eca0ba71be3d1463c98568bc489ee5b54077ab7392a69adb"
+    },
+    {
+      "key": "domestic_sheep_shorn_dead_fleece",
+      "name": "domestic_sheep_shorn_dead_fleece",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/domestic_sheep_shorn_dead_fleece.png",
+      "file_2x": "core_ext/livestock_variants/domestic_sheep_shorn_dead_fleece.png",
+      "file_1x": "core_ext/livestock_variants/1x/domestic_sheep_shorn_dead_fleece.png",
+      "width": 256,
+      "height": 256,
+      "size_bytes": 36767,
+      "sha256": "8f44f4f94cb45115d2fa9c21a65d15dfadc6f5adcc185f08082458cdcb8ab1fd",
+      "width_1x": 128,
+      "height_1x": 128,
+      "sha256_1x": "08faf41c10d0d0c45e3302e8368c80b00dd01f58bc2d9fc2611e9126ef67a881"
     }
   ]
 }

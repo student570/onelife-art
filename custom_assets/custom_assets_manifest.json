@@ -1,6 +1,6 @@
 {
   "synced_onelife_next_commit": "5d568a27083c255f24901debc9c4f9a2ada0f34d",
-  "total_assets": 376,
+  "total_assets": 379,
   "assets": [
     {
       "key": "core_ext:clan_stele_base",
@@ -6477,6 +6477,51 @@
       "width_1x": 128,
       "height_1x": 128,
       "sha256_1x": "5e8367334da6fb0b1c957c6b31cccccb40e8e72c0ac565c423fa11728ece015e"
+    },
+    {
+      "key": "ui_common/cursor_arrow",
+      "name": "cursor_arrow",
+      "category": "ui_common",
+      "path": "ui_common/cursor_arrow.png",
+      "file_2x": "ui_common/cursor_arrow.png",
+      "file_1x": "ui_common/1x/cursor_arrow.png",
+      "width": 64,
+      "height": 64,
+      "size_bytes": 5770,
+      "sha256": "38ff4a0eaf8eeae7a8741c0726d9b7ba5cb127610a0dff5c922e3ec66bd5d8c2",
+      "width_1x": 32,
+      "height_1x": 32,
+      "sha256_1x": "664da514089916670e81b4c7bb109f967dbe97a5055dd8d09b36d9dd1462490f"
+    },
+    {
+      "key": "ui_common/cursor_hand",
+      "name": "cursor_hand",
+      "category": "ui_common",
+      "path": "ui_common/cursor_hand.png",
+      "file_2x": "ui_common/cursor_hand.png",
+      "file_1x": "ui_common/1x/cursor_hand.png",
+      "width": 64,
+      "height": 64,
+      "size_bytes": 6279,
+      "sha256": "96edc6d3c4dda0f83d21194438441b36f3395e0bd7ed3e08307642d486dead55",
+      "width_1x": 32,
+      "height_1x": 32,
+      "sha256_1x": "84cd672cdb38a72d158c270b26e6045fffa3bff012804704839dd276af59e035"
+    },
+    {
+      "key": "ui_common/cursor_ibeam",
+      "name": "cursor_ibeam",
+      "category": "ui_common",
+      "path": "ui_common/cursor_ibeam.png",
+      "file_2x": "ui_common/cursor_ibeam.png",
+      "file_1x": "ui_common/1x/cursor_ibeam.png",
+      "width": 64,
+      "height": 64,
+      "size_bytes": 2946,
+      "sha256": "a8690439f2a495b103e1e7acbfea501096230448c471e8427fd1e9d582173f23",
+      "width_1x": 32,
+      "height_1x": 32,
+      "sha256_1x": "363a027ba47aac94204cf6f4d621121f9f411487ba032b3699e62e53dd112b1c"
     }
   ]
 }

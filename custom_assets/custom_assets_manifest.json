@@ -6533,12 +6533,12 @@
       "file_2x": "core_ext/sabertooth_loot/sabertooth_fur_coat.png",
       "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_fur_coat.png",
       "width": 128,
-      "height": 256,
-      "size_bytes": 25791,
-      "sha256": "38bb1e5e295d7a99276c2af9d67c4fa4aec8ef3a8fe7ee2571fadf173d76c31b",
+      "height": 320,
+      "size_bytes": 25837,
+      "sha256": "066282fbdcbf39b838a20fcc4917abc6a89144b58816d5b296a54356825dcfad",
       "width_1x": 64,
-      "height_1x": 64,
-      "sha256_1x": "6040dbcb1c70df23ca3e74a2f46fa90015092c219b5130c4dc996dd2288816f2"
+      "height_1x": 160,
+      "sha256_1x": "1a517136416ac9e6089997306ac4ce8683e6854de815541fd4ed6695a28e9636"
     },
     {
       "key": "core_ext:sabertooth_fur_hat",
@@ -6549,13 +6549,13 @@
       "path": "core_ext/sabertooth_loot/sabertooth_fur_hat.png",
       "file_2x": "core_ext/sabertooth_loot/sabertooth_fur_hat.png",
       "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_fur_hat.png",
-      "width": 256,
-      "height": 128,
-      "size_bytes": 23293,
-      "sha256": "b7d9999a5ad827789f38e2c2eac1bef866ea68f5a6c3d45c49b0259a6a076ad6",
-      "width_1x": 64,
-      "height_1x": 64,
-      "sha256_1x": "ba5cb1c219de4344d64b9432597335cdd4932f065409972d0f54250112bf25da"
+      "width": 352,
+      "height": 352,
+      "size_bytes": 60533,
+      "sha256": "0a5fc181b6015af867eca61d2af33adb05e29541f9425c9d51b215a7324700f4",
+      "width_1x": 176,
+      "height_1x": 176,
+      "sha256_1x": "21e6a1f4f8b506e24e19bfd89aa00d3fbdfd64773c0139e2ef38df94de73c046"
     },
     {
       "key": "core_ext:sabertooth_fur_rug",
@@ -6583,13 +6583,13 @@
       "path": "core_ext/sabertooth_loot/sabertooth_fang_crown.png",
       "file_2x": "core_ext/sabertooth_loot/sabertooth_fang_crown.png",
       "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_fang_crown.png",
-      "width": 128,
-      "height": 128,
-      "size_bytes": 8398,
-      "sha256": "df586d856035ba4afc71ea339bad1e30295b7349c91b31c5e1468c04bea44b5d",
-      "width_1x": 64,
-      "height_1x": 64,
-      "sha256_1x": "fba2363f52941f04de70681504258d4a3049044a9455856c10c91d2bfcdc9abb"
+      "width": 320,
+      "height": 320,
+      "size_bytes": 28136,
+      "sha256": "33740405908ba9b93e13b90f6a9b05ba6ec4277aab3bf5e3f69e7938959c3430",
+      "width_1x": 160,
+      "height_1x": 160,
+      "sha256_1x": "cc4d4f3723413a2290bd5f4511b3343c9b11e51118e6e83e76090521df85b342"
     },
     {
       "key": "core_ext:sabertooth_carcass",
@@ -6652,12 +6652,12 @@
       "file_2x": "core_ext/great_stag_loot/great_stag_hide_coat.png",
       "file_1x": "core_ext/great_stag_loot/1x/great_stag_hide_coat.png",
       "width": 128,
-      "height": 256,
-      "size_bytes": 27380,
-      "sha256": "437390a5085e453a0bbb5c738f708cff1a6f23fdf2569499abff60a65c4d6ded",
+      "height": 320,
+      "size_bytes": 27277,
+      "sha256": "70c39b9deb09c0b7bced79f7c1e828d2a39050aecee06bd22efd095e4c779298",
       "width_1x": 64,
-      "height_1x": 64,
-      "sha256_1x": "067c0f9c4ac0842c26eccb45f6aacda118c8049ffd848a44afbdbec19e498d9f"
+      "height_1x": 160,
+      "sha256_1x": "728826ecddf039af6f869f11667385f7e38c7d44f41516560339a153c42e0e2c"
     },
     {
       "key": "core_ext:great_stag_hide_rug",
@@ -6685,13 +6685,13 @@
       "path": "core_ext/great_stag_loot/great_stag_antler_crown.png",
       "file_2x": "core_ext/great_stag_loot/great_stag_antler_crown.png",
       "file_1x": "core_ext/great_stag_loot/1x/great_stag_antler_crown.png",
-      "width": 128,
-      "height": 128,
-      "size_bytes": 11556,
-      "sha256": "baffa92a4732c2633c3a44345567ad8855592796c9976d91a8bbf73594f5de80",
-      "width_1x": 64,
-      "height_1x": 64,
-      "sha256_1x": "e32b17244eee2933c78106832e9c0fb3e5a9479a1cf27c7ab81a4f05c576b368"
+      "width": 480,
+      "height": 480,
+      "size_bytes": 52092,
+      "sha256": "9798b61f3cf87ab55db7632683f35cffe9436ebe77bf3bd00acf497fecb17ecf",
+      "width_1x": 240,
+      "height_1x": 240,
+      "sha256_1x": "9aa802e7b1acaf34d012b6f8f7458e444dae7e57cd31d5dcf6108267b61d8b9c"
     },
     {
       "key": "core_ext:great_stag_carcass",

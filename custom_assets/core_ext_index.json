@@ -1,7 +1,7 @@
 {
-  "synced_onelife_next_commit": "7ebaf5328c3eb0537ff5cb7ac878c3923ffbe9a6",
+  "synced_onelife_next_commit": "26c9d7d",
   "content_pack": "core_ext",
-  "coverage": "19/19 (100.0%) + 6 day_night_ui HUD icons",
+  "coverage": "34/34 (100.0%) + 5 creature skeletal rigs + 6 day_night_ui HUD icons",
   "items": [
     {
       "id": 100001,
@@ -114,6 +114,171 @@
       "status": "ready",
       "file_2x": "core_ext/soul_return_fruit/soul_return_fruit.png",
       "file_1x": "core_ext/soul_return_fruit/1x/soul_return_fruit.png"
+    },
+    {
+      "id": 100040,
+      "zh_name": "剑齿虎皮大衣",
+      "sprite_ref": "core_ext:sabertooth_fur_coat",
+      "status": "ready",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_fur_coat.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_fur_coat.png"
+    },
+    {
+      "id": 100041,
+      "zh_name": "剑齿虎毛皮帽",
+      "sprite_ref": "core_ext:sabertooth_fur_hat",
+      "status": "ready",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_fur_hat.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_fur_hat.png"
+    },
+    {
+      "id": 100042,
+      "zh_name": "剑齿虎皮地毯",
+      "sprite_ref": "core_ext:sabertooth_fur_rug",
+      "status": "ready",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_fur_rug.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_fur_rug.png"
+    },
+    {
+      "id": 100043,
+      "zh_name": "剑齿虎獠牙王冠",
+      "sprite_ref": "core_ext:sabertooth_fang_crown",
+      "status": "ready",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_fang_crown.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_fang_crown.png"
+    },
+    {
+      "id": 100044,
+      "zh_name": "剑齿虎尸体",
+      "sprite_ref": "core_ext:sabertooth_carcass",
+      "status": "ready",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_carcass.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_carcass.png"
+    },
+    {
+      "id": 100045,
+      "zh_name": "剥皮剑齿虎尸体",
+      "sprite_ref": "core_ext:sabertooth_carcass_skinned",
+      "status": "ready",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_carcass_skinned.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_carcass_skinned.png"
+    },
+    {
+      "id": 100046,
+      "zh_name": "剑齿虎骸骨",
+      "sprite_ref": "core_ext:sabertooth_skeleton",
+      "status": "ready",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_skeleton.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_skeleton.png"
+    },
+    {
+      "id": 100047,
+      "zh_name": "插箭剑齿虎尸体",
+      "sprite_ref": "core_ext:sabertooth_carcass_arrow",
+      "status": "ready",
+      "file_2x": "core_ext/sabertooth_loot/sabertooth_carcass_arrow.png",
+      "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_carcass_arrow.png"
+    },
+    {
+      "id": 100050,
+      "zh_name": "大角鹿皮大衣",
+      "sprite_ref": "core_ext:great_stag_hide_coat",
+      "status": "ready",
+      "file_2x": "core_ext/great_stag_loot/great_stag_hide_coat.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_hide_coat.png"
+    },
+    {
+      "id": 100051,
+      "zh_name": "大角鹿皮地毯",
+      "sprite_ref": "core_ext:great_stag_hide_rug",
+      "status": "ready",
+      "file_2x": "core_ext/great_stag_loot/great_stag_hide_rug.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_hide_rug.png"
+    },
+    {
+      "id": 100052,
+      "zh_name": "大角鹿茸王冠",
+      "sprite_ref": "core_ext:great_stag_antler_crown",
+      "status": "ready",
+      "file_2x": "core_ext/great_stag_loot/great_stag_antler_crown.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_antler_crown.png"
+    },
+    {
+      "id": 100053,
+      "zh_name": "大角鹿尸体",
+      "sprite_ref": "core_ext:great_stag_carcass",
+      "status": "ready",
+      "file_2x": "core_ext/great_stag_loot/great_stag_carcass.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_carcass.png"
+    },
+    {
+      "id": 100054,
+      "zh_name": "剥皮大角鹿尸体",
+      "sprite_ref": "core_ext:great_stag_carcass_skinned",
+      "status": "ready",
+      "file_2x": "core_ext/great_stag_loot/great_stag_carcass_skinned.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_carcass_skinned.png"
+    },
+    {
+      "id": 100055,
+      "zh_name": "大角鹿骸骨",
+      "sprite_ref": "core_ext:great_stag_skeleton",
+      "status": "ready",
+      "file_2x": "core_ext/great_stag_loot/great_stag_skeleton.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_skeleton.png"
+    },
+    {
+      "id": 100056,
+      "zh_name": "插箭大角鹿尸体",
+      "sprite_ref": "core_ext:great_stag_carcass_arrow",
+      "status": "ready",
+      "file_2x": "core_ext/great_stag_loot/great_stag_carcass_arrow.png",
+      "file_1x": "core_ext/great_stag_loot/1x/great_stag_carcass_arrow.png"
+    },
+    {
+      "id": 200001,
+      "zh_name": "占位符",
+      "sprite_ref": "core_ext:steppe_deer",
+      "status": "ready",
+      "file_2x": "core_ext/creatures/steppe_deer.png",
+      "file_1x": "core_ext/creatures/1x/steppe_deer.png",
+      "rig_dir": "core_ext/creatures/rigs/steppe_deer"
+    },
+    {
+      "id": 200010,
+      "zh_name": "剑齿虎",
+      "sprite_ref": "core_ext:sabertooth",
+      "status": "ready",
+      "file_2x": "core_ext/creatures/sabertooth.png",
+      "file_1x": "core_ext/creatures/1x/sabertooth.png",
+      "rig_dir": "core_ext/creatures/rigs/sabertooth"
+    },
+    {
+      "id": 200011,
+      "zh_name": "剑齿虎幼崽",
+      "sprite_ref": "core_ext:sabertooth_cub",
+      "status": "ready",
+      "file_2x": "core_ext/creatures/sabertooth_cub.png",
+      "file_1x": "core_ext/creatures/1x/sabertooth_cub.png",
+      "rig_dir": "core_ext/creatures/rigs/sabertooth_cub"
+    },
+    {
+      "id": 200012,
+      "zh_name": "驯化剑齿虎",
+      "sprite_ref": "core_ext:sabertooth_tamed",
+      "status": "ready",
+      "file_2x": "core_ext/creatures/sabertooth_tamed.png",
+      "file_1x": "core_ext/creatures/1x/sabertooth_tamed.png",
+      "rig_dir": "core_ext/creatures/rigs/sabertooth_tamed"
+    },
+    {
+      "id": 200020,
+      "zh_name": "大角鹿",
+      "sprite_ref": "core_ext:great_stag",
+      "status": "ready",
+      "file_2x": "core_ext/creatures/great_stag.png",
+      "file_1x": "core_ext/creatures/1x/great_stag.png",
+      "rig_dir": "core_ext/creatures/rigs/great_stag"
     }
   ],
   "creatures": [

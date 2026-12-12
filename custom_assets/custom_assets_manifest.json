@@ -1,6 +1,6 @@
 {
   "synced_onelife_next_commit": "26c9d7d",
-  "total_assets": 430,
+  "total_assets": 433,
   "assets": [
     {
       "key": "core_ext:clan_stele_base",
@@ -7317,6 +7317,51 @@
       "width_1x": 128,
       "height_1x": 128,
       "sha256_1x": "7cc116daa797fde4408ca77a44d981f35ae54112ab33d4318958bed2b93427de"
+    },
+    {
+      "key": "mouflon_butchered",
+      "name": "mouflon_butchered",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/mouflon_butchered.png",
+      "file_2x": "core_ext/livestock_variants/mouflon_butchered.png",
+      "file_1x": "core_ext/livestock_variants/1x/mouflon_butchered.png",
+      "width": 320,
+      "height": 256,
+      "size_bytes": 53188,
+      "sha256": "2b313f6fcb0291e0da24af7bc445e818df9d404c955f7cf41190c47bb6a6fa1c",
+      "width_1x": 160,
+      "height_1x": 128,
+      "sha256_1x": "49e330f843e3bc2cba2d4febc0fdc3722ae27862bb7597180351399596dd6958"
+    },
+    {
+      "key": "domestic_sheep_butchered",
+      "name": "domestic_sheep_butchered",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/domestic_sheep_butchered.png",
+      "file_2x": "core_ext/livestock_variants/domestic_sheep_butchered.png",
+      "file_1x": "core_ext/livestock_variants/1x/domestic_sheep_butchered.png",
+      "width": 320,
+      "height": 256,
+      "size_bytes": 54077,
+      "sha256": "8200a9cecf7815c8cbda6beb621b26e812b6fc8cc7fc6f2a4dfeb6a0afeecad4",
+      "width_1x": 160,
+      "height_1x": 128,
+      "sha256_1x": "ceae69b28bc37279ad91bae754c637b39d744807d2ed863e62b7f7f51a7b58d0"
+    },
+    {
+      "key": "boar_butchered",
+      "name": "boar_butchered",
+      "category": "livestock_variants",
+      "path": "core_ext/livestock_variants/boar_butchered.png",
+      "file_2x": "core_ext/livestock_variants/boar_butchered.png",
+      "file_1x": "core_ext/livestock_variants/1x/boar_butchered.png",
+      "width": 320,
+      "height": 256,
+      "size_bytes": 38946,
+      "sha256": "9e40072e8a6dd2cd2a9caf3bafc3715e5712160b31ab0aa2d5971fd42128c413",
+      "width_1x": 160,
+      "height_1x": 128,
+      "sha256_1x": "93952818ea2b589616d622f692b8fe24d9226036ec32cb03653fc0fe62fe0861"
     }
   ]
 }

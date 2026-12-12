@@ -19,38 +19,6 @@
         }
       ]
     },
-    "bison_shot": {
-      "object_ids": [
-        1438
-      ],
-      "canvas_2x": [
-        512,
-        320
-      ],
-      "arrows": [
-        {
-          "x": 206,
-          "y": 119,
-          "angle_deg": -35.0
-        }
-      ]
-    },
-    "bison_with_calf_shot": {
-      "object_ids": [
-        1440
-      ],
-      "canvas_2x": [
-        512,
-        320
-      ],
-      "arrows": [
-        {
-          "x": 206,
-          "y": 119,
-          "angle_deg": -35.0
-        }
-      ]
-    },
     "grizzly_bear_dead": {
       "object_ids": [
         639,
@@ -97,6 +65,66 @@
           "x": 122,
           "y": 196,
           "angle_deg": -45.0
+        }
+      ]
+    },
+    "great_stag_carcass": {
+      "object_ids": [
+        100056,
+        100053
+      ],
+      "canvas_2x": [
+        256,
+        256
+      ],
+      "arrows": [
+        {
+          "slot": "shoulder",
+          "x": 132,
+          "y": 166,
+          "angle_deg": -55.0
+        },
+        {
+          "slot": "mid_flank",
+          "x": 96,
+          "y": 164,
+          "angle_deg": -112.0
+        },
+        {
+          "slot": "haunch",
+          "x": 60,
+          "y": 168,
+          "angle_deg": -126.0
+        }
+      ]
+    },
+    "sabertooth_carcass": {
+      "object_ids": [
+        100047,
+        100044
+      ],
+      "canvas_2x": [
+        256,
+        256
+      ],
+      "arrows": [
+        {
+          "slot": "shoulder",
+          "x": 158,
+          "y": 172,
+          "angle_deg": -56.0
+        },
+        {
+          "slot": "mid_flank",
+          "x": 118,
+          "y": 172,
+          "angle_deg": -115.0
+        },
+        {
+          "slot": "haunch",
+          "x": 80,
+          "y": 176,
+          "angle_deg": -128.0
         }
       ]
     }

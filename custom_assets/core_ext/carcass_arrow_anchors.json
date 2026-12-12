@@ -1,0 +1,104 @@
+{
+  "coordinate_space": "2x_canvas_pixels_top_left_origin",
+  "angle_convention": "degrees_from_positive_x_pointing_along_shaft_toward_fletching",
+  "assets": {
+    "pit_bull_shot": {
+      "object_ids": [
+        1713,
+        1715
+      ],
+      "canvas_2x": [
+        256,
+        256
+      ],
+      "arrows": [
+        {
+          "x": 114,
+          "y": 108,
+          "angle_deg": -45.0
+        }
+      ]
+    },
+    "bison_shot": {
+      "object_ids": [
+        1438
+      ],
+      "canvas_2x": [
+        512,
+        320
+      ],
+      "arrows": [
+        {
+          "x": 206,
+          "y": 119,
+          "angle_deg": -35.0
+        }
+      ]
+    },
+    "bison_with_calf_shot": {
+      "object_ids": [
+        1440
+      ],
+      "canvas_2x": [
+        512,
+        320
+      ],
+      "arrows": [
+        {
+          "x": 206,
+          "y": 119,
+          "angle_deg": -35.0
+        }
+      ]
+    },
+    "grizzly_bear_dead": {
+      "object_ids": [
+        639,
+        641,
+        642,
+        643
+      ],
+      "canvas_2x": [
+        256,
+        256
+      ],
+      "arrows": [
+        {
+          "slot": "shoulder",
+          "x": 146,
+          "y": 176,
+          "angle_deg": -58.0
+        },
+        {
+          "slot": "mid_flank",
+          "x": 112,
+          "y": 182,
+          "angle_deg": -118.0
+        },
+        {
+          "slot": "haunch",
+          "x": 78,
+          "y": 184,
+          "angle_deg": -128.0
+        }
+      ]
+    },
+    "turkey_dead": {
+      "object_ids": [
+        2176,
+        2177
+      ],
+      "canvas_2x": [
+        256,
+        256
+      ],
+      "arrows": [
+        {
+          "x": 122,
+          "y": 196,
+          "angle_deg": -45.0
+        }
+      ]
+    }
+  }
+}

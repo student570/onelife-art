@@ -2516,11 +2516,11 @@
       "file_1x": "core_ext/canine_variants/1x/wolf_dead_arrow.png",
       "width": 320,
       "height": 256,
-      "size_bytes": 44102,
-      "sha256": "1b47c9b1a527b8eddf2524a367833d3b9d18affefa241f1d635921d91a9ef177",
+      "size_bytes": 43682,
+      "sha256": "26b4acb1c6ed0fc640392043eb43d9e903700889f7de0adfddbb637757e46ada",
       "width_1x": 160,
       "height_1x": 128,
-      "sha256_1x": "fc8dd1fb1830651f7b5e7bffc24d73a6ba59f1c5b6f5d8030a7a1176abaa84e0"
+      "sha256_1x": "6234b6a1ef24e4c4268cc01a38913d1d8394f9c018693d27d0a94de898c5d959"
     },
     {
       "key": "wolf_dying_shot",
@@ -4233,12 +4233,12 @@
       "file_2x": "core_ext/livestock_variants/bison_dead.png",
       "file_1x": "core_ext/livestock_variants/1x/bison_dead.png",
       "width": 512,
-      "height": 320,
-      "size_bytes": 118227,
-      "sha256": "8e7e5a65f3d79c39cabe8bfc5c58fac56ef0389a30980ba95c7dc03ead55dda7",
+      "height": 384,
+      "size_bytes": 116259,
+      "sha256": "dca55a9d6586dcc6b80055571de4fe75b3f6819db415dcac076d963bcf54f584",
       "width_1x": 256,
-      "height_1x": 160,
-      "sha256_1x": "d6ec6c7ed8db99d6103e9f444ca22441c8a318fd826c8c900e771ce9ad8da7c0"
+      "height_1x": 192,
+      "sha256_1x": "77c044b6191ce10973adf158f4d29b9f8b25407bd575f5a15a2ef6ef8efb7a53"
     },
     {
       "key": "boar_dead",
@@ -6787,11 +6787,11 @@
       "file_1x": "core_ext/livestock_variants/1x/mouflon_dead_arrow.png",
       "width": 320,
       "height": 256,
-      "size_bytes": 59001,
-      "sha256": "30a0be16312dfe8528ff7849ad8b578e198adb45e0908d758c0304226993a315",
+      "size_bytes": 58657,
+      "sha256": "b82eb042b52745bc41a6d97e084bfc105d05ca6b0bfdf0d7d8cafa868fdcc055",
       "width_1x": 160,
       "height_1x": 128,
-      "sha256_1x": "7eb4a8578052f0c7aba26e226cd95d2f602fedddfd5abf82c9172f6bb19fce51"
+      "sha256_1x": "5d15883be1ef34118a690a90163ac458bb2a7e77e473e663b26e966c07234b95"
     },
     {
       "key": "mouflon_with_lamb_dead_arrow",
@@ -6802,11 +6802,11 @@
       "file_1x": "core_ext/livestock_variants/1x/mouflon_with_lamb_dead_arrow.png",
       "width": 320,
       "height": 256,
-      "size_bytes": 54223,
-      "sha256": "6fef79bbbdc335c927624bd2f439772c4b7372afbe719cad3adb24f42bb7777e",
+      "size_bytes": 53687,
+      "sha256": "541d423f13da1e6e5aa76876b208531390d227d0bb3c5045fe07028cec3201e9",
       "width_1x": 160,
       "height_1x": 128,
-      "sha256_1x": "5dec79619e5ac734cca44119b24598a01154ca433b6700b4df51b8e6d6ceb67f"
+      "sha256_1x": "ae5b5d7a362395ed3c115cef85237f38f8ab227a246aed5904cca7f2835d1be7"
     },
     {
       "key": "mouflon_with_lamb_dead",
@@ -6832,11 +6832,11 @@
       "file_1x": "core_ext/livestock_variants/1x/bison_dead_arrow1.png",
       "width": 512,
       "height": 384,
-      "size_bytes": 127928,
-      "sha256": "0120465fb7f9f2c615ede8a8c9c155b334bb3d280471ddbf322cc2592a748bfc",
+      "size_bytes": 125671,
+      "sha256": "44dbb990912ecc8024ffc128f869fce811c48a518199fc778a846eb7656cde6b",
       "width_1x": 256,
       "height_1x": 192,
-      "sha256_1x": "7c9126266a86307891a03950099ed70745fa3e03b5a9293aefb2743727312779"
+      "sha256_1x": "945ede1c2cd61a53cf90a8010b80788010dd6f84e35a57e7b77d35fd30e7345e"
     },
     {
       "key": "bison_dead_arrow2",
@@ -6847,11 +6847,11 @@
       "file_1x": "core_ext/livestock_variants/1x/bison_dead_arrow2.png",
       "width": 512,
       "height": 384,
-      "size_bytes": 142031,
-      "sha256": "d199002fc0da0a3e78c026b544d1be0d0f029165583675a0f4d72ae0fac8de4f",
+      "size_bytes": 139800,
+      "sha256": "41da55efe9133d39ec78fd4ed30e1dd1ee73e6a0bcbf649813efa2543432155f",
       "width_1x": 256,
       "height_1x": 192,
-      "sha256_1x": "062227e77935d0e5f2c2acbb22aa9d115cb79cd1f333ef23fb7c1c40020a4f12"
+      "sha256_1x": "4d333afc4f005fb84508fc626163972e677dd25cb4be161ff33e0b45f6677803"
     },
     {
       "key": "bison_with_calf_dead",
@@ -6861,12 +6861,12 @@
       "file_2x": "core_ext/livestock_variants/bison_with_calf_dead.png",
       "file_1x": "core_ext/livestock_variants/1x/bison_with_calf_dead.png",
       "width": 512,
-      "height": 320,
-      "size_bytes": 139262,
-      "sha256": "2e15803b11ba205c6f538ef0c5d739b56bbb27b987bd88b6121fe057dd152d44",
+      "height": 384,
+      "size_bytes": 137332,
+      "sha256": "a0b475166358492a6a6dd7ba944f234b3303c01b2509d989def56c35c08dd198",
       "width_1x": 256,
-      "height_1x": 160,
-      "sha256_1x": "9d5da0e37a8210d780a187655598d97a9fe7b195c10a43d0c16af855de09a93e"
+      "height_1x": 192,
+      "sha256_1x": "6e2f4492e8adc1d262f04cebac0d3a896dc99c5279266e07f246379cf07ac976"
     },
     {
       "key": "bison_with_calf_dead_arrow1",
@@ -6877,11 +6877,11 @@
       "file_1x": "core_ext/livestock_variants/1x/bison_with_calf_dead_arrow1.png",
       "width": 512,
       "height": 384,
-      "size_bytes": 148775,
-      "sha256": "ea52d5c2b2445bacfbdabac4da289daa13a817039ccb2bba637bd313c5ad771c",
+      "size_bytes": 146123,
+      "sha256": "234ff847566dc542c03d4c75a841ce3722c6bd28759b1ef93dc480f220c7c71c",
       "width_1x": 256,
       "height_1x": 192,
-      "sha256_1x": "33a61dc3d0187d8e2fb65e643d150f93fd1fc5df3c6f0c6d27ec47b810544f5b"
+      "sha256_1x": "649a445b38a3628dcafe7e88cceefcd543ce02c2cc1796254a2418c2ad2a8242"
     },
     {
       "key": "bison_with_calf_dead_arrow2",
@@ -6892,11 +6892,11 @@
       "file_1x": "core_ext/livestock_variants/1x/bison_with_calf_dead_arrow2.png",
       "width": 512,
       "height": 384,
-      "size_bytes": 161719,
-      "sha256": "77ebf15f4c12cde614d7b09c91f9d14cc4eededb836f064c8d04ed963771dda4",
+      "size_bytes": 159103,
+      "sha256": "0fa856c4129fedd711c33b2fcafd6482bde1f17ceb6f3e16aa06914e1f88748a",
       "width_1x": 256,
       "height_1x": 192,
-      "sha256_1x": "9d552dd543792fbe177ff8590d8c5e65e75c5433f55fafcd1b819791a666616e"
+      "sha256_1x": "4f9eefc4a143ca2f3e091319f8eb8533401742143c4628b72b575e21dda5e1ea"
     },
     {
       "key": "boar_dead_arrow",
@@ -6907,11 +6907,11 @@
       "file_1x": "core_ext/livestock_variants/1x/boar_dead_arrow.png",
       "width": 320,
       "height": 256,
-      "size_bytes": 42349,
-      "sha256": "68623b858b768f37e9a9a93420166ce6a3caf2947775c730658eada1e087d204",
+      "size_bytes": 41855,
+      "sha256": "c89d462ce6a8d1bc87177dcce04d882a19aec7ec513a6f6aea2bcce35717235a",
       "width_1x": 160,
       "height_1x": 128,
-      "sha256_1x": "3b9a48e292498852e4283fa7c0911065fa30d08c5aadcca9a702aa43e4118ded"
+      "sha256_1x": "8dc31a2f04a1f6965c0ccec66524ff363a80f2ccfd5fa9f8e92b422beead3732"
     },
     {
       "key": "boar_with_piglet_dead_arrow",
@@ -6922,11 +6922,11 @@
       "file_1x": "core_ext/livestock_variants/1x/boar_with_piglet_dead_arrow.png",
       "width": 320,
       "height": 256,
-      "size_bytes": 45010,
-      "sha256": "ddbe1ee8ddba75ab3aa59518f6ef50e4972cc3c543ad2d3ddfcfa9d7366e09b5",
+      "size_bytes": 44540,
+      "sha256": "8f8014a6c8cf125ef926dba897e54d1aa8fe361a29139fcba874e2532f10b11e",
       "width_1x": 160,
       "height_1x": 128,
-      "sha256_1x": "241514749171f4b8f77643fa0334b159045594fae7681ed1f8c4344ec37b7f28"
+      "sha256_1x": "348cfe1cba5d4ee11c565a4fb90a20c738c255a6c64b618b8a6863be5e1648a4"
     },
     {
       "key": "boar_with_piglet_dead",

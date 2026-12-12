@@ -1,6 +1,6 @@
 {
   "synced_onelife_next_commit": "26c9d7d",
-  "total_assets": 433,
+  "total_assets": 434,
   "assets": [
     {
       "key": "core_ext:clan_stele_base",
@@ -7087,11 +7087,11 @@
       "file_1x": "core_ext/canine_variants/1x/pit_bull_shot.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 22310,
-      "sha256": "ba644c50109c3cf8a7cbf591c88e2eeeb901294e10c29c79fa9ca4b7a1d6a7d5",
+      "size_bytes": 18659,
+      "sha256": "6f9a6d7749cb89cf4e34a8e9aa21d8b5a95b5848c184e4a53a68bf3d6d19155e",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "b9edc7978f82179b9e68e47a88462728f2aa9e248c9ae80b7f992432e7640945"
+      "sha256_1x": "4c0b5be91f46da35b93b0fa1d230fc43e9b83661caa53d029ef77587800d846e"
     },
     {
       "key": "mouflon_skinned",
@@ -7362,6 +7362,21 @@
       "width_1x": 160,
       "height_1x": 128,
       "sha256_1x": "93952818ea2b589616d622f692b8fe24d9226036ec32cb03653fc0fe62fe0861"
+    },
+    {
+      "key": "wolf_skinless",
+      "name": "wolf_skinless",
+      "category": "canine_variants",
+      "path": "core_ext/canine_variants/wolf_skinless.png",
+      "file_2x": "core_ext/canine_variants/wolf_skinless.png",
+      "file_1x": "core_ext/canine_variants/1x/wolf_skinless.png",
+      "width": 320,
+      "height": 256,
+      "size_bytes": 29764,
+      "sha256": "72ec818cb16a0b171d7e41e09410d522358d1353db4541563712f15e1f001f89",
+      "width_1x": 160,
+      "height_1x": 128,
+      "sha256_1x": "07e0092d38b7dd24eb7221a6c8098f227381d2035eaaebd30d5073f9ee8370b8"
     }
   ]
 }

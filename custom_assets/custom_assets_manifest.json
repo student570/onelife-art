@@ -7327,11 +7327,11 @@
       "file_1x": "core_ext/livestock_variants/1x/mouflon_butchered.png",
       "width": 320,
       "height": 256,
-      "size_bytes": 53188,
-      "sha256": "2b313f6fcb0291e0da24af7bc445e818df9d404c955f7cf41190c47bb6a6fa1c",
+      "size_bytes": 52031,
+      "sha256": "7eb15ab94663cc69124d0a49ab59724488996b88062f69d5f8e5a456d974bd28",
       "width_1x": 160,
       "height_1x": 128,
-      "sha256_1x": "49e330f843e3bc2cba2d4febc0fdc3722ae27862bb7597180351399596dd6958"
+      "sha256_1x": "71e416c3213c5e920e5425e81173f67ea8c03498362f63d4952688c4b2225354"
     },
     {
       "key": "domestic_sheep_butchered",
@@ -7342,11 +7342,11 @@
       "file_1x": "core_ext/livestock_variants/1x/domestic_sheep_butchered.png",
       "width": 320,
       "height": 256,
-      "size_bytes": 54077,
-      "sha256": "8200a9cecf7815c8cbda6beb621b26e812b6fc8cc7fc6f2a4dfeb6a0afeecad4",
+      "size_bytes": 52685,
+      "sha256": "eeb05f68c849f38184dd66be4c77e6f47a4dfd4709d65c102b364e734f8cc456",
       "width_1x": 160,
       "height_1x": 128,
-      "sha256_1x": "ceae69b28bc37279ad91bae754c637b39d744807d2ed863e62b7f7f51a7b58d0"
+      "sha256_1x": "86b979e64a344674f2f142ea2520400858be7e819edfe6ac0db6eb430b7b5de5"
     },
     {
       "key": "boar_butchered",

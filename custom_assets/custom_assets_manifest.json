@@ -6551,11 +6551,11 @@
       "file_1x": "core_ext/sabertooth_loot/1x/sabertooth_fur_hat.png",
       "width": 352,
       "height": 352,
-      "size_bytes": 60533,
-      "sha256": "0a5fc181b6015af867eca61d2af33adb05e29541f9425c9d51b215a7324700f4",
+      "size_bytes": 52351,
+      "sha256": "6cc21b2b9d1547b0b4c802f3934290e21e2969bc06c6103a041f7b286347b1be",
       "width_1x": 176,
       "height_1x": 176,
-      "sha256_1x": "21e6a1f4f8b506e24e19bfd89aa00d3fbdfd64773c0139e2ef38df94de73c046"
+      "sha256_1x": "4fa6f350fe8452d28996de66110747183e5532ad5fcd69be01ba8a2121950ba2"
     },
     {
       "key": "core_ext:sabertooth_fur_rug",

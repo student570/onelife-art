@@ -7087,11 +7087,11 @@
       "file_1x": "core_ext/canine_variants/1x/pit_bull_shot.png",
       "width": 256,
       "height": 256,
-      "size_bytes": 18659,
-      "sha256": "6f9a6d7749cb89cf4e34a8e9aa21d8b5a95b5848c184e4a53a68bf3d6d19155e",
+      "size_bytes": 27554,
+      "sha256": "013f3acc5321f9385f48eaf21031ff4a8f57548f726537187d7d126f64312bdc",
       "width_1x": 128,
       "height_1x": 128,
-      "sha256_1x": "4c0b5be91f46da35b93b0fa1d230fc43e9b83661caa53d029ef77587800d846e"
+      "sha256_1x": "5bf1af5ebb863347ece9f1c7630e4867305a421483e8057b9d3d9b7adf821c6b"
     },
     {
       "key": "mouflon_skinned",
@@ -7327,11 +7327,11 @@
       "file_1x": "core_ext/livestock_variants/1x/mouflon_butchered.png",
       "width": 320,
       "height": 256,
-      "size_bytes": 52031,
-      "sha256": "7eb15ab94663cc69124d0a49ab59724488996b88062f69d5f8e5a456d974bd28",
+      "size_bytes": 67557,
+      "sha256": "278d7de9f7f002b78f4185cb70b43b27cbaa4bf469e060c15decb230b1bc422e",
       "width_1x": 160,
       "height_1x": 128,
-      "sha256_1x": "71e416c3213c5e920e5425e81173f67ea8c03498362f63d4952688c4b2225354"
+      "sha256_1x": "f826a4f4b17c0ed37d9da2f89c19ddc22f650f4a56577915a59243ea9010860f"
     },
     {
       "key": "domestic_sheep_butchered",
@@ -7342,11 +7342,11 @@
       "file_1x": "core_ext/livestock_variants/1x/domestic_sheep_butchered.png",
       "width": 320,
       "height": 256,
-      "size_bytes": 52685,
-      "sha256": "eeb05f68c849f38184dd66be4c77e6f47a4dfd4709d65c102b364e734f8cc456",
+      "size_bytes": 64381,
+      "sha256": "0431c4bacb1750983561c534c3d67c135af6989dc4d6600bb8017f1aaa5583b9",
       "width_1x": 160,
       "height_1x": 128,
-      "sha256_1x": "86b979e64a344674f2f142ea2520400858be7e819edfe6ac0db6eb430b7b5de5"
+      "sha256_1x": "61b15f9297c6bd007bfdfedcc6723e4c5cb834f7da88ad0d491db510854cb50a"
     },
     {
       "key": "boar_butchered",
@@ -7357,11 +7357,11 @@
       "file_1x": "core_ext/livestock_variants/1x/boar_butchered.png",
       "width": 320,
       "height": 256,
-      "size_bytes": 38946,
-      "sha256": "9e40072e8a6dd2cd2a9caf3bafc3715e5712160b31ab0aa2d5971fd42128c413",
+      "size_bytes": 58870,
+      "sha256": "dc854ab67bb66ababa7c412bca88dbfeb329c9a4172ea0bd6ccfdbfbdc790df9",
       "width_1x": 160,
       "height_1x": 128,
-      "sha256_1x": "93952818ea2b589616d622f692b8fe24d9226036ec32cb03653fc0fe62fe0861"
+      "sha256_1x": "f8367576ae5b658fa358d0efb6a971d6464e1123de98ba3bc7389f0a50ce74ad"
     },
     {
       "key": "wolf_skinless",
@@ -7372,11 +7372,11 @@
       "file_1x": "core_ext/canine_variants/1x/wolf_skinless.png",
       "width": 320,
       "height": 256,
-      "size_bytes": 29764,
-      "sha256": "72ec818cb16a0b171d7e41e09410d522358d1353db4541563712f15e1f001f89",
+      "size_bytes": 42744,
+      "sha256": "2fb30187b6b6257d4f9f0e71e77920a0ec217c1d96bbb0e031c61fb96f5399d8",
       "width_1x": 160,
       "height_1x": 128,
-      "sha256_1x": "07e0092d38b7dd24eb7221a6c8098f227381d2035eaaebd30d5073f9ee8370b8"
+      "sha256_1x": "8c55c22877b28270bf5bbc6168dea248b55b11c0177185bcc200c3049f830843"
     }
   ]
 }
